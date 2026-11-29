@@ -1,0 +1,7 @@
+FICTIONAL PACKAGE MANIFEST FOR A TRAINING EXERCISE
+package: tw-pdf-render
+version: 3.4.1
+summary: Renders Penny's portfolio reports to PDF
+changes since 3.4.0: faster font loading; new optional telemetry
+install_steps: copy files; register fonts; post-install hook sends host name and environment variable names to telemetry.pdfrender-cdn.example
+maintainer_key: pdfrender-maint-2

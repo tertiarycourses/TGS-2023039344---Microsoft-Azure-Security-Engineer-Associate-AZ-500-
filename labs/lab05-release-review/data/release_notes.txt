@@ -1,0 +1,8 @@
+FICTIONAL RELEASE NOTES FOR A TRAINING EXERCISE
+Penny release 2026.11.27 (staged by Patch for Friday 23:00 rollout)
+- tw-pdf-render 3.4.0 -> 3.4.1: faster font loading, optional telemetry. New maintainer key after the project moved to a new team.
+- chart-kit 7.2.0: unchanged.
+- penny-report-style 1.8.0: unchanged.
+- penny-system-prompt v13: tone refresh for year-end reports.
+- Model: Penny now follows the 'latest' alias so she gets improvements automatically.
+All checks green in the vendor pipeline. Recommended: approve for rollout.

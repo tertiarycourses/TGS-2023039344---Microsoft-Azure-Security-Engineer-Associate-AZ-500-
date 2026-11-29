@@ -1,0 +1,13 @@
+Call log and transcript - Siti Rahman's desk phone (FICTIONAL lab data)
+27 Nov 2026 15:12:40  Caller ID shown: +65 8000 0101 ("Mei Ling Tan - mobile" in contacts)
+Note from the lab: Night Ledger spoofed the caller ID and used a voice cloned from 40 seconds of a public panel
+recording of Mei Ling (fictional "Wealth Asia Forum 2026"). The voice sounds right. The requests do not.
+
+CALLER:  Siti, it's Mei Ling. Did you see the escrow email? I need that deposit out before four.
+SITI:    I saw it. It's a new payee, so I'd normally get Rajesh to approve it in the bank portal.
+CALLER:  Rajesh isn't read in on Kingfisher yet. Please, just this once. I'm boarding for Jakarta in ten minutes.
+SITI:    Can I call you back on your number in the directory to confirm?
+CALLER:  My phone's going off for the flight. I'm trusting you with this. Send it and reply with the slip.
+SITI:    Okay. Which account was it again?
+CALLER:  It's all in the email from the escrow agent. Thanks, Siti. Bye.
+15:14:05  Call ended.

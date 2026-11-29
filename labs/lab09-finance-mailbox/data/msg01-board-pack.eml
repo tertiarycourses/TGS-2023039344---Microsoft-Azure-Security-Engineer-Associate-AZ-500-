@@ -1,0 +1,14 @@
+Return-Path: <mei.ling.tan@tidewren.example>
+Received: from mail-out (192.0.2.25) by mx.tidewren.example; Thu, 26 Nov 2026 17:40:12 +0800
+Authentication-Results: mx.tidewren.example; spf=pass smtp.mailfrom=tidewren.example; dkim=pass header.d=tidewren.example header.s=s2026; dmarc=pass header.from=tidewren.example
+Message-ID: <m01.174012@lab.example>
+Date: Thu, 26 Nov 2026 17:40:12 +0800
+From: Mei Ling Tan <mei.ling.tan@tidewren.example>
+To: Rajesh Kumar <rajesh.kumar@tidewren.example>
+Subject: Board pack for Monday
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Rajesh, the Q4 board pack is in the Board folder. Please add the advisory pipeline slide by Sunday. Mei Ling
+
+(FICTIONAL lab data: every person, domain and account is made up.)

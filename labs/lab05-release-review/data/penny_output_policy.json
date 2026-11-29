@@ -1,0 +1,8 @@
+{
+  "note": "Fictional output policy for Penny's client reports.",
+  "forbidden": ["guarantee", "guaranteed", "guarantees", "capital is protected", "risk-free"],
+  "negations_allowed": ["no", "not", "never", "isn't", "cannot"],
+  "allowed_link_domains": ["tidewren.example"],
+  "required_text": "Past performance does not predict future results.",
+  "gate_pass_rate": 0.95
+}

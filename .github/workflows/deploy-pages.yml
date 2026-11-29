@@ -1,0 +1,38 @@
+name: Deploy lab simulator to GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Guard - nothing assessment-related or secret is published
+        run: |
+          set -e
+          bad=$(git ls-files | grep -Ei '(^|/)(assessment|reference|qa|fgap)/|(^|/)FG_|(^|/)FG-|Assessment_Plan_|(^|/)AP-|(^|/)\.env|Answer to ' || true)
+          if [ -n "$bad" ]; then echo "Refusing to publish:"; echo "$bad"; exit 1; fi
+      - name: Assemble site (simulator at /, prompts at /prompts, lab folders at /labs)
+        run: |
+          mkdir -p _site
+          cp -R docs/. _site/
+          cp -R prompts _site/prompts
+          cp -R labs _site/labs
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

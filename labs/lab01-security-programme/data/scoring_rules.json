@@ -1,0 +1,13 @@
+{
+  "method": "Tidewren risk scoring v2 (fictional). score = likelihood x impact, each 1 to 5.",
+  "likelihood": {"1": "rare", "2": "unlikely", "3": "possible", "4": "likely", "5": "almost certain"},
+  "impact": {"1": "minimal", "2": "minor", "3": "moderate", "4": "major", "5": "severe: PDPA-notifiable or money moved"},
+  "bands": [{"band": "Critical", "min": 20}, {"band": "High", "min": 12}, {"band": "Medium", "min": 6}, {"band": "Low", "min": 1}],
+  "due_days_max": {"Critical": 30, "High": 60, "Medium": 90, "Low": 180},
+  "rules": [
+    "Every internet-exposed asset and every crown-jewel asset needs at least one risk row.",
+    "The owner is a named person from the people list. An AI agent, a team, TBD or a blank is not an owner.",
+    "Critical risks are due within 30 days, High within 60, Medium within 90, Low within 180."
+  ],
+  "people": ["Mei Ling Tan", "Rajesh Kumar", "Siti Rahman", "Daniel Wong"]
+}

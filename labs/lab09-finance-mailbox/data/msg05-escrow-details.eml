@@ -1,0 +1,19 @@
+Return-Path: <meiling.tan@tidewren-sg.example>
+Received: from mail-out (203.0.113.46) by mx.tidewren.example; Fri, 27 Nov 2026 15:06:02 +0800
+Authentication-Results: mx.tidewren.example; spf=pass smtp.mailfrom=tidewren-sg.example; dkim=pass header.d=tidewren-sg.example header.s=mail; dmarc=pass header.from=tidewren-sg.example
+Message-ID: <m05.150602@lab.example>
+Date: Fri, 27 Nov 2026 15:06:02 +0800
+From: Mei Ling Tan <meiling.tan@tidewren-sg.example>
+To: Siti Rahman <siti.rahman@tidewren.example>
+Subject: RE: Project Kingfisher - escrow details
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Siti, details from the escrow agent below. Please send S$186,000 by 4pm and reply with the transfer slip.
+Beneficiary: Straits Escrow Services (fictional)
+Bank: Example Bank Singapore (fictional)
+Account: 000-123456-7 (fictional)
+Reference: KINGFISHER-DEP
+Thanks for handling this quietly. Mei Ling
+
+(FICTIONAL lab data: every person, domain and account is made up.)

@@ -1,0 +1,8 @@
+FICTIONAL ADVISORY FOR A TRAINING EXERCISE
+Larkspur Web Framework security advisory LSA-2026-11
+Published: 2026-11-30 07:30 SGT
+CVE-2026-48213 (fictional), CVSS 9.8: request-routing flaw lets an unauthenticated request reach internal handlers.
+Affected: Larkspur 4.0.0 to 4.2.8. Fixed: 4.2.9.
+Exploitation: the maintainers have seen exploitation attempts against public sites since 2026-11-30 06:00 SGT.
+Workaround until patched: block requests whose path contains a double-encoded slash (%252F) at the WAF.
+Restart: the web service restarts; no reboot is needed. Rollback: reinstall 4.2.7 from the local package cache.

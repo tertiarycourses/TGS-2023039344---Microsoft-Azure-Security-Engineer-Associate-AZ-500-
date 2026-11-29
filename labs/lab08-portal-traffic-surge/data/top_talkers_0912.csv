@@ -1,0 +1,26 @@
+minute,src_ip,requests,report_requests,session,user_agent
+09:12,198.51.100.161,289,214,stale,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/141.0
+09:12,198.51.100.229,289,205,none,Mozilla/5.0 (iPhone; CPU iPhone OS 18_1) Mobile Safari/18.1
+09:12,198.51.100.237,289,215,none,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/141.0
+09:12,203.0.113.161,289,201,none,Mozilla/5.0 (iPhone; CPU iPhone OS 18_1) Mobile Safari/18.1
+09:12,198.51.100.197,288,179,none,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/141.0
+09:12,198.51.100.113,287,193,none,Mozilla/5.0 (iPhone; CPU iPhone OS 18_1) Mobile Safari/18.1
+09:12,198.51.100.114,287,207,none,Mozilla/5.0 (Macintosh; Intel Mac OS X 14_6) Firefox/133.0
+09:12,198.51.100.162,287,215,none,Mozilla/5.0 (iPhone; CPU iPhone OS 18_1) Mobile Safari/18.1
+09:12,198.51.100.81,287,211,stale,Mozilla/5.0 (iPhone; CPU iPhone OS 18_1) Mobile Safari/18.1
+09:12,198.51.100.102,286,208,none,Mozilla/5.0 (Linux; Android 15) Chrome/141.0 Mobile
+09:12,198.51.100.141,286,194,stale,Mozilla/5.0 (Linux; Android 15) Chrome/141.0 Mobile
+09:12,198.51.100.147,286,184,none,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/141.0
+09:12,198.51.100.122,285,206,none,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edg/141.0
+09:12,198.51.100.173,285,180,none,Mozilla/5.0 (iPhone; CPU iPhone OS 18_1) Mobile Safari/18.1
+09:12,198.51.100.28,285,198,none,Mozilla/5.0 (Macintosh; Intel Mac OS X 14_6) Firefox/133.0
+09:12,198.51.100.62,285,179,none,Mozilla/5.0 (Macintosh; Intel Mac OS X 14_6) Firefox/133.0
+09:12,203.0.113.194,285,196,none,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edg/141.0
+09:12,198.51.100.43,284,210,none,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edg/141.0
+09:12,198.51.100.27,283,180,none,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edg/141.0
+09:12,198.51.100.123,282,194,none,Mozilla/5.0 (Macintosh; Intel Mac OS X 14_6) Safari/18.1
+09:12,198.51.100.82,281,190,none,Mozilla/5.0 (Linux; Android 15) Chrome/141.0 Mobile
+09:12,198.51.100.153,280,184,none,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edg/141.0
+09:12,198.51.100.170,280,212,none,Mozilla/5.0 (iPhone; CPU iPhone OS 18_1) Mobile Safari/18.1
+09:12,198.51.100.180,280,212,none,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edg/141.0
+09:12,192.0.2.10,42,25,valid,Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edg/141.0

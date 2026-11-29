@@ -1,0 +1,15 @@
+{
+  "note": "Fictional outside-in view of Tidewren Wealth Planners for a training exercise. All hosts are made up.",
+  "collected": "2026-11-27T02:10:00+08:00",
+  "method": "certificate-transparency names plus banner grab (simulated)",
+  "hosts": [
+    {"host": "portal.tidewren.example", "ports": [443], "banner": "Larkspur/4.2.7 web framework", "login": "MFA prompt seen"},
+    {"host": "vpn-old.tidewren.example", "ports": [443], "banner": "SSL VPN appliance firmware 2019.4, end of support", "login": "password only"},
+    {"host": "orbit-gw.tidewren.example", "ports": [18789], "banner": "agent gateway ready", "login": "none requested"},
+    {"host": "sttwexports.blob.tidewren.example", "ports": [443], "banner": "container crm-exports lists 12 files", "login": "anonymous"},
+    {"host": "kv-tw-prod.vault.tidewren.example", "ports": [443], "banner": "key vault endpoint answers from the internet", "login": "Entra ID token required"},
+    {"host": "mail.tidewren.example", "ports": [443], "banner": "Microsoft 365 sign-in", "login": "MFA prompt seen"},
+    {"host": "fw-tw-office.tidewren.example", "ports": [443, 8443], "banner": "firewall admin login page on 8443", "login": "password only"},
+    {"host": "ava.tidewren.example", "ports": [443], "banner": "chat widget API", "login": "none (public chatbot)"}
+  ]
+}

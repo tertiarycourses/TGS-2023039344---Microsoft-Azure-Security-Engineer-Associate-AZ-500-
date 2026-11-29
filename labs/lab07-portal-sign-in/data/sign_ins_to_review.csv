@@ -1,0 +1,13 @@
+time,username,src_ip,result,mfa,new_device,country,subnet_fail_rate_15min,ip_distinct_users_1h
+02:14:18,faizal.ismail31@inbox.example,203.0.113.14,mfa_failed,sms,yes,NL,0.98,46
+01:52:10,nicole.nair80@mail.example,203.0.113.26,success,none,yes,NL,0.98,46
+01:01:35,weiming.kumar73@webmail.example,192.0.2.141,success,none,no,SG,0.04,1
+02:01:26,benjamin.chua61@mail.example,203.0.113.17,success,none,yes,NL,0.98,46
+03:07:41,divya.hassan76@post.example,198.51.100.200,success,totp,yes,TH,0.00,1
+01:02:17,vanessa.lim19@mail.example,192.0.2.70,success,none,no,SG,0.04,1
+01:56:57,peishan.seah83@webmail.example,203.0.113.22,success,none,yes,NL,0.98,46
+02:00:48,qihui.sim6@webmail.example,203.0.113.56,mfa_failed,sms,yes,NL,0.98,46
+01:01:39,elaine.quek92@inbox.example,192.0.2.178,success,none,no,SG,0.04,1
+02:27:23,nadia.menon84@post.example,203.0.113.28,success,none,yes,NL,0.98,46
+01:01:22,xinyi.tan78@post.example,192.0.2.206,success,none,no,SG,0.04,1
+01:54:45,deepa.nair@tidewren.example,198.51.100.71,mfa_failed,sms,yes,NL,1.00,4

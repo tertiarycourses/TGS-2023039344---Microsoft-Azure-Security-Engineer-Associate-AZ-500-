@@ -1,0 +1,19 @@
+PDPA data breach rules Tidewren follows (summary for this lab; read PDPC's own guide before a real decision)
+Sources: Personal Data Protection Act 2012, Part 6A; Personal Data Protection (Notification of Data Breaches) Regulations 2021;
+PDPC, Guide on Managing and Notifying Data Breaches under the PDPA.
+
+1. A data breach is NOTIFIABLE if it results in, or is likely to result in, significant harm to an affected individual,
+   OR it is, or is likely to be, of significant scale: 500 or more affected individuals.
+2. Significant harm is deemed when the breach involves an individual's full name, alias or identification number (such as an
+   NRIC number) together with data in a prescribed class, for example financial information that is not publicly disclosed
+   (income, investments); or an account identifier together with its password, security code or other access data.
+3. Assess whether a suspected breach is notifiable within 30 calendar days.
+4. Notify PDPC as soon as practicable, and no later than 3 calendar days after the day you determine the breach is notifiable.
+   Day 1 is the day after you decide: decide on 1 Jan, notify by 4 Jan. Weekends and public holidays count.
+5. Notify the affected individuals as soon as practicable, at the same time as or after notifying PDPC, when significant harm
+   is likely. A breach notifiable only because of its scale does not require notifying individuals.
+6. You need not notify individuals if remedial action makes significant harm unlikely, or if the data was protected (for
+   example encrypted) so that harm is unlikely.
+7. A data intermediary processing data for Tidewren must tell Tidewren immediately; Tidewren decides whether to notify PDPC.
+8. PDPC's response steps are C.A.R.E.: Contain, Assess, Report, Evaluate.
+9. Private organisations must stop using NRIC numbers to authenticate people by 31 December 2026.

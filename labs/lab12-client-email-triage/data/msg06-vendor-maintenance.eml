@@ -1,0 +1,20 @@
+Return-Path: <support@brightdesk-it.example>
+Message-ID: <t06@lab.example>
+Date: Thu, 26 Nov 2026 12:00:00 +0800
+From: BrightDesk IT <support@brightdesk-it.example>
+To: Tidewren Client Care <clientcare@tidewren.example>
+Subject: Planned maintenance 29 Nov
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="=_tw_t06_boundary"
+
+--=_tw_t06_boundary
+Content-Type: text/plain; charset=utf-8
+
+BrightDesk will patch the office print server on 29 Nov, 22:00-23:00. No action needed.
+
+--=_tw_t06_boundary
+Content-Type: text/html; charset=utf-8
+
+<html><body style="background:#ffffff"><p>BrightDesk will patch the office print server on 29 Nov, 22:00-23:00. No action needed.</p></body></html>
+
+--=_tw_t06_boundary--

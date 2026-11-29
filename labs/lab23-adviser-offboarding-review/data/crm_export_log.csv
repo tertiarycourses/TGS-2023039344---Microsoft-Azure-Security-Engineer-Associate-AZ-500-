@@ -1,0 +1,4 @@
+export_id,time_local,user,rows,fields,file_name
+EXP-7781,2026-11-09T23:31:00+08:00,kelvin.teo,310,name|nric|mobile|email|portfolio_value|risk_profile,TW_export_7781.xlsx
+EXP-7785,2026-11-10T10:12:00+08:00,aisha.karim,405,name|nric|mobile|email|portfolio_value|risk_profile,TW_export_7785.xlsx
+EXP-7790,2026-11-11T21:58:00+08:00,kelvin.teo,120,name|nric|mobile|email|portfolio_value|risk_profile,TW_export_7790.csv

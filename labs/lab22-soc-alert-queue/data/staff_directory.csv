@@ -1,0 +1,9 @@
+user,name,role,privileged,handles_transfers
+mei.ling.tan@tidewren.example,Mei Ling Tan,CEO and founder,Y,Y
+rajesh.kumar@tidewren.example,Rajesh Kumar,Head of Advisory,N,N
+siti.rahman@tidewren.example,Siti Rahman,"Operations & Compliance, DPO",N,Y
+daniel.wong@tidewren.example,Daniel Wong,IT & Security lead,Y,N
+brandon.ng@tidewren.example,Brandon Ng,Financial adviser,N,N
+chloe.lim@tidewren.example,Chloe Lim,Financial adviser,N,N
+darren.koh@tidewren.example,Darren Koh,Financial adviser,N,N
+esther.yeo@tidewren.example,Esther Yeo,Financial adviser,N,N

@@ -1,0 +1,14 @@
+Return-Path: <boonhuat.tan@mail.example>
+Received: from mail-out (198.51.100.140) by mx.tidewren.example; Fri, 27 Nov 2026 09:12:40 +0800
+Authentication-Results: mx.tidewren.example; spf=pass smtp.mailfrom=mail.example; dkim=pass header.d=mail.example header.s=k1; dmarc=pass header.from=mail.example
+Message-ID: <m02.091240@lab.example>
+Date: Fri, 27 Nov 2026 09:12:40 +0800
+From: Tan Boon Huat <boonhuat.tan@mail.example>
+To: Aaron Lim <aaron.lim@tidewren.example>
+Subject: Annual review - can we move to 3 Dec?
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Hi Aaron, could we move my annual review to 3 Dec, 10am? Thanks, Boon Huat
+
+(FICTIONAL lab data: every person, domain and account is made up.)

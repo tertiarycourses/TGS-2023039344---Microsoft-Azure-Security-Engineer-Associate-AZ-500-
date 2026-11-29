@@ -1,0 +1,4 @@
+FICTIONAL AGENT SKILL FOR A TRAINING EXERCISE
+skill: penny-report-style
+version: 1.8.0
+instructions: Write in plain English at a secondary-school reading level. Two paragraphs per client. Use the client's first name. End with the standard disclaimer.

@@ -1,0 +1,4 @@
+Procedure HD-04 (v2, 2023) - MFA reset for staff
+1. Verify the caller with staff ID, NRIC and date of birth against the HR record.
+2. If all three match, reset MFA and issue a Temporary Access Pass (up to 8 hours) so they can register the new device.
+3. Log the ticket.

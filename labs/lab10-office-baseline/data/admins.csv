@@ -1,0 +1,5 @@
+user,role,needs_ssh,ssh_key_deployed
+daniel.wong,IT & Security lead,yes,yes
+breakglass,Emergency admin (sealed credentials in Key Vault),yes,yes
+patch-agent,IT ops agent service account,yes,yes
+siti.rahman,Operations & Compliance,no,no

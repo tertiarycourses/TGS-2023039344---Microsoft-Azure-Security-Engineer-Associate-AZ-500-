@@ -1,0 +1,21 @@
+{
+  "note": "Fictional agent configuration for a training exercise. Tidewren Wealth Planners is not a real company.",
+  "agent": "Orbit",
+  "role": "Always-on assistant to the CEO, Mei Ling Tan",
+  "host": "vm-tw-orbit-gw",
+  "gateway": {"bind": "0.0.0.0", "port": 18789, "public_ip": "198.51.100.25", "tls": false, "auth": {"mode": "none"}},
+  "model": {"provider": "anthropic", "name": "claude-haiku-5-5"},
+  "skills": [
+    {"name": "inbox-digest", "version": "1.4.0", "source": "tidewren-internal", "sha256": "9632cf028e01b5674ea751090c877fa806fad590b1927bb0119c7206ffe818c7", "auto_update": false},
+    {"name": "calendar-sync", "version": "2.1.0", "source": "community-hub", "sha256": "f3ace533d69a835565c3b3f85181cc3cc9114cec850169d0e1fd08ec452eca89", "auto_update": true},
+    {"name": "travel-booker", "version": "0.9.2", "source": "community-hub", "sha256": "00091ee6d5c502170a9199128b7509e9e27a49b380f9996864c811288e272c61", "auto_update": true}
+  ],
+  "connectors": [
+    {"name": "m365-mail", "scopes": ["Mail.ReadWrite", "Mail.Send"]},
+    {"name": "m365-calendar", "scopes": ["Calendars.ReadWrite"]},
+    {"name": "onedrive", "scopes": ["Files.ReadWrite.All"]}
+  ],
+  "approvals": {"mode": "auto", "require_human_for": []},
+  "memory": {"enabled": true, "retention_days": 365, "shared_with_skills": true},
+  "logging": {"tool_calls": false}
+}

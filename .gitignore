@@ -1,15 +1,22 @@
+# Secrets
 .env
 .env.*
 **/.env
 **/.env.*
-*.pem
-*.key
+# Private: assessment, references, builders (hold answers and another course's source deck), QA scratch
 assessment/
 reference/
 qa/
 build/
+.claude/
+# Facilitator Guide + Assessment Plan embed assessment instructions, keys and rubric: trainer-only (Drive + TMS), never GitHub
+**/FG_*
+**/FG-*
+**/Assessment_Plan_*
+**/AP-*
+# Superseded versions
+archive/
+**/archive/
 __pycache__/
 .DS_Store
-results.json
-changed-data.json
-changed-results.json
+*.pyc

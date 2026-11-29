@@ -1,0 +1,11 @@
+Procedure HD-04 (v3, from 1 Dec 2026) - MFA reset and escalated access for staff
+1. NRIC, date of birth and staff ID are not proof of identity: anyone can find them. Never use them to verify.
+   (Private organisations must stop using NRIC numbers for authentication by 31 Dec 2026.)
+2. Hang up and call back the number on the HR record, never a number the caller gives, or verify in person with photo ID.
+3. The person's manager approves in the ticket. Privileged accounts (Head-level, admin, DPO) also need the Security lead's approval.
+4. Only then reset MFA and issue a Temporary Access Pass for at most 1 hour.
+5. Admin roles are never standing: activate through Entra PIM, at most 4 hours, with approval and a justification.
+6. Break-glass accounts: two people present, SOC alerted at once, review within 24 hours, password rotated after use.
+7. Agent tokens: a named owner approves; scope only what the task needs; expiry at most 30 days.
+8. Access disputes (someone wants more than policy gives) go to the data owner, not the helpdesk.
+9. Log who verified, who approved, and when.

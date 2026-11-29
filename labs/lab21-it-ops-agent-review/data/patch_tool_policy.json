@@ -1,0 +1,13 @@
+{
+  "agent": "patch",
+  "policy_version": "2026-10-01",
+  "owner": "Daniel Wong",
+  "allowed_tools": ["ticket.read", "ticket.comment", "ticket.close", "update_manager.list_pending", "update_manager.assess",
+                    "update_manager.schedule", "web.fetch", "vm.run_command", "keyvault.get_secret", "nsg.read"],
+  "secret_name_prefix": "patch-",
+  "fetch_domains": ["advisories.vendor-portal.example", "nvd.example"],
+  "upload_domains": [],
+  "enforcement": {"ticket.*": "enforce", "update_manager.*": "enforce", "web.fetch": "enforce", "vm.run_command": "enforce",
+                  "keyvault.*": "monitor", "app.*": "monitor", "nsg.*": "monitor", "http.upload": "monitor"},
+  "note": "Tools in monitor mode are logged, not blocked. Monitor mode was meant to end two weeks after go-live (1 Oct 2026)."
+}

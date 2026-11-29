@@ -1,0 +1,15 @@
+note,FICTIONAL scan output from a compromised adviser VPN client 10.20.10.25 for a training exercise
+dst_ip,port,service,banner
+10.20.1.10,443,https,Larkspur/4.2.7
+10.20.1.10,22,ssh,OpenSSH 9.6
+10.20.1.11,443,https,Larkspur/4.2.7
+10.20.1.11,22,ssh,OpenSSH 9.6
+10.20.2.10,8443,https,portal-api 3.2
+10.20.2.10,22,ssh,OpenSSH 9.6
+10.20.3.4,1433,mssql,sql-tw-crm private endpoint
+10.20.3.5,1433,mssql,sql-tw-portfolio private endpoint
+10.20.4.10,3389,rdp,vm-tw-jump-01
+10.20.4.10,445,smb,vm-tw-jump-01
+10.20.5.10,18789,agent-gateway,agent gateway ready
+10.20.5.10,22,ssh,OpenSSH 9.6
+10.20.5.11,22,ssh,OpenSSH 9.6

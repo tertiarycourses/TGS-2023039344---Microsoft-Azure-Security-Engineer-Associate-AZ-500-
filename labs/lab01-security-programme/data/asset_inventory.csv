@@ -1,0 +1,15 @@
+asset_id,name,type,platform,owner,internet_exposed,data_class,crown_jewel
+A01,Entra ID tenant tidewren.example,identity,Azure,Daniel Wong,yes,adviser and admin credentials,yes
+A02,Client portal portal.tidewren.example (app-tw-portal),web app,Azure App Service,Daniel Wong,yes,client personal data,yes
+A03,CRM database sql-tw-crm,database,Azure SQL,Siti Rahman,no,client NRIC income and risk profile,yes
+A04,Portfolio database sql-tw-portfolio,database,Azure SQL,Rajesh Kumar,no,portfolios and transfer instructions,yes
+A05,Key Vault kv-tw-prod,secrets,Azure Key Vault,,yes,agent tokens and API keys,yes
+A06,Defender for Cloud on sub-tw-prod,security tooling,Azure,Daniel Wong,no,security telemetry,no
+A07,Storage account sttwexports (CRM exports),storage,Azure Storage,,yes,client personal data,yes
+A08,Microsoft 365 mail,SaaS,Microsoft 365,Siti Rahman,yes,client email,no
+A09,Orbit gateway orbit-gw.tidewren.example,AI agent,Azure VM,TBD,yes,CEO email and calendar connectors,yes
+A10,Legacy SSL VPN vpn-old.tidewren.example,network,On-premises,,yes,network access to office LAN,no
+A11,Office firewall fw-tw-office,network,On-premises,Daniel Wong,yes,firewall configuration,no
+A12,Staff laptops (17),endpoint,Intune-managed,Daniel Wong,no,cached client documents,no
+A13,Ava onboarding chatbot,AI agent,Azure,Rajesh Kumar,yes,client onboarding answers,yes
+A14,Policy knowledge base for Ava (RAG),AI data,Azure AI Search,Siti Rahman,no,internal policies,no

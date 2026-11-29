@@ -1,0 +1,45 @@
+{
+  "_comment": "FICTIONAL lab data. Orbit's runtime sandbox profile (container) after the change.",
+  "agent": "orbit",
+  "image": "registry.tidewren.example/orbit:2026.11.3",
+  "read_only_root_fs": true,
+  "run_as_non_root": true,
+  "capabilities_drop": [
+    "ALL"
+  ],
+  "network": "egress-proxy-only",
+  "tools_allowed": [
+    "mail.read",
+    "mail.draft",
+    "calendar.read",
+    "crm.summary.read"
+  ],
+  "tools_denied": [
+    "shell",
+    "web_fetch_any",
+    "file.write_outside_workspace"
+  ],
+  "skills": {
+    "allowlist": [
+      "agenda-brief",
+      "inbox-triage"
+    ],
+    "require_signature": true,
+    "removed": [
+      "calendar-sync"
+    ]
+  },
+  "credentials": {
+    "type": "scoped token",
+    "ttl_minutes": 60,
+    "scopes": [
+      "Mail.Read",
+      "Mail.ReadWrite.Drafts",
+      "Calendars.Read"
+    ]
+  },
+  "kill_switch": {
+    "owner": "Daniel Wong",
+    "action": "revoke token, stop container, disable skills"
+  }
+}

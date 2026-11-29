@@ -1,0 +1,8 @@
+$ORIGIN tidewren.example.
+; FICTIONAL lab data. Mail-related DNS records for tidewren.example as published on 27 Nov 2026.
+; spf.mailhost.example stands in for your mail provider's own SPF include (Microsoft 365 publishes its own value).
+@                 3600 IN MX  10 tidewren-example.mx.mailhost.example.
+@                 3600 IN TXT "v=spf1 include:spf.mailhost.example ip4:192.0.2.25 ~all"
+@                 3600 IN TXT "v=spf1 a mx include:spf.oldcrm.example -all"
+s2026._domainkey  3600 IN TXT "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAlabPlaceholderKeyOnly"
+_dmarc            3600 IN TXT "v=DMARC1; p=none; rua=mailto:dmarc-reports@tidewren.example"

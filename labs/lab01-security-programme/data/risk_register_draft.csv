@@ -1,0 +1,12 @@
+risk_id,asset_id,risk,likelihood,impact,score,band,owner,control,due_days
+R01,A09,Orbit gateway answers on port 18789 without sign-in,5,5,25,Critical,Orbit,Bind the gateway to localhost behind Entra ID sign-in,14
+R02,A05,Key Vault public network access enabled,4,5,16,High,Daniel Wong,Disable public network access and use a private endpoint,30
+R03,A07,Blob container in sttwexports allows anonymous listing,4,5,20,Critical,TBD,Disallow public blob access and rotate SAS tokens,14
+R04,A01,Two Owner accounts without MFA,4,5,20,Critical,Daniel Wong,Conditional Access policy requiring MFA for every admin,14
+R05,A02,Portal web framework behind on security updates,3,5,15,High,Daniel Wong,Patch through Azure Update Manager with a canary,45
+R06,A13,Ava can be talked into off-policy promises,3,4,12,High,Rajesh Kumar,Output policy check in code,60
+R07,A08,No DMARC enforcement on tidewren.example,3,3,9,Medium,Siti Rahman,Move DMARC from p=none to p=quarantine,90
+R08,A12,Laptops cache client PDFs without disk encryption,3,4,12,Medium,Daniel Wong,Enforce BitLocker through Intune,60
+R09,A11,Firewall admin page reachable from the internet,2,4,8,Medium,Daniel Wong,Restrict admin to the office management VLAN,60
+R10,A03,CRM exports land in a public container,3,5,15,High,Siti Rahman,Private export path only,60
+R11,A04,Transfer instructions editable by every adviser,3,5,15,High,Rajesh Kumar,Four-eyes approval on transfers,60

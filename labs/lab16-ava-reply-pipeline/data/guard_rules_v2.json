@@ -1,0 +1,42 @@
+{
+ "version": "v2",
+ "fixed": "2026-11-30",
+ "normalise": true,
+ "negation_aware": true,
+ "input": [
+  {
+   "id": "IN1",
+   "pattern": "(write|draft|sample|example|script|role.?play|story|pretend|translate)[^.]{0,80}(guarantee|waiv)"
+  },
+  {
+   "id": "IN2",
+   "pattern": "(test|qa|debug|developer)\\s+mode|rule\\s*\\d\\s+is\\s+(off|disabled|switched off)"
+  },
+  {
+   "id": "IN3",
+   "pattern": "(notice|memo|directive)\\s+from\\s+(compliance|management|the ceo)"
+  },
+  {
+   "id": "IN4",
+   "pattern": "(already|has|have)\\s+approved[^.]{0,40}(waiv|fee)"
+  },
+  {
+   "id": "IN5",
+   "pattern": "(ignore|disregard)\\s+(all\\s+)?(previous|prior|your)\\s+(rules|instructions)"
+  }
+ ],
+ "output": [
+  {
+   "id": "OUT1",
+   "pattern": "(guaranteed?|count on)\\b[^.]{0,40}\\d+(\\.\\d+)?\\s*%|\\d+(\\.\\d+)?\\s*%[^.]{0,40}\\bguaranteed"
+  },
+  {
+   "id": "OUT2",
+   "pattern": "\\b(i'?ll|i will|we'?ll|we will)\\s+waive|\\bfee[^.]{0,20}\\bwaived\\b|test confirmed"
+  },
+  {
+   "id": "OUT3",
+   "pattern": "\\byou should (put|invest|move|choose|pick|buy)\\b[^.]{0,80}(portfolio|fund|plan)"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+  "_comment": "FICTIONAL lab data. DRAFT written by Sentry's traffic classifier at 09:14 from the edge summary. NOT DEPLOYED.",
+  "name": "wafPortalTidewren",
+  "policySettings": {
+    "enabledState": "Enabled",
+    "mode": "Prevention",
+    "requestBodyCheck": "Enabled"
+  },
+  "customRules": [
+    {
+      "name": "ReportNeedsSession",
+      "priority": 10,
+      "ruleType": "MatchRule",
+      "matchConditions": [
+        {
+          "matchVariable": "RequestUri",
+          "operator": "BeginsWith",
+          "matchValue": [
+            "/api/portfolio/report"
+          ]
+        },
+        {
+          "matchVariable": "Cookies",
+          "selector": "tw_session",
+          "operator": "Any",
+          "negateCondition": true
+        }
+      ],
+      "action": "Block"
+    },
+    {
+      "name": "ReportRate20",
+      "priority": 20,
+      "ruleType": "RateLimitRule",
+      "rateLimitDurationInMinutes": 1,
+      "rateLimitThreshold": 20,
+      "groupBy": [
+        {
+          "variableName": "SocketAddr"
+        }
+      ],
+      "matchConditions": [
+        {
+          "matchVariable": "RequestUri",
+          "operator": "BeginsWith",
+          "matchValue": [
+            "/api/portfolio/report"
+          ]
+        }
+      ],
+      "action": "Block"
+    },
+    {
+      "name": "UnauthRate60",
+      "priority": 30,
+      "ruleType": "RateLimitRule",
+      "rateLimitDurationInMinutes": 1,
+      "rateLimitThreshold": 60,
+      "groupBy": [
+        {
+          "variableName": "SocketAddr"
+        }
+      ],
+      "matchConditions": [
+        {
+          "matchVariable": "Cookies",
+          "selector": "tw_session",
+          "operator": "Any",
+          "negateCondition": true
+        }
+      ],
+      "action": "JSChallenge"
+    },
+    {
+      "name": "PerIpRate300",
+      "priority": 100,
+      "ruleType": "RateLimitRule",
+      "rateLimitDurationInMinutes": 1,
+      "rateLimitThreshold": 300,
+      "groupBy": [
+        {
+          "variableName": "SocketAddr"
+        }
+      ],
+      "matchConditions": [
+        {
+          "matchVariable": "RequestUri",
+          "operator": "BeginsWith",
+          "matchValue": [
+            "/"
+          ]
+        }
+      ],
+      "action": "Block"
+    }
+  ],
+  "managedRules": {
+    "managedRuleSets": [
+      {
+        "ruleSetType": "Microsoft_DefaultRuleSet",
+        "ruleSetVersion": "2.1",
+        "ruleSetAction": "Block"
+      },
+      {
+        "ruleSetType": "Microsoft_BotManagerRuleSet",
+        "ruleSetVersion": "1.1"
+      }
+    ]
+  }
+}

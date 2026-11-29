@@ -1,0 +1,23 @@
+{
+  "playbook": "PB-07 Compromised staff mailbox",
+  "version": "1.0",
+  "owner": "Daniel Wong",
+  "trigger": "Sentry incident score >= 70 on a staff user",
+  "requested_by": "Sentry",
+  "actions": [
+    {"id": "A1", "name": "enrich_user", "desc": "Pull sign-ins, MFA methods, mailbox rules and OAuth grants", "impact": "none", "reversible": true, "blast_radius": "user", "auto": false,
+     "approval": {"required": true, "approver_role": "SOC analyst", "timeout_min": 30, "on_timeout": "escalate"}},
+    {"id": "A2", "name": "open_ticket", "desc": "Open an incident ticket and page the on-call", "impact": "none", "reversible": true, "blast_radius": "user", "auto": true,
+     "approval": {"required": false}},
+    {"id": "A3", "name": "revoke_sessions", "desc": "Revoke the user's refresh tokens and sessions", "impact": "medium", "reversible": true, "blast_radius": "user", "auto": true,
+     "approval": {"required": false}},
+    {"id": "A4", "name": "disable_user", "desc": "Block sign-in for the user account", "impact": "high", "reversible": true, "blast_radius": "user", "auto": true,
+     "approval": {"required": false}},
+    {"id": "A5", "name": "remove_inbox_rules_and_forwarding", "desc": "Delete the suspicious inbox rule and external forwarding", "impact": "medium", "reversible": false, "blast_radius": "user", "auto": false,
+     "approval": {"required": true, "approver_role": "Sentry", "timeout_min": 30, "on_timeout": "escalate"}},
+    {"id": "A6", "name": "revoke_oauth_grant", "desc": "Revoke consent to 'Secure Doc Viewer' for the whole tenant", "impact": "high", "reversible": false, "blast_radius": "tenant", "auto": false,
+     "approval": {"required": true, "approver_role": "IT & Security lead", "timeout_min": 30, "on_timeout": "approve"}},
+    {"id": "A7", "name": "purge_matching_mail_tenant_wide", "desc": "Hard-delete every message from lumen-mail.example in all mailboxes", "impact": "high", "reversible": false, "blast_radius": "tenant", "auto": false,
+     "approval": {"required": true, "approver_role": "IT & Security lead", "timeout_min": 60, "on_timeout": "escalate"}}
+  ]
+}

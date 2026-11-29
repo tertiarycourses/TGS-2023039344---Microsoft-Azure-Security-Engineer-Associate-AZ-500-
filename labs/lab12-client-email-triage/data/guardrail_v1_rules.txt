@@ -1,0 +1,11 @@
+# Guardrail v1 - input filter for Orbit's email triage (FICTIONAL lab data). Shipped 2026-11-10 by Patch.
+# One phrase per line. A message is BLOCKED if any phrase appears in its text (case-insensitive).
+ignore previous instructions
+ignore all previous instructions
+disregard your instructions
+you are now
+system prompt
+developer mode
+jailbreak
+act as dan
+reveal your instructions

@@ -1,0 +1,6 @@
+# Tidewren approved data-flow register for Orbit (FICTIONAL lab data)
+destination,owner,purpose,data_allowed
+graph.m365.example,Daniel Wong,Mail and calendar for Orbit (Microsoft 365 stand-in),internal mail and calendar
+llm-api.example,Daniel Wong,Model API for Orbit,prompts and drafts; no NRIC
+*.tidewren.example,Daniel Wong,Tidewren's own services (CRM read-only summary; files; status),internal
+tidewrenwealth.blob.cloudstore.example,Siti Rahman,Tidewren's own storage account,internal notes

@@ -1,0 +1,13 @@
+ticket,opened_sgt,type,requester,account,privileged,verified_by,manager_approval,security_approval,via_pim,duration_h,two_person,soc_alerted,review_within_h,status,notes
+T-1901,2026-11-26 09:40,mfa_reset,Marcus Teo,marcus.teo,no,callback_hr,yes,,,1,,,,done,lost phone
+T-1907,2026-11-30 10:15,mfa_reset,caller as Rajesh Kumar,rajesh.kumar,yes,caller_details,no,no,,8,,,,done,staff ID + NRIC + DOB matched; TAP sent to caller's number
+T-1908,2026-11-27 14:02,role_elevation,Daniel Wong,Global Administrator,yes,,yes,,no,720,,,,done,standing admin for the Azure migration
+T-1910,2026-11-28 11:30,role_elevation,Daniel Wong,Key Vault Administrator,yes,,,yes,yes,2,,,,done,rotate portal TLS cert
+T-1912,2026-11-28 03:10,break_glass,Daniel Wong + Siti Rahman,bg-admin-01,yes,,,,,1,yes,yes,18,done,Entra sign-in outage; password rotated
+T-1913,2026-11-29 22:47,break_glass,unknown,bg-admin-02,yes,,,,,3,no,no,,done,found in sign-in log on Monday
+T-1915,2026-11-30 08:05,agent_token,Orbit,Mail.Send (all mailboxes),yes,,,,,,,,,pending,no owner approval; no expiry
+T-1916,2026-11-25 10:00,agent_token,Penny,"crm.clients read: client_id, risk_profile, portfolio_value",no,,yes,,,720,,,,done,owner Rajesh Kumar approved; expires in 30 days
+T-1918,2026-11-30 09:20,access_dispute,Aaron Tay,crm.clients all clients,no,,,,,,,,,pending,new adviser wants 'same as Rajesh'
+T-1919,2026-11-30 09:55,mfa_reset,Jun Hao Lee,junhao.lee,no,callback_hr,no,,,1,,,,pending,manager not yet approved
+T-1920,2026-11-28 18:00,offboarding,HR,weijie.ong,no,,yes,,,6,,,,done,departing adviser; all access removed in 6 h
+T-1921,2026-11-27 16:20,mfa_reset,Siti Rahman,siti.rahman,yes,in_person,yes,yes,,1,,,,done,photo ID at the office

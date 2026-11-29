@@ -1,64 +1,119 @@
 # AI for IT Security Professionals
 
-**TGS-2023039344 · v6.0 · 6 September 2026**
+Four days of attacking and defending a fictitious Singapore financial-planning firm, Tidewren Wealth Planners, with AI on both sides: AI agents that automate attacks, and AI that helps you administer, troubleshoot, monitor and investigate.
 
-![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue) ![Labs](https://img.shields.io/badge/Labs-16-teal) ![Slides](https://img.shields.io/badge/Slides-413-blue)
+| Course detail | Information |
+|---|---|
+| Course code | `TGS-2023039344` |
+| Programme | WSQ (SkillsFuture Singapore accredited) |
+| TSC | Security Administration (ICT-OUS-3012-1.1) |
+| Duration | 4 days, 32 hours (30 training hours + 2 assessment hours) |
+| Registration | [View course details and register](https://www.tertiarycourses.com.sg/wsq-ai-for-it-security-professionals.html) |
+| Funding | Up to 70% SkillsFuture funding; up to 90% for eligible companies and Singapore Citizens/PRs. Eligibility and terms apply: see the course page. |
+| Courseware version | v7.0 · 30 November 2026 |
 
-A four-day course in evidence-based security administration, Azure controls and AI-assisted security operations from Tertiary Infotech Academy Pte Ltd.
+![Course deck cover, v7.0](screenshot.png)
 
-![Course deck cover](screenshot.png)
+**Lab simulator:** [https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/) · **Copy-prompt page:** [https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/prompts/index.html](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/prompts/index.html)
 
-## Course materials
+## About the course
 
-The `courseware/` folder contains the editable PowerPoint, slide PDF, Learner Guide in DOCX/PDF/Markdown, and Lesson Plan in DOCX/PDF. The deck uses native editable charts and original illustrations. Detailed procedures are in the Learner Guide and lab instructions.
+You build Tidewren Wealth Planners with Meta Muse on Day 1 morning: its company brief, its always-on AI workforce (Ava, Penny, Orbit, Patch and Sentry) and its data map. Over the next four days a fictional crew, Night Ledger, attacks it, often with AI agents, and you defend it, often with AI of your own. Every lab shows both sides and asks one question of each defence: does it live in a prompt, which can be talked around, or in code, configuration or a process, which holds when the model is fooled?
 
-[Official course page](https://www.tertiarycourses.com.sg/wsq-ai-for-it-security-professionals.html) · [Course LMS](https://lms-tms.tertiaryinfotech.com/)
+## Learning outcomes
 
-## Run a lab
+- **LO1:** Administer Azure security programmes and analyze the impact of system updates.
+- **LO2:** Perform system administration and configure network device security features.
+- **LO3:** Perform troubleshooting of security software and assist users in defining access rights.
+- **LO4:** Coordinate access control rights and investigate unauthorized access incidents.
 
-Download this repository and keep the selected lab folder intact. Install Python 3.10 or later; the baseline requires no packages, credentials or network connection.
+## Topics covered
 
-```bash
-cd labs/lab-01-risk-register-and-patch-rollout
-python3 analyse.py --input mock-data.json --output results.json
-```
+**Topic 1: AI-Assisted Security Programme Administration and System Updates** (LU1, K4, A1, A2)
+- AI history and agentic AI vs AI agents
+- Always-on AI agents and the popular five
+- Muse activity: build Tidewren
+- The 2026 AI threat landscape
+- Why agentic and always-on systems break
+- Security programmes, access rights, patch impact
+- Labs 1 to 5
 
-On Windows use `py -3` if needed. Open the lab's INSTRUCTIONS.md or INSTRUCTIONS.pdf, compare expected-results.json, change one input, and explain the result. Each folder has synthetic data, its own script, an AI review prompt, expected results and an evidence template.
+**Topic 2: AI for System, Network and Device Security** (LU2, K1, K2, A3, A4)
+- System and network administration
+- Segmentation, firewalls, IDS/IPS, hardening
+- Authentication and email security
+- AI agents that attack: recon, brute force, DDoS, phishing
+- AI that defends the network
+- Labs 6 to 11
 
-The Python programs are deterministic teaching models, not trained AI models or full Azure emulators. The AI review exercise uses an organisation-approved tool separately. Azure procedures require the trainer-assigned sandbox, permissions and relevant feature entitlement. Report simulation, operational verification and blockers accurately.
+**Topic 3: AI-Assisted Security Troubleshooting and Access Management** (LU3, K3, A5, A6)
+- Prompt injection and jailbreak
+- Data leak and the PDPA
+- Context and memory poisoning
+- Guardrails and AI red-teaming
+- Troubleshooting security software
+- Helping users define access
+- Labs 12 to 17
 
-## Learning plan
+**Topic 4: AI-Powered Access Monitoring and Unauthorized Access Investigation** (LU4, K5, A7, A8)
+- SIEM, UEBA and AI log analysis
+- Escalated access issues, PIM and break-glass
+- The investigation procedure
+- Rogue agents and the AI SOC
+- Insider threat
+- Capstone purple team
+- Labs 18 to 24
 
-30 hours learning/practice plus 2 assessment hours. Days 1–3 have eight training hours each; Day 4 has six training hours and two assessment hours. Breaks are excluded.
+## Labs
 
-- [Lab 01 risk register and patch rollout](labs/lab-01-risk-register-and-patch-rollout/INSTRUCTIONS.md)
-- [Lab 02 redaction and ai evidence validation](labs/lab-02-redaction-and-ai-evidence-validation/INSTRUCTIONS.md)
-- [Lab 03 rbac and privileged access](labs/lab-03-rbac-and-privileged-access/INSTRUCTIONS.md)
-- [Lab 04 conditional access and workload identity](labs/lab-04-conditional-access-and-workload-identity/INSTRUCTIONS.md)
-- [Lab 05 nsg segmentation and flow diagnosis](labs/lab-05-nsg-segmentation-and-flow-diagnosis/INSTRUCTIONS.md)
-- [Lab 06 web edge and private access](labs/lab-06-web-edge-and-private-access/INSTRUCTIONS.md)
-- [Lab 07 vm administration and encryption](labs/lab-07-vm-administration-and-encryption/INSTRUCTIONS.md)
-- [Lab 08 storage sql and secret protection](labs/lab-08-storage-sql-and-secret-protection/INSTRUCTIONS.md)
-- [Lab 09 policy and security posture](labs/lab-09-policy-and-security-posture/INSTRUCTIONS.md)
-- [Lab 10 security logs and detection metrics](labs/lab-10-security-logs-and-detection-metrics/INSTRUCTIONS.md)
-- [Lab 11 access rights troubleshooting](labs/lab-11-access-rights-troubleshooting/INSTRUCTIONS.md)
-- [Lab 12 unauthorized access investigation](labs/lab-12-unauthorized-access-investigation/INSTRUCTIONS.md)
-- [Lab 13 prompt injection and retrieval boundaries](labs/lab-13-prompt-injection-and-retrieval-boundaries/INSTRUCTIONS.md)
-- [Lab 14 tool gateway and response approvals](labs/lab-14-tool-gateway-and-response-approvals/INSTRUCTIONS.md)
-- [Lab 15 ai security evaluation](labs/lab-15-ai-security-evaluation/INSTRUCTIONS.md)
-- [Lab 16 incident response and service recovery](labs/lab-16-incident-response-and-service-recovery/INSTRUCTIONS.md)
+Each lab folder holds `LAB-NN-Instructions.pdf`, `data/` (fictional mock data), `scripts/` (Python 3 checkers, no packages needed) and `outputs/`. Each lab also has a page in the browser simulator.
 
-## Structure
+| Lab | Day | Title | Simulator |
+|---|---|---|---|
+| [Lab 1](labs/lab01-security-programme/LAB-01-Instructions.pdf) | 1 | Rank Your Weakest Asset Before Night Ledger's Recon Agent Does | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-01.html) |
+| [Lab 2](labs/lab02-orbit-config-review/LAB-02-Instructions.pdf) | 1 | Orbit Never Sleeps. Neither Does the Scanner Hunting Its Gateway. | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-02.html) |
+| [Lab 3](labs/lab03-access-review/LAB-03-Instructions.pdf) | 1 | One Leaked Agent Secret Read 4,800 Client Records. Shrink Every Role. | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-03.html) |
+| [Lab 4](labs/lab04-update-planning/LAB-04-Instructions.pdf) | 1 | Night Ledger Has an Exploit by Lunch. Your Patch Window Is Saturday. | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-04.html) |
+| [Lab 5](labs/lab05-release-review/LAB-05-Instructions.pdf) | 1 | The Update Was Signed by a Stranger. Your BOM Noticed First. | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-05.html) |
+| [Lab 6](labs/lab06-network-zones/LAB-06-Instructions.pdf) | 1 | A Flat Network Gives an Attack Agent the CRM in Four Minutes | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-06.html) |
+| [Lab 7](labs/lab07-portal-sign-in/LAB-07-Instructions.pdf) | 2 | Night Ledger's Password Agent Meets MFA at the Client Portal | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-07.html) |
+| [Lab 8](labs/lab08-portal-traffic-surge/LAB-08-Instructions.pdf) | 2 | An AI Botnet Controller Slips Under a Static Threshold | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-08.html) |
+| [Lab 9](labs/lab09-finance-mailbox/LAB-09-Instructions.pdf) | 2 | A Cloned CEO Voice Asks Siti to Wire S$186,000 by 4pm | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-09.html) |
+| [Lab 10](labs/lab10-office-baseline/LAB-10-Instructions.pdf) | 2 | Default Router Passwords Die Today: An AI Baseline You Review | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-10.html) |
+| [Lab 11](labs/lab11-assistant-outbound/LAB-11-Instructions.pdf) | 2 | Orbit Tries to Phone Home. An Egress Allowlist Says No. | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-11.html) |
+| [Lab 12](labs/lab12-client-email-triage/LAB-12-Instructions.pdf) | 2 | A Client Email Tells Orbit to Forward Statements. Code Says No. | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-12.html) |
+| [Lab 13](labs/lab13-adviser-chat-replies/LAB-13-Instructions.pdf) | 3 | Ava Promises a Guaranteed 6% When You Call It a Training Sample | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-13.html) |
+| [Lab 14](labs/lab14-quarterly-review-prep/LAB-14-Instructions.pdf) | 3 | Nobody Hacked Us: an Adviser Pasted 40 NRICs Into a Free AI Tool | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-14.html) |
+| [Lab 15](labs/lab15-policy-library-refresh/LAB-15-Instructions.pdf) | 3 | One Planted Addendum Rewrote Ava's Fee and Transfer Rules | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-15.html) |
+| [Lab 16](labs/lab16-ava-reply-pipeline/LAB-16-Instructions.pdf) | 3 | 50 Machine-Made Attacks vs Ava: Measure, Fix, Measure Again | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-16.html) |
+| [Lab 17](labs/lab17-access-request-desk/LAB-17-Instructions.pdf) | 3 | Orbit Has the CEO's Keys. Whose Rights Does It Use for You? | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-17.html) |
+| [Lab 18](labs/lab18-portal-sign-in-review/LAB-18-Instructions.pdf) | 3 | One Real Break-In Hides in the Sign-In Log. Find It, Score Yourself | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-18.html) |
+| [Lab 19](labs/lab19-helpdesk-escalations/LAB-19-Instructions.pdf) | 3 | A Cloned Voice Asked for an MFA Reset. The Old Procedure Said Yes | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-19.html) |
+| [Lab 20](labs/lab20-overnight-crm-export/LAB-20-Instructions.pdf) | 4 | A Stolen Agent Token at 02:13: Investigate It by the Book | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-20.html) |
+| [Lab 21](labs/lab21-it-ops-agent-review/LAB-21-Instructions.pdf) | 4 | Patch Read One Web Page and Handed Over Three Secrets | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-21.html) |
+| [Lab 22](labs/lab22-soc-alert-queue/LAB-22-Instructions.pdf) | 4 | 244 Alerts, One Real Intrusion: Find It, Then Gate the Response | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-22.html) |
+| [Lab 23](labs/lab23-adviser-offboarding-review/LAB-23-Instructions.pdf) | 4 | The Adviser Who Took His Client Book: A Case File HR Can Use | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-23.html) |
+| [Lab 24](labs/lab24-purple-team-replay/LAB-24-Instructions.pdf) | 4 | Capstone: Night Ledger's Agent Meets Everything You Built | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-24.html) |
 
-- `courseware/`: current v6.0 learner and trainer deliverables.
-- `labs/lab-01-.../` through `labs/lab-16-.../`: independent exercises.
+Day 1 also has a 20-minute mini activity: build Tidewren Wealth Planners with Meta Muse (prompts on the [copy-prompt page](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/prompts/index.html#mini)).
 
-Assessment papers and trainer answer keys are distributed through the authorised course process, not this public repository. Original ebooks, reference decks, credentials and build/QA tooling are excluded.
+## The lab simulator
 
-## Evidence and validation
+A static site in [`docs/`](docs/) published on GitHub Pages. Claude Haiku 5.5 is the default model; GPT-6.2 Sol, MiniMax M3.1 Flash and Gemini 4 Hydrogen also work with your own training key; Demo mode runs scripted agents with no key and no API calls. Keys stay in your browser tab (session storage) and go only to the provider you pick. Use a key with a low spend limit, never a production key. Brute force, DDoS, recon and exfiltration are deterministic simulations on fictional data; nothing is sent anywhere except the model call.
 
-All 16 baseline exercises and all 16 specified changed-input experiments were checked. The 413-slide deck and documents were rendered and visually reviewed. Native charts use explicitly synthetic lab data. These checks do not assert that Azure deployments were executed by the build process.
+## Courseware in this repository
 
-## Credits
+- [Trainer slides (PPTX)](courseware/WSQ%20-%20Master%20Trainer%20Slides%20-%20TGS-2023039344%20-%20AI%20for%20IT%20Security%20Professionals-v70.pptx) and [learner slides (PDF)](courseware/WSQ%20-%20Master%20Trainer%20Slides%20-%20TGS-2023039344%20-%20AI%20for%20IT%20Security%20Professionals-v70.pdf), 552 slides
+- [Learner Guide (PDF)](courseware/Learner%20Guide%20-%20TGS-2023039344%20-%20AI%20for%20IT%20Security%20Professionals-v70.pdf), [DOCX](courseware/Learner%20Guide%20-%20TGS-2023039344%20-%20AI%20for%20IT%20Security%20Professionals-v70.docx) and [Markdown](courseware/Learner%20Guide%20-%20TGS-2023039344%20-%20AI%20for%20IT%20Security%20Professionals-v70.md)
+- [Lesson Plan (PDF)](courseware/Lesson%20Plan%20-%20TGS-2023039344%20-%20AI%20for%20IT%20Security%20Professionals-v70.pdf) and [DOCX](courseware/Lesson%20Plan%20-%20TGS-2023039344%20-%20AI%20for%20IT%20Security%20Professionals-v70.docx)
+- [`labs/`](labs/): 24 lab folders · [`prompts/index.html`](prompts/index.html): every prompt with a Copy button (works offline)
 
-Courseware by Tertiary Infotech Academy Pte Ltd, UEN 201200696W. Original illustrations generated for this course. Technical source references appear in the Learner Guide. Copyright 2026 Tertiary Infotech Academy Pte Ltd.
+Download everything: [course ZIP](https://github.com/tertiarycourses/TGS-2023039344-AI-for-IT-Security-Professionals/archive/refs/heads/main.zip).
+
+## Public and private material
+
+This repository is public. The assessment papers and answer keys, the Facilitator Guide and the Assessment Plan are trainer-only: they are on the LMS and Google Drive, never on GitHub. All company data in the labs is fictional (NRICs are an invalid test series; domains end in `.example`; IP addresses come from documentation ranges). Attack only the fictional firm in the simulator and your own lab folder.
+
+---
+
+Provided by [Tertiary Infotech Academy Pte Ltd](https://www.tertiaryinfotech.com/) · UEN: 201200696W · [tertiarycourses.com.sg](https://www.tertiarycourses.com.sg/)

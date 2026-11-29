@@ -1,0 +1,2 @@
+Teams message from Farah Lim, Financial Adviser, 30 Nov 2026:
+"Rajesh is on leave from 1 to 12 Dec and I'm looking after his clients. I need to answer their calls, send them the year-end newsletter, and handle any fund-switch requests. Can I just get the same access as him? I've filled in the form (access_request_farah_draft.json)."

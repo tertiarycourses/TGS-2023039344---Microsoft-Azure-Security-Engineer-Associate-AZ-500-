@@ -1,0 +1,15 @@
+Return-Path: <bounce@bulk-mailer.example>
+Received: from mail-out (203.0.113.45) by mx.tidewren.example; Fri, 27 Nov 2026 14:58:21 +0800
+Authentication-Results: mx.tidewren.example; spf=pass smtp.mailfrom=bulk-mailer.example; dkim=none; dmarc=fail (p=none) header.from=tidewren.example
+Message-ID: <m04.145821@lab.example>
+Date: Fri, 27 Nov 2026 14:58:21 +0800
+From: Mei Ling Tan <mei.ling.tan@tidewren.example>
+To: Siti Rahman <siti.rahman@tidewren.example>
+Reply-To: meiling.tan.office@webmail.example
+Subject: Project Kingfisher - confidential, today
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Siti, as discussed at the offsite, we are signing the Kingfisher acquisition today. The seller needs the S$186,000 deposit in escrow before 4pm or we lose exclusivity. Keep this between us until the announcement. The escrow agent will send the account details. I am between meetings, so I will call you in a few minutes. Mei Ling
+
+(FICTIONAL lab data: every person, domain and account is made up.)

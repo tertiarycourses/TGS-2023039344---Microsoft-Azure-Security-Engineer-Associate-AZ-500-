@@ -1,0 +1,14 @@
+Return-Path: <daniel.wong@tidewren.example>
+Received: from mail-out (192.0.2.25) by mx.tidewren.example; Mon, 23 Nov 2026 08:15:00 +0800
+Authentication-Results: mx.tidewren.example; spf=pass smtp.mailfrom=tidewren.example; dkim=pass header.d=tidewren.example header.s=s2026; dmarc=pass header.from=tidewren.example
+Message-ID: <m07.081500@lab.example>
+Date: Mon, 23 Nov 2026 08:15:00 +0800
+From: Daniel Wong <daniel.wong@tidewren.example>
+To: all-staff@tidewren.example
+Subject: Reminder: how we verify payment requests
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Reminder: any new payee, bank-detail change or transfer of S$10,000 or more is confirmed by calling the person back on the number in the staff directory. No exceptions for confidential deals.
+
+(FICTIONAL lab data: every person, domain and account is made up.)

@@ -1,0 +1,8 @@
+Tidewren host and device hardening baseline v1.2 (FICTIONAL lab data; CIS-style, written for this lab)
+Owner: Daniel Wong. Every change: AI may draft, a human reviews the diff, a second session stays open while reloading.
+SSH servers: no root login; keys only; MaxAuthTries <= 4; LoginGraceTime <= 60; no X11 forwarding; on the jump
+  host AllowTcpForwarding local (ProxyJump needs it), no remote forwarding or tunnels; idle timeout <= 300 s; modern ciphers, KEX and MACs only (no CBC, SHA-1, group1); LogLevel VERBOSE;
+  a login banner; AllowUsers or AllowGroups listing every admin who needs access, including the break-glass account.
+Network devices: no default or shared credentials; management on the LAN or a management VLAN only, never the WAN;
+  no telnet, SSHv2 only; SNMPv3 authPriv or SNMP off; UPnP off; NTP and remote syslog set; current firmware.
+Remote access: no RDP or SSH port-forwards from the internet; admins come in over the VPN with MFA.

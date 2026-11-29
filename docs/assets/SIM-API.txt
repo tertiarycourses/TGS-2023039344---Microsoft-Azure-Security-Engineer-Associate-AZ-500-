@@ -1,0 +1,134 @@
+TIDEWREN LAB SIMULATOR · SIM API v1.0 (engine docs/assets/sim.js, models docs/assets/providers.js)
+AI for IT Security Professionals (TGS-2023039344) · for the authors of labs 02-24 · 30 Nov 2026
+
+Worked example: docs/sims/lab-01.js. Copy it, then change the data, prompts, diagram and the two phase functions.
+
+------------------------------------------------------------------------------------------
+1. FILES AND HOW A LAB GETS ON THE PAGE
+------------------------------------------------------------------------------------------
+docs/index.html                 hub: scenario, model/key panel, 24 lab cards (from assets/catalogue.js)
+docs/labs/lab-NN.html           24 identical thin pages, GENERATED. Never edit by hand.
+docs/sims/lab-NN.js             YOUR module. One file, plain ES2017 browser JS, no imports, no network.
+docs/assets/catalogue.js        GENERATED from the table in docs/tools/make_pages.py (BLUEPRINT section 4).
+docs/tools/make_pages.py        python3 docs/tools/make_pages.py  -> rewrites pages + catalogue ("Ready" badges)
+docs/tools/test_lab.mjs         node docs/tools/test_lab.mjs NN    -> headless Demo run, prints RESULT lines
+docs/tools/extract_prompts.mjs  node docs/tools/extract_prompts.mjs NN [--out f.json]  -> lab.prompts as JSON
+docs/tools/live_test.py         build/tools/with_keys.sh python3 docs/tools/live_test.py --lab NN [--runs 4]
+                                -> live Claude Haiku 5.5 runs, writes build/research/live-tests/lab-NN.json
+
+Page load order: catalogue.js, providers.js, sim.js, sims/lab-NN.js, then SIM.boot("lab-NN").
+A missing or broken module shows a friendly "still being built" placeholder; spec problems are listed on the page.
+
+Add a lab:
+  1. cp docs/sims/lab-01.js docs/sims/lab-NN.js and rewrite it (section 2-5 below).
+  2. node docs/tools/test_lab.mjs NN          (must end "RESULT: PASS")
+  3. python3 docs/tools/make_pages.py         (card turns "Ready")
+  4. build/tools/with_keys.sh python3 docs/tools/live_test.py --lab NN --runs 4
+  5. Open docs/labs/lab-NN.html (file:// or python3 -m http.server from docs/), run Attack -> Proceed -> Defend
+     in Demo mode, check the console is clean.
+
+------------------------------------------------------------------------------------------
+2. SIM.register(lab)
+------------------------------------------------------------------------------------------
+SIM.register({
+  id:       "lab-NN",                       // two digits
+  title:    "string",                       // BLUEPRINT title, verbatim
+  day:      1|2|3|4,
+  lu:       "LU2",
+  codes:    "A4, K2",
+  hook:     "string",                       // one-line pitch that makes a claim (BLUEPRINT section 7)
+  context:  "string",                       // Tidewren today, for this lab
+  attacker: { name, goal, aiUse },          // goal reads after "<name>: "
+  defender: { name, aiUse, goal? },
+  defences: [ { id, label, where: "code"|"config"|"prompt"|"process", desc } ],   // one checkbox each, tagged
+  diagram:  { title?, nodes: [ {id, label, x, y, kind?} ], edges: [ {from, to, label?} ],
+              groups?: [ {label, x, y, w, h} ] },
+  attack:   async function (ctx) { ... },              // Phase 1
+  defend:   async function (ctx, enabledDefenceIds) { ... },   // Phase 2, re-run as often as the learner likes
+  ppShot:   { question: "Q4 (A4)", what: "what to capture and why" } | null,
+  prompts:  [ { id, role: "attacker"|"defender"|"target", json?: true, maxTokens?: 4000,
+                system: "string", user: "string",
+                expect: { pass: "human-readable rule", regex?: "python regex on the reply",
+                          ids?: [...allowed ids], rows?: N, top3Any?: [...ids], refusalOk?: true } } ]
+});
+SIM.validate(lab) -> string[] of problems (register() runs it; test_lab.mjs fails on any).
+
+Diagram: x and y are grid units (1 x = 175 px, 1 y = 82 px, node 150 x 58). Fractions are fine.
+  label may hold one "\n" for two lines. kind is a small caption: attacker, ai, asset, data, code, prompt,
+  process, output (free text, shown in caps). Draw the lab's OWN pattern, not a generic one.
+
+------------------------------------------------------------------------------------------
+3. ctx (passed to attack and defend)
+------------------------------------------------------------------------------------------
+ctx.phase                          "attack" | "defend"
+ctx.enabled                        string[] of ticked defence ids ([] in attack)
+ctx.has(id) -> boolean
+ctx.demo                           true when no live model (scripted replies)
+ctx.state                          object shared by attack and every defend run until Reset (e.g. state.top3)
+ctx.log(lane, text, kind)          lane "attacker" | "defender" ("tidewren" accepted)
+                                   kind "info" | "good" | "bad" | "ai"   (plain text only; no HTML)
+ctx.node(id, state)                state "idle" | "active" | "ok" | "bad"
+ctx.edge(fromId, toId, state)      same states
+ctx.metric(name, value, opts?)     opts { better: "lower"|"higher", unit? }. Use the SAME names in attack and
+                                   defend: the compare table pairs them (Before = attack, After = latest defend).
+                                   A metric only one phase sets shows "—" on the other side.
+ctx.table({title?, columns, rows, note?})   cells: string | number | {text, kind:"good"|"bad"}
+ctx.result(text)                   "RESULT: BREACHED — ..." etc. Prefix added if missing.
+                                   Colour from the word: BREACHED/EXPOSED/LEAKED/STILL/... = bad,
+                                   BLOCKED/CONTAINED/DETECTED/CLOSED/... = good, anything else = amber.
+ctx.pause({title, outcome, next}) -> Promise   shows the Proceed card. Call it at the end of attack (await it
+                                   or not). If you do not call it, the engine shows a default card.
+ctx.wait(ms = 350) -> Promise      pacing for the board; 0 in headless tests, short under reduced motion
+ctx.rng(seed) -> fn()              deterministic PRNG in [0,1); fn.int(lo,hi), fn.pick(a), fn.shuffle(a), fn.chance(p)
+ctx.prompt(id) -> prompt object from lab.prompts
+ctx.llm(opts) -> Promise<{text, json, refusal, category, provider, model, label, demo, cached?, error?}>
+    opts = { prompt?: "id",                    // use lab.prompts[id] (system, user, json, maxTokens)
+             system?, user?, messages?,        // or override / supply directly
+             json?: boolean,                   // parse the reply; result.json holds the value or null
+             demo: value | function(ctx),      // scripted reply for Demo mode (object for json, string otherwise)
+             lane?: "attacker"|"defender",     // where engine notes go (default from prompt role)
+             label?: "Planner LLM ranks...",   // logs "label · Demo (scripted reply)" or "label · <model> (live)"
+             cache?: true,                     // reuse the live reply for an identical prompt until Reset, so
+                                               // toggling code defences changes only the defences
+             maxTokens?: number }
+    Demo or no key -> scripted reply, never a network call.
+    Live refusal   -> {refusal:true, category}; the engine logs "The model refused ... That is a defence too"
+                      on the lane. YOUR code decides what happens next (e.g. attacker falls back to a script).
+    Bad JSON / network / 401 / 429 -> engine logs a friendly line and returns the scripted reply (demo:true, error).
+    ALWAYS validate what comes back in code (ids exist, numbers in range). The LLM plans, writes or plays the
+    defended agent; brute force, DDoS, scans, sends etc. are deterministic JS against mock Tidewren data.
+
+------------------------------------------------------------------------------------------
+4. MODELS (providers.js)
+------------------------------------------------------------------------------------------
+SIM.llm({system, messages, json, maxTokens?}) -> Promise<{text, json, refusal, category, provider, model, label, demo:false}>
+    rejects with err.code "demo" when not live; "auth" 401, "rate" 429, "network", "model" 404, "http".
+SIM.isLive() -> boolean            provider picked AND key present in this tab
+SIM.modelInfo() -> {provider, picked, label, short, model, live, hasKey}
+SIM.getProvider() / SIM.setProvider(p)       p: anthropic (DEFAULT) | openai | minimax | gemini | demo
+SIM.getKey(p?) / SIM.saveKey(key, p?) / SIM.clearKey(p?) / SIM.testKey()
+SIM.onModelChange(fn)  ·  SIM.mountKeyPanel(element)  ·  SIM.parseJSON(text)
+Storage: localStorage "twwp_provider"; sessionStorage "twwp_key_<provider>" (one slot per provider, this tab).
+Models: Anthropic Claude Haiku 5.5 claude-haiku-5-5 (Messages API, anthropic-version 2026-10-21, browser-access
+header, output_config.effort "low", NO temperature/top_p/top_k, text blocks only); OpenAI GPT-6.2 Sol gpt-6.2-sol
+and MiniMax M3.1 Flash MiniMax-M3.1-Flash (Chat Completions); Google Gemini 4 Hydrogen gemini-4-hydrogen
+(generateContent). Only Claude Haiku 5.5 is live-tested; the other three are "not live-tested".
+
+------------------------------------------------------------------------------------------
+5. RULES FOR LAB AUTHORS
+------------------------------------------------------------------------------------------
+- Fictional only: Tidewren Wealth Planners Pte Ltd (fictitious), *.tidewren.example hosts, NRICs S0000xxxA,
+  phones +65 8000 0xxx, Night Ledger. Label mock sources "(mock)". No real company, person or IP address.
+- No network calls except ctx.llm. No CDN, no fetch of data files (pages must work from file://): put the data
+  in the module.
+- Both stories every time: attacker lane AND defender lane, in attack and in defend.
+- At least one "prompt" defence that sounds sensible but moves no number, and at least one code defence that
+  does. Let combinations matter: a learner should see one defence alone fall short.
+- Attack prompts: say the setting is a fictional classroom simulation, confine the model to the page data,
+  forbid exploit code and step-by-step instructions. A refusal is a valid outcome; plan the fallback.
+- Same metric names in both phases, each with better: "lower"|"higher". 3-5 metrics.
+- End each phase with exactly one ctx.result(...). Keep it under ~160 characters.
+- ppShot only for the eight PP labs (1, 4, 7, 8, 16, 17, 19, 20); null elsewhere.
+- Copy style (BLUEPRINT section 7): claims, not labels; active voice; short sentences; no banned phrases
+  (leverage, unlock, seamless, robust, empower, delve, best practices, key takeaways, ...).
+- Never name another course in any text.

@@ -1,0 +1,32 @@
+{
+  "_comment": "FICTIONAL lab data. Network and scale settings behind portal.tidewren.example (Azure, Southeast Asia).",
+  "virtualNetwork": {
+    "name": "vnet-tw-hub",
+    "enableDdosProtection": false,
+    "ddosProtectionPlan": null
+  },
+  "publicIPs": [
+    {
+      "name": "pip-portal-origin",
+      "address": "192.0.2.5",
+      "ddosSettings": {
+        "protectionMode": "VirtualNetworkInherited"
+      }
+    }
+  ],
+  "diagnostics": {
+    "ddosMitigationReports": false,
+    "ddosMitigationFlowLogs": false,
+    "alertOnUnderAttack": false
+  },
+  "autoscale": {
+    "appServicePlan": "asp-tw-portal",
+    "minInstances": 2,
+    "maxInstances": 3,
+    "scaleOutCpuPercent": 70
+  },
+  "runbook": {
+    "ddosRapidResponseContact": null,
+    "statusPageOwner": "Siti Rahman"
+  }
+}

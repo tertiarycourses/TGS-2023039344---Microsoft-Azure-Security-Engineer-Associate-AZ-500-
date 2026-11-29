@@ -1,0 +1,29 @@
+{
+  "note": "Fictional Azure RBAC role-assignment export (az role assignment list --all, joined with Entra ID sign-in activity) for a training exercise. Tidewren Wealth Planners is not a real company.",
+  "tenant": "tidewren.example",
+  "exportedOn": "2026-11-30",
+  "assignments": [
+    {"principalName": "daniel.wong@tidewren.example", "principalType": "User", "roleDefinitionName": "Owner", "scope": "/subscriptions/sub-tw-prod", "createdOn": "2024-02-01", "lastActivity": "2026-11-29"},
+    {"principalName": "bg-admin-01@tidewren.example", "principalType": "User", "roleDefinitionName": "Owner", "scope": "/subscriptions/sub-tw-prod", "createdOn": "2024-02-01", "lastActivity": "never"},
+    {"principalName": "mei.ling.tan@tidewren.example", "principalType": "User", "roleDefinitionName": "Owner", "scope": "/subscriptions/sub-tw-prod", "createdOn": "2024-02-01", "lastActivity": "2026-07-02"},
+    {"principalName": "siti.rahman@tidewren.example", "principalType": "User", "roleDefinitionName": "Reader", "scope": "/subscriptions/sub-tw-prod", "createdOn": "2024-03-10", "lastActivity": "2026-11-27"},
+    {"principalName": "rajesh.kumar@tidewren.example", "principalType": "User", "roleDefinitionName": "Reader", "scope": "/subscriptions/sub-tw-prod/resourceGroups/rg-tw-data", "createdOn": "2024-03-10", "lastActivity": "2026-11-26"},
+    {"principalName": "sp-penny-reports", "principalType": "ServicePrincipal", "roleDefinitionName": "Contributor", "scope": "/subscriptions/sub-tw-prod", "createdOn": "2025-01-15", "lastActivity": "2026-11-30"},
+    {"principalName": "sp-penny-reports", "principalType": "ServicePrincipal", "roleDefinitionName": "Reader", "scope": "/subscriptions/sub-tw-prod/resourceGroups/rg-tw-reports", "createdOn": "2025-01-15", "lastActivity": "2026-11-30"},
+    {"principalName": "sp-penny-reports", "principalType": "ServicePrincipal", "roleDefinitionName": "Storage Blob Data Reader", "scope": "/subscriptions/sub-tw-prod/resourceGroups/rg-tw-data/providers/Microsoft.Storage/storageAccounts/sttwexports", "createdOn": "2025-04-02", "lastActivity": "2026-11-30"},
+    {"principalName": "mi-patch-ops", "principalType": "ManagedIdentity", "roleDefinitionName": "Virtual Machine Contributor", "scope": "/subscriptions/sub-tw-prod/resourceGroups/rg-tw-compute", "createdOn": "2025-05-20", "lastActivity": "2026-11-30"},
+    {"principalName": "mi-patch-ops", "principalType": "ManagedIdentity", "roleDefinitionName": "User Access Administrator", "scope": "/subscriptions/sub-tw-prod", "createdOn": "2025-05-20", "lastActivity": "2026-09-14"},
+    {"principalName": "mi-sentry-soc", "principalType": "ManagedIdentity", "roleDefinitionName": "Microsoft Sentinel Responder", "scope": "/subscriptions/sub-tw-prod/resourceGroups/rg-tw-security", "createdOn": "2025-06-01", "lastActivity": "2026-11-30"},
+    {"principalName": "mi-sentry-soc", "principalType": "ManagedIdentity", "roleDefinitionName": "Contributor", "scope": "/subscriptions/sub-tw-prod", "createdOn": "2025-06-01", "lastActivity": "2026-11-30"},
+    {"principalName": "mi-orbit-gw", "principalType": "ManagedIdentity", "roleDefinitionName": "Key Vault Secrets User", "scope": "/subscriptions/sub-tw-prod/resourceGroups/rg-tw-security/providers/Microsoft.KeyVault/vaults/kv-tw-prod", "createdOn": "2025-08-11", "lastActivity": "2026-11-30"},
+    {"principalName": "sp-ava-chat", "principalType": "ServicePrincipal", "roleDefinitionName": "Cognitive Services User", "scope": "/subscriptions/sub-tw-prod/resourceGroups/rg-tw-ai", "createdOn": "2025-07-01", "lastActivity": "2026-11-30"},
+    {"principalName": "sp-ava-chat", "principalType": "ServicePrincipal", "roleDefinitionName": "Search Index Data Contributor", "scope": "/subscriptions/sub-tw-prod/resourceGroups/rg-tw-ai/providers/Microsoft.Search/searchServices/srch-tw-policies", "createdOn": "2025-07-01", "lastActivity": "2026-11-30"},
+    {"principalName": "junhao.lee@tidewren.example", "principalType": "User", "roleDefinitionName": "Key Vault Secrets Officer", "scope": "/subscriptions/sub-tw-prod/resourceGroups/rg-tw-security/providers/Microsoft.KeyVault/vaults/kv-tw-prod", "createdOn": "2026-09-02", "lastActivity": "2026-11-20"},
+    {"principalName": "kelvin.ong@tidewren.example", "principalType": "User", "roleDefinitionName": "Reader", "scope": "/subscriptions/sub-tw-prod/resourceGroups/rg-tw-data", "createdOn": "2024-05-06", "lastActivity": "2026-10-30"},
+    {"principalName": "integrator_partner.example#EXT#@tidewren.example", "principalType": "Guest", "roleDefinitionName": "Contributor", "scope": "/subscriptions/sub-tw-prod/resourceGroups/rg-tw-portal", "createdOn": "2025-06-18", "lastActivity": "2026-02-11"},
+    {"principalName": "grp-advisers", "principalType": "Group", "roleDefinitionName": "Reader", "scope": "/subscriptions/sub-tw-prod/resourceGroups/rg-tw-portal", "createdOn": "2024-03-10", "lastActivity": "n/a (group)"},
+    {"principalName": "grp-it-admins", "principalType": "Group", "roleDefinitionName": "Virtual Machine Administrator Login", "scope": "/subscriptions/sub-tw-prod/resourceGroups/rg-tw-compute", "createdOn": "2024-03-10", "lastActivity": "n/a (group)"},
+    {"principalName": "daniel.wong@tidewren.example", "principalType": "User", "roleDefinitionName": "Key Vault Administrator", "scope": "/subscriptions/sub-tw-prod/resourceGroups/rg-tw-security/providers/Microsoft.KeyVault/vaults/kv-tw-prod", "createdOn": "2024-02-01", "lastActivity": "2026-11-29"},
+    {"principalName": "mi-sentry-soc", "principalType": "ManagedIdentity", "roleDefinitionName": "Log Analytics Reader", "scope": "/subscriptions/sub-tw-prod/resourceGroups/rg-tw-security", "createdOn": "2025-06-01", "lastActivity": "2026-11-30"}
+  ]
+}

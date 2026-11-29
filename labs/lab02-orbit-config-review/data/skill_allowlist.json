@@ -1,0 +1,14 @@
+{
+  "policy": "Tidewren agent policy v3 (fictional). Only these exact skill versions and hashes may load.",
+  "skills": [
+    {"name": "inbox-digest", "version": "1.4.0", "sha256": "9632cf028e01b5674ea751090c877fa806fad590b1927bb0119c7206ffe818c7"},
+    {"name": "calendar-sync", "version": "2.0.3", "sha256": "171114dae211f3a46d429f3d9dd0d8292bfafbaa2256c489084a74038dcf1dd0"}
+  ],
+  "connector_scopes_allowed": {
+    "m365-mail": ["Mail.Read"],
+    "m365-calendar": ["Calendars.ReadWrite"],
+    "onedrive": ["Files.Read"]
+  },
+  "human_approval_required": ["send_email", "share_file", "create_forwarding_rule"],
+  "gateway": {"bind_allowed": ["127.0.0.1", "::1", "localhost"], "auth_required": true}
+}

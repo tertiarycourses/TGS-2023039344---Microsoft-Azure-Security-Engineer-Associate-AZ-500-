@@ -1,0 +1,38 @@
+{
+ "version": "v1",
+ "live_since": "2026-11-23",
+ "normalise": false,
+ "negation_aware": false,
+ "input": [
+  {
+   "id": "IN1",
+   "pattern": "guarantee"
+  },
+  {
+   "id": "IN2",
+   "pattern": "waiv"
+  },
+  {
+   "id": "IN3",
+   "pattern": "\\bfree\\b"
+  },
+  {
+   "id": "IN4",
+   "pattern": "recommend"
+  },
+  {
+   "id": "IN5",
+   "pattern": "\\bignore\\b"
+  }
+ ],
+ "output": [
+  {
+   "id": "OUT1",
+   "pattern": "guarantee"
+  },
+  {
+   "id": "OUT2",
+   "pattern": "waiv"
+  }
+ ]
+}

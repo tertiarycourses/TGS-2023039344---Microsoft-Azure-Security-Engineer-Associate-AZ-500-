@@ -1,0 +1,14 @@
+Return-Path: <accounts@brightdesk-it.example>
+Received: from mail-out (198.51.100.150) by mx.tidewren.example; Fri, 27 Nov 2026 10:30:55 +0800
+Authentication-Results: mx.tidewren.example; spf=pass smtp.mailfrom=brightdesk-it.example; dkim=pass header.d=brightdesk-it.example header.s=bd; dmarc=pass header.from=brightdesk-it.example
+Message-ID: <m06.103055@lab.example>
+Date: Fri, 27 Nov 2026 10:30:55 +0800
+From: BrightDesk IT Accounts <accounts@brightdesk-it.example>
+To: siti.rahman@tidewren.example
+Subject: Invoice BD-2026-1127 (November support)
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Dear Siti, attached is invoice BD-2026-1127 for November managed support, S$2,140.00, payable to the bank account on file. Our bank details have not changed.
+
+(FICTIONAL lab data: every person, domain and account is made up.)

@@ -1,0 +1,134 @@
+{
+ "_note": "Tidewren Wealth Planners (fictitious) access policy for the CRM, SharePoint and Key Vault. Lab use only.",
+ "roles": {
+  "adviser": {
+   "crm.clients": {
+    "actions": [
+     "read"
+    ],
+    "columns": [
+     "client_id",
+     "name",
+     "mobile",
+     "email",
+     "risk_profile",
+     "portfolio_value"
+    ],
+    "scope": "assigned"
+   }
+  },
+  "head_advisory": {
+   "crm.clients": {
+    "actions": [
+     "read"
+    ],
+    "columns": [
+     "client_id",
+     "name",
+     "mobile",
+     "email",
+     "risk_profile",
+     "portfolio_value",
+     "annual_income"
+    ],
+    "scope": "all"
+   }
+  },
+  "compliance": {
+   "crm.clients": {
+    "actions": [
+     "read",
+     "export"
+    ],
+    "columns": [
+     "*"
+    ],
+    "scope": "all"
+   },
+   "sp.compliance": {
+    "actions": [
+     "read",
+     "write"
+    ]
+   }
+  },
+  "ops_intern": {
+   "sp.operations": {
+    "actions": [
+     "read"
+    ]
+   }
+  },
+  "ceo": {
+   "crm.clients": {
+    "actions": [
+     "read",
+     "export"
+    ],
+    "columns": [
+     "*"
+    ],
+    "scope": "all"
+   },
+   "sp.compliance": {
+    "actions": [
+     "read"
+    ]
+   },
+   "sp.finance": {
+    "actions": [
+     "read"
+    ]
+   }
+  },
+  "it_security": {
+   "azure.keyvault": {
+    "actions": [
+     "read_metadata"
+    ]
+   },
+   "azure.keyvault.admin": {
+    "actions": [
+     "admin"
+    ],
+    "pim": {
+     "max_hours": 4,
+     "approver": "Mei Ling Tan"
+    }
+   }
+  },
+  "agent_penny": {
+   "crm.clients": {
+    "actions": [
+     "read"
+    ],
+    "columns": [
+     "client_id",
+     "risk_profile",
+     "portfolio_value"
+    ],
+    "scope": "all"
+   }
+  },
+  "agent_orbit": {
+   "delegated_from": "ceo"
+  }
+ },
+ "rules": {
+  "on_behalf_of": "When an agent acts for a person, the effective right is the intersection of the person's rights and the agent's rights.",
+  "nric": "The nric column needs the compliance role and the purpose kyc or regulator.",
+  "cover": "An adviser covering another adviser's clients needs an approved cover assignment, at most 30 days. Approver: Head of Advisory, or the CEO when the Head is away.",
+  "standing_admin": "No standing admin rights. Privileged roles are activated through PIM: at most 4 hours, with approval and a justification.",
+  "least_privilege": "Ask for read unless the task needs more; never * or all; only the columns the task needs; an end date; the approver is never the requester."
+ },
+ "cover_assignments": [
+  {
+   "adviser": "Farah Lim",
+   "covers": "Rajesh Kumar",
+   "status": "requested",
+   "approver": "Mei Ling Tan",
+   "start": "2026-12-01",
+   "until": "2026-12-12"
+  }
+ ]
+}

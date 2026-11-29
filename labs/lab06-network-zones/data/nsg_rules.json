@@ -1,0 +1,22 @@
+{
+  "note": "Fictional Azure NSG export for a training exercise. Azure adds the default rules (65000 AllowVnetInBound, 65001 AllowAzureLoadBalancerInBound, 65500 DenyAllInBound) to every NSG; scripts/reachability.py adds them too.",
+  "vnet": "vnet-tw-hub",
+  "address_space": "10.20.0.0/16",
+  "nsgs": [
+    {"name": "nsg-snet-web", "subnet": "snet-web", "rules": [
+      {"name": "Allow-HTTPS-Internet", "priority": 100, "direction": "Inbound", "access": "Allow", "protocol": "Tcp", "source": "Internet", "destination": "*", "destination_port": "443"}
+    ]},
+    {"name": "nsg-snet-app", "subnet": "snet-app", "rules": [
+      {"name": "Allow-Web-to-API", "priority": 100, "direction": "Inbound", "access": "Allow", "protocol": "Tcp", "source": "10.20.1.0/24", "destination": "*", "destination_port": "8443"}
+    ]},
+    {"name": "nsg-snet-data", "subnet": "snet-data", "rules": [
+      {"name": "Allow-App-to-SQL", "priority": 110, "direction": "Inbound", "access": "Allow", "protocol": "Tcp", "source": "10.20.2.0/24", "destination": "*", "destination_port": "1433"}
+    ]},
+    {"name": "nsg-snet-mgmt", "subnet": "snet-mgmt", "rules": [
+      {"name": "Allow-RDP-Legacy", "priority": 100, "direction": "Inbound", "access": "Allow", "protocol": "Tcp", "source": "Internet", "destination": "*", "destination_port": "3389"}
+    ]},
+    {"name": "nsg-snet-agents", "subnet": "snet-agents", "rules": [
+      {"name": "Allow-Gateway", "priority": 100, "direction": "Inbound", "access": "Allow", "protocol": "Tcp", "source": "*", "destination": "10.20.5.10", "destination_port": "18789"}
+    ]}
+  ]
+}

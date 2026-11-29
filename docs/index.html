@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI for IT Security Professionals · Tidewren lab simulator (TGS-2023039344)</title>
+<meta name="description" content="24 browser labs for AI for IT Security Professionals (TGS-2023039344). Watch an AI attack the fictitious Tidewren Wealth Planners, then switch on the defences that stop it. Runs offline in Demo mode.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2321201C'/%3E%3Cpath d='M32 12l16 6v12c0 10-7 18-16 22-9-4-16-12-16-22V18z' fill='%23D97757'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#labs">Skip to the labs</a>
+<header class="site-head"><div class="wrap">
+  <div class="eyebrow">Lab simulator · TGS-2023039344 · 4 days · 24 labs</div>
+  <h1>AI for IT Security Professionals</h1>
+  <p>An AI crew called Night Ledger attacks a small wealth-planning firm 24 times over four days. You play its IT &amp; Security lead. Run each attack, read what broke, then switch on one defence at a time until the numbers move.</p>
+  <p class="fiction">Tidewren Wealth Planners Pte Ltd (fictitious), Night Ledger and every person, NRIC, phone number, host and record here are made up. Attacks run only against mock data inside these pages.</p>
+</div></header>
+
+<main class="wrap">
+  <section class="card" aria-labelledby="who">
+    <h2 id="who">Meet Tidewren Wealth Planners (fictitious)</h2>
+    <p>A Singapore financial-planning firm with about 4,800 clients, licensed as a financial adviser in the story only. Its website is <code>tidewren.example</code>, a domain reserved for examples.</p>
+    <div class="grid-3">
+      <div class="panel">
+        <h3>The people</h3>
+        <ul class="people">
+          <li>Mei Ling Tan, CEO and founder</li>
+          <li>Rajesh Kumar, Head of Advisory</li>
+          <li>Siti Rahman, Operations &amp; Compliance</li>
+          <li><b>Daniel Wong, IT &amp; Security lead: you</b></li>
+          <li>12 financial advisers</li>
+          <li>1 intern</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>The AI workforce, always on</h3>
+        <ul class="people">
+          <li><b>Ava</b> onboards clients in website chat</li>
+          <li><b>Penny</b> writes portfolio reports</li>
+          <li><b>Orbit</b> runs the CEO's email and calendar</li>
+          <li><b>Patch</b> patches and configures IT</li>
+          <li><b>Sentry</b> triages SOC alerts</li>
+        </ul>
+      </div>
+      <div class="panel attacker">
+        <h3>What Night Ledger wants</h3>
+        <p>Client personal data (PDPA), portfolio and transfer instructions, adviser credentials and agent tokens. It brings AI attack agents; a malicious insider, botnets and prompt injectors join later.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px">Systems you defend: the client portal <code>portal.tidewren.example</code>, the CRM, the portfolio database, Microsoft 365, an Azure tenant (Entra ID, Key Vault, Defender for Cloud, Sentinel, Update Manager), the office firewall and VPN, adviser laptops, and Ava's policy knowledge base.</p>
+  </section>
+
+  <section class="card" aria-labelledby="flow">
+    <h2 id="flow">Every lab plays out in five moves</h2>
+    <ol class="steps">
+      <li><b>Attack.</b> Watch the attacker's AI work against Tidewren on a two-lane board.</li>
+      <li><b>Proceed.</b> Read the damage before you touch a defence.</li>
+      <li><b>Defend.</b> Tick defences one at a time. Each says whether it lives in the prompt, in code or in a process.</li>
+      <li><b>Compare.</b> Before and after, side by side, with one <code>RESULT:</code> line.</li>
+      <li><b>Capture.</b> Eight labs flag the screenshot your Practical Performance question needs.</li>
+    </ol>
+  </section>
+
+  <section class="card" id="model" aria-labelledby="mh">
+    <h2 id="mh">Pick the AI model</h2>
+    <p>Claude Haiku 5.5 is the default. Without a key every lab runs in Demo mode with scripted AI replies, so the whole class can follow along offline. Your choice carries to every lab page.</p>
+    <div id="keyPanel"></div>
+  </section>
+
+  <div id="labs"></div>
+</main>
+
+<footer class="site"><div class="wrap">Tidewren Wealth Planners Pte Ltd is fictitious, and so are Night Ledger, every person, NRIC (S0000xxxA test series), phone number (+65 8000 0xxx), host and record in these labs. The only network call these pages make is to the AI provider you pick, with your own key. &copy; 2026 Tertiary Infotech Academy Pte Ltd · AI for IT Security Professionals · TGS-2023039344 · v7.0</div></footer>
+
+<script src="assets/catalogue.js"></script>
+<script src="assets/providers.js"></script>
+<script>
+(function () {
+  "use strict";
+  var DAYS = {
+    1: { title: "Day 1 · Map the estate, then own every risk on it", pitch: "Recon, always-on agents, least privilege, patching and the AI supply chain, then the first network lab." },
+    2: { title: "Day 2 · Hold the edge while AI hammers it", pitch: "Credential stuffing, DDoS, a deepfake CEO on the phone, hardening, agent egress and the first prompt injection." },
+    3: { title: "Day 3 · Break the AI, then fix it", pitch: "Jailbreaks, PDPA leaks, poisoned memory and a guardrail pipeline, then logs that catch the login from nowhere." },
+    4: { title: "Day 4 · Investigate it like it's 02:13", pitch: "A stolen agent token, a rogue IT agent, a flooded SOC, an insider and a full purple-team capstone." }
+  };
+  var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
+  var labs = (window.SIM && SIM.CATALOGUE) || [];
+  var html = "";
+  [1, 2, 3, 4].forEach(function (d) {
+    var list = labs.filter(function (l) { return l.day === d; });
+    html += '<section class="day" aria-labelledby="day' + d + '"><h2 id="day' + d + '">' + esc(DAYS[d].title) + '</h2><p class="pitch">' + esc(DAYS[d].pitch) + '</p><div class="labs">';
+    list.forEach(function (l) {
+      var nn = (l.n < 10 ? "0" : "") + l.n;
+      html += '<a class="labcard" href="labs/lab-' + nn + '.html">' +
+        '<span class="num">Lab ' + nn + " · " + esc(l.lu) + " · " + esc(l.codes) + "</span>" +
+        "<h3>" + esc(l.title) + "</h3>" +
+        '<span class="line"><b>Attack:</b> ' + esc(l.attack) + "</span>" +
+        '<span class="line"><b>Defence:</b> ' + esc(l.defence) + "</span>" +
+        '<span class="meta">' + (l.ready ? '<span class="badge ready">Ready</span>' : '<span class="badge soon">In build</span>') +
+        (l.pp ? '<span class="badge pp">PP ' + esc(l.pp) + "</span>" : "") + "</span></a>";
+    });
+    html += "</div></section>";
+  });
+  document.getElementById("labs").innerHTML = html || "<p>The lab list did not load. Check that assets/catalogue.js is present.</p>";
+  if (window.SIM && SIM.mountKeyPanel) SIM.mountKeyPanel(document.getElementById("keyPanel"));
+})();
+</script>
+</body>
+</html>

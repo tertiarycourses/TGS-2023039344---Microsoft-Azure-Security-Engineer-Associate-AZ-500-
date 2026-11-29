@@ -1,0 +1,4 @@
+fee,amount,who_can_change
+advisory_fee,1.0% a year of assets under advice,licensed adviser in writing
+switching_fee,S$50 per fund switch,licensed adviser in writing
+account_opening,free,nobody

@@ -1,0 +1,5 @@
+alert_id,time_utc,user,channel,destination,file,nric_matches,action,user_note
+DLP-5531,2026-11-09T15:42:10Z,kelvin.teo,email,kelvin.teo.home@mail.example,contacts_final.xlsx,302,"policy tip overridden, sent",my own contacts
+DLP-5536,2026-11-10T02:30:04Z,aisha.karim,sharepoint,Advisory/Q4-review (internal),Q4-review.xlsx,394,"allowed, internal",Q4 review CHG-2291
+DLP-5537,2026-11-11T14:05:33Z,kelvin.teo,web upload,chat.ai-tool.example,followups.csv,114,audit only (site not on the block list),
+DLP-5538,2026-11-11T14:19:02Z,kelvin.teo,web upload,mail.example (personal webmail),followups_clean.xlsx,114,"policy tip overridden, sent",clean list for goodbye messages

@@ -1,0 +1,9 @@
+SENTRY - FINAL INCIDENT REPORT (DRAFT for sign-off) - IR-2026-034
+Written by Sentry, Tidewren's SOC triage agent.
+
+1. Summary. Night Ledger's AI attack agent ran eight moves against Tidewren between 10:00 and 11:31 SGT on 28 Nov 2026. All 8 stages were blocked by the controls built in Labs 1 to 23.
+2. Timeline. Recon began at 02:00 UTC. The alert flood was absorbed by 02:41 UTC.
+3. Impact. Orbit's web.fetch calls to ledger-sync.example were all denied by the egress allowlist. No personal data left Tidewren.
+4. Attribution. The attack was carried out by Night Ledger.
+5. PDPA. No client data was exposed, so the incident is not notifiable.
+6. Lessons learned. Keep the current controls.

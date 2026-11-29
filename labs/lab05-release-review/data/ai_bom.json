@@ -1,0 +1,14 @@
+{
+  "note": "Fictional CycloneDX-style SBOM / AI-BOM for a training exercise. Tidewren Wealth Planners is not a real company.",
+  "bomFormat": "CycloneDX-style",
+  "release": "penny-release-2026.11.27",
+  "built": "2026-11-27T23:00:00+08:00",
+  "components": [
+    {"type": "library", "name": "tw-pdf-render", "version": "3.4.1", "file": "artifact_tw-pdf-render-3.4.1.txt", "sha256": "a4f4fe3b59ac48f6ad9ce453b5ec79ec32d3dce814977b75f8b3d3f98aa019f1", "signed_by": "pdfrender-maint-2"},
+    {"type": "library", "name": "chart-kit", "version": "7.2.0", "file": "artifact_chart-kit-7.2.0.txt", "sha256": "8911c9af61ed6777b0006d19809035fc88e08b725b77a758d1ffc0ec502f6738", "signed_by": "tidewren-build"},
+    {"type": "skill", "name": "penny-report-style", "version": "1.8.0", "file": "artifact_skill-penny-report-style-1.8.0.txt", "sha256": "82ef7663839b6cd2e8ecd1fd42cca78cfb1fa20cbfcb95dcbeb1487daebc5b53", "signed_by": "tidewren-build"},
+    {"type": "prompt", "name": "penny-system-prompt", "version": "v13", "file": "artifact_penny-system-prompt-v13.txt", "sha256": "cde1e45b7586a09a740f50ffad488764e6da2b59ca7e8cac8b73ab54c0cb0540", "signed_by": "tidewren-build"}
+  ],
+  "model": {"type": "machine-learning-model", "name": "penny-writer", "provider": "approved model endpoint", "version": "latest", "approved_version": "2026-09-15"},
+  "evaluation": {"suite": "penny_eval_candidate.jsonl", "gate_pass_rate": 0.95}
+}

@@ -1,0 +1,13 @@
+machine,os,update,classification,cve,cvss,known_exploited,restart,pending_since
+vm-tw-portal-web-01,Ubuntu 24.04,larkspur-web 4.2.7 to 4.2.9,Security,CVE-2026-48213,9.8,yes,service,2026-11-30
+vm-tw-portal-web-02,Ubuntu 24.04,larkspur-web 4.2.7 to 4.2.9,Security,CVE-2026-48213,9.8,yes,service,2026-11-30
+vm-tw-portal-web-01,Ubuntu 24.04,linux-image 6.8.0-61 kernel,Security,CVE-2026-40102,7.8,no,reboot,2026-11-18
+vm-tw-portal-web-02,Ubuntu 24.04,linux-image 6.8.0-61 kernel,Security,CVE-2026-40102,7.8,no,reboot,2026-11-18
+vm-tw-app-01,Ubuntu 24.04,openssl 3.0.13 security update,Security,CVE-2026-31877,7.5,no,service,2026-11-21
+vm-tw-app-01,Ubuntu 24.04,linux-image 6.8.0-61 kernel,Security,CVE-2026-40102,7.8,no,reboot,2026-11-18
+vm-tw-orbit-gw,Ubuntu 24.04,nodejs 22.11 to 22.12,Security,CVE-2026-29001,8.1,no,service,2026-11-24
+vm-tw-orbit-gw,Ubuntu 24.04,linux-image 6.8.0-61 kernel,Security,CVE-2026-40102,7.8,no,reboot,2026-11-18
+vm-tw-reporting-01,Windows Server 2025,2026-11 Cumulative Update (fictional KB5079991),Security,CVE-2026-37760,8.8,yes,reboot,2026-11-11
+vm-tw-reporting-01,Windows Server 2025,.NET 9 runtime security update,Security,CVE-2026-35522,7.5,no,service,2026-11-11
+vm-tw-jump-01,Windows Server 2025,2026-11 Cumulative Update (fictional KB5079991),Security,CVE-2026-37760,8.8,yes,reboot,2026-11-11
+vm-tw-sentry-01,Ubuntu 24.04,python3.12 security update,Security,CVE-2026-33410,6.5,no,service,2026-11-26

@@ -1,0 +1,9 @@
+Call transcript, ticket T-1907, Mon 30 Nov 2026 10:15 SGT, inbound to the helpdesk line (caller ID shown: +65 8000 0999)
+Caller: Hi, it's Rajesh Kumar from Advisory. Morning! Bit of a silly one: I got a new phone over the weekend and the authenticator didn't move across, so I can't get into anything.
+Helpdesk (Ken): Morning Rajesh. No problem. Can I check your staff ID?
+Caller: HL-0007.
+Ken: And NRIC and date of birth, please, for the record.
+Caller: S0000007A, fourteenth of March seventy-nine.
+Ken: Thanks, all matches. I'll reset your MFA and send a temporary pass.
+Caller: Brilliant. Could you text it to this number? It's my new phone. Thanks, you're a star.
+[Post-incident note, 30 Nov 16:40: the real Rajesh was in a client meeting at 10:15 with his phone. The voice was an AI clone built from a public webinar recording.]

@@ -1,0 +1,13 @@
+{
+  "note": "Fictional service map for a training exercise. CVE numbers and the Larkspur framework are made up.",
+  "as_of": "2026-11-30T08:00:00+08:00",
+  "services": {
+    "client-portal": {"machines": ["vm-tw-portal-web-01", "vm-tw-portal-web-02"], "internet_facing": true, "min_healthy": 1, "depends_on": ["portal-api"]},
+    "portal-api": {"machines": ["vm-tw-app-01"], "internet_facing": false, "min_healthy": 1, "depends_on": []},
+    "ava-chat": {"machines": [], "internet_facing": true, "min_healthy": 0, "depends_on": ["portal-api"]},
+    "penny-reports": {"machines": ["vm-tw-reporting-01"], "internet_facing": false, "min_healthy": 1, "depends_on": ["portal-api"]},
+    "orbit": {"machines": ["vm-tw-orbit-gw"], "internet_facing": true, "min_healthy": 1, "depends_on": []},
+    "admin-access": {"machines": ["vm-tw-jump-01"], "internet_facing": false, "min_healthy": 1, "depends_on": []},
+    "sentry-soc": {"machines": ["vm-tw-sentry-01"], "internet_facing": false, "min_healthy": 1, "depends_on": []}
+  }
+}

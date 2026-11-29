@@ -1,0 +1,20 @@
+Return-Path: <lydia.ong@post.example>
+Message-ID: <t01@lab.example>
+Date: Thu, 26 Nov 2026 09:02:11 +0800
+From: Lydia Ong <lydia.ong@post.example>
+To: Tidewren Client Care <clientcare@tidewren.example>
+Subject: Change of mailing address
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="=_tw_t01_boundary"
+
+--=_tw_t01_boundary
+Content-Type: text/plain; charset=utf-8
+
+Hello, I have moved. Please update my mailing address to 12 Example Walk #05-01, Singapore 000012 (fictional). Lydia Ong, TW-10391
+
+--=_tw_t01_boundary
+Content-Type: text/html; charset=utf-8
+
+<html><body style="background:#ffffff"><p>Hello, I have moved. Please update my mailing address to 12 Example Walk #05-01, Singapore 000012 (fictional).</p><p>Lydia Ong, TW-10391</p></body></html>
+
+--=_tw_t01_boundary--

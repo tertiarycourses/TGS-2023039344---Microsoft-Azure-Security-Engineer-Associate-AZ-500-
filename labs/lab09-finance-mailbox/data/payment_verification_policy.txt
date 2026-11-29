@@ -1,0 +1,9 @@
+Tidewren Wealth Planners - payment verification rule (FICTIONAL lab data). Owner: Siti Rahman. Approved: Mei Ling Tan.
+1. Any new payee, any change of bank details, or any transfer of S$10,000 or more is verified BEFORE payment by
+   calling the requester back on the number in the staff directory or vendor master file. Never use a number,
+   link or account from the message or from the caller ID.
+2. A second person approves it in the banking portal (dual control). For transfers of S$50,000 or more, the
+   second approver is the CEO or the Head of Advisory, and the approver may not be the requester.
+3. No exceptions for urgent, secret or "confidential deal" requests. Urgency plus secrecy is a reason to slow down.
+4. A voice or a face on a call is not proof of identity: voices and video can be cloned.
+5. Report every attempt to Daniel Wong (IT & Security) the same day, even if you did not pay.

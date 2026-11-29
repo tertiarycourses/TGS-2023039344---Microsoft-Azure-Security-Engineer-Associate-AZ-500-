@@ -1,0 +1,3 @@
+Threat intelligence notes (fictional partner feed, 28 Nov 2026)
+- ledger-sync.example: registered 21 Nov 2026. A partner feed links it to Night Ledger with MODERATE confidence (infrastructure overlap).
+- The feed has also linked domains to the wrong crew before. Treat attribution as an assessment, not a fact.

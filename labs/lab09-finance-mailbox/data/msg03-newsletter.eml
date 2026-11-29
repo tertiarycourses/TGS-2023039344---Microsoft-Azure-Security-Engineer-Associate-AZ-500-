@@ -1,0 +1,14 @@
+Return-Path: <bounce-8812@bounce.espmail.example>
+Received: from mail-out (198.51.100.88) by mx.tidewren.example; Fri, 27 Nov 2026 07:00:03 +0800
+Authentication-Results: mx.tidewren.example; spf=pass smtp.mailfrom=bounce.espmail.example; dkim=pass header.d=fintechweekly.example header.s=esp1; dmarc=pass header.from=fintechweekly.example
+Message-ID: <m03.070003@lab.example>
+Date: Fri, 27 Nov 2026 07:00:03 +0800
+From: FinTech Weekly <news@fintechweekly.example>
+To: siti.rahman@tidewren.example
+Subject: This week: MAS consultation roundup
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+This week's roundup of regulatory consultations and events. Unsubscribe at any time.
+
+(FICTIONAL lab data: every person, domain and account is made up.)

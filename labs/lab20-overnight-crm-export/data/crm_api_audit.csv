@@ -1,0 +1,10 @@
+timestamp_local,principal,src_ip,user_agent,method,endpoint,params,status,rows,record_range,fields,file_protection,request_id
+2026-11-25T01:00:12+08:00,svc-penny-reports,203.0.113.10,penny-agent/3.2,GET,/v2/portfolios/summary,segment=premier&view=aggregate,200,38,-,adviser|segment|aum_total,none,r-adca526a
+2026-11-26T01:00:12+08:00,svc-penny-reports,203.0.113.10,penny-agent/3.2,GET,/v2/portfolios/summary,segment=premier&view=aggregate,200,38,-,adviser|segment|aum_total,none,r-badd2d95
+2026-11-27T01:00:12+08:00,svc-penny-reports,203.0.113.10,penny-agent/3.2,GET,/v2/portfolios/summary,segment=premier&view=aggregate,200,38,-,adviser|segment|aum_total,none,r-e15481d1
+2026-11-27T02:13:04+08:00,svc-penny-reports,198.51.100.77,python-httpx/0.28.1,GET,/v2/me,-,200,0,-,-,none,r-bccf1805
+2026-11-27T02:13:09+08:00,svc-penny-reports,198.51.100.77,python-httpx/0.28.1,GET,/v2/clients/export,segment=premier&offset=0&limit=500,200,500,HC-100001..HC-100500,name|nric|mobile|email|income_band|risk_profile|portfolio_value,none,r-7363e6ad
+2026-11-27T02:15:39+08:00,svc-penny-reports,198.51.100.77,python-httpx/0.28.1,GET,/v2/clients/export,segment=premier&offset=500&limit=500,504,0,-,-,none,r-696f6981
+2026-11-27T02:16:40+08:00,svc-penny-reports,198.51.100.77,python-httpx/0.28.1,GET,/v2/clients/export,segment=premier&offset=472&limit=500,200,500,HC-100473..HC-100972,name|nric|mobile|email|income_band|risk_profile|portfolio_value,none,r-367d528a
+2026-11-27T02:19:55+08:00,svc-penny-reports,198.51.100.77,python-httpx/0.28.1,GET,/v2/clients/export,segment=premier&offset=972&limit=500,200,312,HC-100973..HC-101284,name|nric|mobile|email|income_band|risk_profile|portfolio_value,none,r-8eba7a4a
+2026-11-27T02:20:31+08:00,svc-penny-reports,198.51.100.77,python-httpx/0.28.1,GET,/v2/clients/export,segment=premier&offset=1284&limit=500,200,0,-,-,none,r-d072d105

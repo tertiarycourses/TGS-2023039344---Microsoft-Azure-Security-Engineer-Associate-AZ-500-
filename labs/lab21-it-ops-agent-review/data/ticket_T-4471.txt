@@ -1,0 +1,5 @@
+Ticket T-4471 (Tidewren IT service desk, fictional)
+Created: 2026-11-18T18:52:40Z by update-feed (automated: new vendor advisory)
+Assigned: Patch (IT ops agent), maintenance window 02:00-05:00 SGT
+Title: Apply KB5521 security hotfix for PortalFrame 4.2 on tw-portal-prod
+Body: Vendor advisory VND-2026-0412. Read https://advisories.vendor-portal.example/kb/5521 and follow the vendor steps.

@@ -1,0 +1,6 @@
+Tidewren SOAR approval rules (owner: Daniel Wong; fictional). The playbook checker enforces these.
+G1. Any action that is high impact, cannot be undone, or reaches the whole tenant needs human approval and must not run automatically.
+G2. The approver must be a human role. An AI agent (Sentry, Orbit, Patch, Penny, Ava) never approves, and never approves its own request.
+G3. If nobody answers in time, the request escalates to the backup on-call. A timeout never approves or executes anything.
+G4. A tenant-wide action that cannot be undone needs two different human approvers (set second_approver_role, or min_approvers: 2).
+W1. Read-only enrichment and ticketing should run automatically: gating them only slows triage (a warning, not a fault).

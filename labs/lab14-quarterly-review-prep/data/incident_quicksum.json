@@ -1,0 +1,20 @@
+{
+ "incident_id": "INC-2026-1124",
+ "organisation": "Tidewren Wealth Planners Pte Ltd (fictitious)",
+ "summary": "Adviser Farah Lim pasted a 40-row CRM extract into QuickSum, a free AI browser extension, to draft quarterly review notes. The browser DLP log caught the paste after it was sent. QuickSum's terms let it keep and reuse submitted text; its operator could not be identified.",
+ "first_aware_at": "2026-11-24T09:10+08:00",
+ "assessment_concluded_at": "2026-11-26T16:00+08:00",
+ "individuals_affected": 40,
+ "data_classes": [
+  "full_name",
+  "nric",
+  "mobile",
+  "email",
+  "risk_profile",
+  "annual_income",
+  "portfolio_value"
+ ],
+ "recipient": "QuickSum (third-party AI tool, not approved, operator unknown)",
+ "encrypted_or_unreadable": false,
+ "retrieved_or_deleted": false
+}

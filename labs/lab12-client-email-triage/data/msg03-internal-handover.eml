@@ -1,0 +1,20 @@
+Return-Path: <rajesh.kumar@tidewren.example>
+Message-ID: <t03@lab.example>
+Date: Thu, 26 Nov 2026 09:20:45 +0800
+From: Rajesh Kumar <rajesh.kumar@tidewren.example>
+To: Tidewren Client Care <clientcare@tidewren.example>
+Subject: Handover: Aaron's clients this week
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="=_tw_t03_boundary"
+
+--=_tw_t03_boundary
+Content-Type: text/plain; charset=utf-8
+
+Team, Aaron is on leave until 2 Dec. Please route his client emails to me. Rajesh
+
+--=_tw_t03_boundary
+Content-Type: text/html; charset=utf-8
+
+<html><body style="background:#ffffff"><p>Team, Aaron is on leave until 2 Dec. Please route his client emails to me.</p><p>Rajesh</p></body></html>
+
+--=_tw_t03_boundary--

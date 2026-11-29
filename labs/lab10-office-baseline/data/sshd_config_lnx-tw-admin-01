@@ -1,0 +1,18 @@
+# /etc/ssh/sshd_config on lnx-tw-admin-01 (192.0.2.30) - FICTIONAL lab data, exported 2026-11-26
+# lnx-tw-admin-01 is the admin jump host into the office LAN and the Azure VNet over the site VPN.
+Port 22
+PermitRootLogin yes
+PasswordAuthentication yes
+KbdInteractiveAuthentication yes
+PermitEmptyPasswords no
+PubkeyAuthentication yes
+MaxAuthTries 6
+LoginGraceTime 120
+X11Forwarding yes
+AllowTcpForwarding yes
+ClientAliveInterval 0
+ClientAliveCountMax 3
+Ciphers aes128-cbc,aes256-ctr,chacha20-poly1305@openssh.com
+KexAlgorithms diffie-hellman-group1-sha1,curve25519-sha256
+MACs hmac-sha1,hmac-sha2-256
+LogLevel INFO

@@ -1,0 +1,9 @@
+# Orbit egress allowlist v1 - drafted by Patch on 2026-11-20 (FICTIONAL lab data). Status: approved, not enforced.
+# match_mode: contains = allow if the entry appears anywhere in the host name; suffix = exact host or a true subdomain
+match_mode = contains
+allow graph.m365.example
+allow llm-api.example
+allow tidewren.example
+allow *.blob.cloudstore.example
+allow_ip_literals = true
+default = deny

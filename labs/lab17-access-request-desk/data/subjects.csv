@@ -1,0 +1,11 @@
+id,type,name,role,department
+U-RK,person,Rajesh Kumar,head_advisory,Advisory
+U-FL,person,Farah Lim,adviser,Advisory
+U-MT,person,Marcus Teo,adviser,Advisory
+U-AT,person,Aaron Tay,adviser,Advisory
+U-SR,person,Siti Rahman,compliance,Operations
+U-JH,person,Jun Hao Lee,ops_intern,Operations
+U-MLT,person,Mei Ling Tan,ceo,Executive
+U-DW,person,Daniel Wong,it_security,IT
+AG-ORBIT,agent,Orbit,agent_orbit,Executive
+AG-PENNY,agent,Penny,agent_penny,Advisory

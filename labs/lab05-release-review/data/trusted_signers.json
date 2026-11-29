@@ -1,0 +1,5 @@
+{
+  "note": "Fictional list of release-signing keys Tidewren trusts.",
+  "trusted": ["tidewren-build", "pdfrender-maint"],
+  "retired_or_unknown_examples": ["pdfrender-maint-2"]
+}

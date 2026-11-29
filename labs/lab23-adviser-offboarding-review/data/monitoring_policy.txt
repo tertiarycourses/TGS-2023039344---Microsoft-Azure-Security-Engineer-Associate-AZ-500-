@@ -1,0 +1,7 @@
+Tidewren Acceptable Use and Monitoring Policy, extract (fictional; v3.1, every employee acknowledged it on joining).
+4.1 Tidewren monitors company systems and accounts: email, CRM, devices it issues, web traffic through its network.
+4.2 Tidewren does not access employees' personal accounts, personal devices or private social media, and does not ask anyone else to.
+4.3 An investigation of an employee starts only with HR and Legal approval, and is run by people with a need to know.
+4.4 Evidence is preserved by IT under chain of custody. Nobody edits, forwards or comments on the originals.
+4.5 The employee is told what is alleged and is given a fair chance to respond before any finding is made.
+4.6 The DPO assesses any possible personal data breach under the PDPA.

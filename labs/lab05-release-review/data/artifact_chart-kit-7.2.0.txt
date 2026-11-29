@@ -1,0 +1,6 @@
+FICTIONAL PACKAGE MANIFEST FOR A TRAINING EXERCISE
+package: chart-kit
+version: 7.2.0
+summary: Draws allocation charts in Penny's reports
+install_steps: copy files
+maintainer_key: tidewren-build

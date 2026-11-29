@@ -1,0 +1,10 @@
+{
+  "feed": "PasteWatch (fictional third-party paste-site monitoring feed)",
+  "detectedUtc": "2026-11-25T23:50:00Z",
+  "pattern": "Entra ID client secret",
+  "appHint": "svc-penny-reports",
+  "url": "https://paste.example/raw/k3v9q",
+  "severity": "Low",
+  "status": "New",
+  "assignedTo": "nobody"
+}

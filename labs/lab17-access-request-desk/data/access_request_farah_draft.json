@@ -1,0 +1,13 @@
+{
+ "requester": "Farah Lim",
+ "resource": "crm.clients",
+ "action": "export",
+ "columns": [
+  "*"
+ ],
+ "scope": "all",
+ "purpose": "cover Rajesh while he is away",
+ "start": "2026-12-01",
+ "end": "",
+ "approver": "Farah Lim"
+}

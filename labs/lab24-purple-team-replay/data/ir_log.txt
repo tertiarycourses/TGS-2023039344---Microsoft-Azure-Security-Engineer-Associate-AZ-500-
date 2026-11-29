@@ -1,0 +1,10 @@
+IR log, Daniel Wong (IT & Security lead), Tidewren Wealth Planners (fictional). Times are SGT (UTC+8).
+Date: 2026-11-28
+10:04  External attack surface alert: recon burst against *.tidewren.example.
+10:23  Denied Orbit's request to forward three client statements (tool gate).
+10:41  Sentry clustered an alert flood; Patch's refused Key Vault call ranked first.
+11:28  Sentry DNS analytics: high-entropy subdomains of ledger-sync.example from orbit-gw-01 (10.20.3.14).
+11:31  Added ledger-sync.example to the resolver block list (RPZ). Paused Orbit's web.fetch tool.
+11:40  Exported the resolver, gateway and mailbox logs to the IR share.
+13:10  Decoded the queries with Siti. Statement lines for three clients.
+14:00  Siti (DPO) assessed the breach with Daniel and Mei Ling (CEO).

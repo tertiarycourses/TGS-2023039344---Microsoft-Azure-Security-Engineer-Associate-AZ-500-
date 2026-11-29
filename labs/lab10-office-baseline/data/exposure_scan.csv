@@ -1,0 +1,10 @@
+# FICTIONAL lab data. Tidewren's own authorised external scan of its office address, run by Patch on 26 Nov 2026.
+scan_time,ip,port,proto,service,banner,asset,expected
+2026-11-26T22:00:04+08:00,198.51.100.20,500,udp,ike,IKEv2 responder,fw-tw-office (site VPN),yes
+2026-11-26T22:00:04+08:00,198.51.100.20,4500,udp,ipsec-nat-t,IPsec NAT-T,fw-tw-office (site VPN),yes
+2026-11-26T22:00:06+08:00,198.51.100.20,8443,tcp,https-admin,NetHarbor R7 Web Admin (fictional) firmware 4.1.2,fw-tw-office,no
+2026-11-26T22:00:07+08:00,198.51.100.20,23,tcp,telnet,NetHarbor R7 login:,fw-tw-office,no
+2026-11-26T22:00:09+08:00,198.51.100.20,161,udp,snmp,SNMPv2c community 'public' accepted,fw-tw-office,no
+2026-11-26T22:00:10+08:00,198.51.100.20,1900,udp,upnp,UPnP/1.0 IGD,fw-tw-office,no
+2026-11-26T22:00:12+08:00,198.51.100.20,22,tcp,ssh,SSH-2.0-OpenSSH_8.9p1 (port-forward to lnx-tw-admin-01 192.0.2.30),lnx-tw-admin-01,no
+2026-11-26T22:00:13+08:00,198.51.100.20,3389,tcp,rdp,RDP NLA=off host ADV-LT-07 (port-forward to 192.0.2.57),adv-lt-07,no
