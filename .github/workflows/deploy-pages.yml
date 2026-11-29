@@ -11,11 +11,8 @@ concurrency:
   group: pages
   cancel-in-progress: true
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - name: Guard - nothing assessment-related or secret is published
@@ -23,16 +20,25 @@ jobs:
           set -e
           bad=$(git ls-files | grep -Ei '(^|/)(assessment|reference|qa|fgap)/|(^|/)FG_|(^|/)FG-|Assessment_Plan_|(^|/)AP-|(^|/)\.env|Answer to ' || true)
           if [ -n "$bad" ]; then echo "Refusing to publish:"; echo "$bad"; exit 1; fi
-      - name: Assemble site (simulator at /, prompts at /prompts, lab folders at /labs)
+      - name: Assemble site (simulator at /, prompts at /prompts, lab folders merged into /labs)
         run: |
-          mkdir -p _site
+          mkdir -p _site/labs _site/prompts
           cp -R docs/. _site/
-          cp -R prompts _site/prompts
-          cp -R labs _site/labs
+          cp -R labs/. _site/labs/
+          cp -R prompts/. _site/prompts/
           touch _site/.nojekyll
+          test -f _site/labs/lab01-security-programme/LAB-01-Instructions.pdf
+          test -f _site/labs/lab-01.html
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
