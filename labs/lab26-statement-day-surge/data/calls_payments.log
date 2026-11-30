@@ -1,0 +1,83 @@
+# Telephony (staff mobiles and desks), the payments desk, and evidence captured from Siti's phone. Times UTC.
+# in_directory: true = matches the HR staff directory, crm_client = a client number in the CRM, false = unknown. Fictional data.
+2026-11-02T00:00:37Z telephony inbound call to=farah(desk) display='+65 8000 0461' number=+65 8000 0461 in_directory=crm_client duration=00:01:25
+2026-11-02T00:04:50Z telephony inbound call to=siti.rahman(mobile) display='+65 8000 0844' number=+65 8000 0844 in_directory=crm_client duration=00:04:32
+2026-11-02T00:05:08Z telephony inbound call to=farah(desk) display='+65 8000 0733' number=+65 8000 0733 in_directory=crm_client duration=00:02:21
+2026-11-02T00:06:58Z telephony inbound call to=daniel.wong(mobile) display='+65 8000 0665' number=+65 8000 0665 in_directory=crm_client duration=00:03:39
+2026-11-02T00:12:33Z telephony inbound call to=daniel.wong(mobile) display='+65 6109 2874' number=+65 6109 2874 in_directory=false duration=00:09:56
+2026-11-02T00:13:22Z telephony inbound call to=rajesh.kumar(desk) display='+65 8000 0885' number=+65 8000 0885 in_directory=crm_client duration=00:06:23
+2026-11-02T00:15:16Z telephony inbound call to=siti.rahman(mobile) display='+65 8000 0844' number=+65 8000 0844 in_directory=crm_client duration=00:02:58
+2026-11-02T00:15:28Z telephony inbound call to=farah(desk) display='+65 6208 6775' number=+65 6208 6775 in_directory=false duration=00:08:58
+2026-11-02T00:20:10Z payments payee_change request=PCR-1102-00 status=approved by=siti.rahman second_approver=rajesh.kumar callback=directory
+2026-11-02T00:21:10Z telephony inbound call to=ops-desk(desk) display='+65 8000 0762' number=+65 8000 0762 in_directory=crm_client duration=00:07:40
+2026-11-02T00:22:05Z telephony inbound call to=farah(desk) display='+65 8000 0770' number=+65 8000 0770 in_directory=crm_client duration=00:00:20
+2026-11-02T00:22:32Z telephony inbound call to=rajesh.kumar(desk) display='+65 8000 0373' number=+65 8000 0373 in_directory=crm_client duration=00:03:25
+2026-11-02T00:27:26Z telephony inbound call to=daniel.wong(mobile) display='+65 8000 0833' number=+65 8000 0833 in_directory=crm_client duration=00:06:14
+2026-11-02T00:32:12Z telephony inbound call to=daniel.wong(mobile) display='+65 6968 1951' number=+65 6968 1951 in_directory=false duration=00:02:19
+2026-11-02T00:32:27Z telephony inbound call to=farah(desk) display='+65 8000 0720' number=+65 8000 0720 in_directory=crm_client duration=00:03:45
+2026-11-02T00:33:10Z telephony inbound call to=ops-desk(desk) display='+65 8000 0933' number=+65 8000 0933 in_directory=crm_client duration=00:07:29
+2026-11-02T00:38:59Z telephony inbound call to=rajesh.kumar(desk) display='+65 8000 0484' number=+65 8000 0484 in_directory=crm_client duration=00:02:35
+2026-11-02T00:45:00Z payments run batch=PR-0045 payees=8 total_sgd=40,994 approvers=siti.rahman+rajesh.kumar
+2026-11-02T00:48:08Z telephony inbound call to=ops-desk(desk) display='+65 6171 4668' number=+65 6171 4668 in_directory=false duration=00:02:48
+2026-11-02T00:50:38Z telephony inbound call to=farah(desk) display='+65 8000 0543' number=+65 8000 0543 in_directory=crm_client duration=00:01:25
+2026-11-02T00:51:48Z telephony inbound call to=daniel.wong(mobile) display='+65 8000 0456' number=+65 8000 0456 in_directory=crm_client duration=00:00:15
+2026-11-02T00:54:09Z telephony inbound call to=siti.rahman(mobile) display='+65 8000 0614' number=+65 8000 0614 in_directory=crm_client duration=00:06:28
+2026-11-02T00:56:38Z telephony inbound call to=siti.rahman(mobile) display='+65 6364 7464' number=+65 6364 7464 in_directory=false duration=00:00:49
+2026-11-02T01:00:32Z telephony inbound call to=rajesh.kumar(desk) display='+65 8000 0939' number=+65 8000 0939 in_directory=crm_client duration=00:09:55
+2026-11-02T01:02:19Z telephony inbound call to=farah(desk) display='+65 8000 0473' number=+65 8000 0473 in_directory=crm_client duration=00:07:29
+2026-11-02T01:03:56Z telephony inbound call to=farah(desk) display='+65 8000 0801' number=+65 8000 0801 in_directory=crm_client duration=00:04:20
+2026-11-02T01:08:37Z telephony inbound call to=daniel.wong(mobile) display='+65 8000 0435' number=+65 8000 0435 in_directory=crm_client duration=00:02:17
+2026-11-02T01:08:50Z telephony inbound call to=ops-desk(desk) display='+65 8000 0490' number=+65 8000 0490 in_directory=crm_client duration=00:09:43
+2026-11-02T01:11:31Z telephony inbound call to=siti.rahman(mobile) display='+65 8000 0810' number=+65 8000 0810 in_directory=crm_client duration=00:03:52
+2026-11-02T01:15:22Z telephony inbound call to=siti.rahman(mobile) display='Mei Ling' number=+65 8000 0104 in_directory=true duration=00:01:12
+2026-11-02T01:16:37Z telephony inbound call to=rajesh.kumar(desk) display='+65 8000 0767' number=+65 8000 0767 in_directory=crm_client duration=00:05:32
+2026-11-02T01:20:19Z telephony inbound call to=daniel.wong(mobile) display='+65 6819 6268' number=+65 6819 6268 in_directory=false duration=00:09:11
+2026-11-02T01:20:28Z telephony inbound call to=daniel.wong(mobile) display='+65 8000 0878' number=+65 8000 0878 in_directory=crm_client duration=00:04:13
+2026-11-02T01:21:17Z telephony inbound call to=rajesh.kumar(desk) display='+65 8000 0426' number=+65 8000 0426 in_directory=crm_client duration=00:03:56
+2026-11-02T01:25:14Z telephony inbound call to=ops-desk(desk) display='+65 8000 0710' number=+65 8000 0710 in_directory=crm_client duration=00:00:28
+2026-11-02T01:26:28Z telephony inbound call to=rajesh.kumar(desk) display='+65 8000 0754' number=+65 8000 0754 in_directory=crm_client duration=00:06:27
+2026-11-02T01:28:56Z telephony inbound call to=siti.rahman(mobile) display='+65 8000 0967' number=+65 8000 0967 in_directory=crm_client duration=00:09:43
+2026-11-02T01:30:18Z telephony inbound call to=daniel.wong(mobile) display='+65 8000 0378' number=+65 8000 0378 in_directory=crm_client duration=00:05:13
+2026-11-02T01:37:39Z telephony inbound call to=ops-desk(desk) display='+65 8000 0578' number=+65 8000 0578 in_directory=crm_client duration=00:00:26
+2026-11-02T01:38:58Z telephony inbound call to=rajesh.kumar(desk) display='+65 8000 0359' number=+65 8000 0359 in_directory=crm_client duration=00:03:27
+2026-11-02T01:40:02Z telephony inbound call to=rajesh.kumar(desk) display='+65 8000 0562' number=+65 8000 0562 in_directory=crm_client duration=00:02:59
+2026-11-02T01:40:05Z payments payee_change request=PCR-1102-03 status=approved by=siti.rahman second_approver=rajesh.kumar callback=directory
+2026-11-02T01:42:30Z telephony inbound call to=siti.rahman(mobile) display='+65 8000 0861' number=+65 8000 0861 in_directory=crm_client duration=00:08:22
+2026-11-02T01:42:41Z telephony inbound call to=rajesh.kumar(desk) display='+65 8000 0400' number=+65 8000 0400 in_directory=crm_client duration=00:03:55
+2026-11-02T01:46:58Z telephony inbound call to=farah(desk) display='+65 8000 0598' number=+65 8000 0598 in_directory=crm_client duration=00:05:17
+2026-11-02T01:50:00Z payments run batch=PR-0150 payees=13 total_sgd=28,110 approvers=siti.rahman+rajesh.kumar
+2026-11-02T01:53:13Z telephony inbound call to=farah(desk) display='+65 8000 0733' number=+65 8000 0733 in_directory=crm_client duration=00:07:38
+2026-11-02T01:57:51Z telephony inbound call to=farah(desk) display='+65 6392 4269' number=+65 6392 4269 in_directory=false duration=00:09:55
+2026-11-02T01:58:06Z telephony inbound call to=daniel.wong(mobile) display='+65 8000 0354' number=+65 8000 0354 in_directory=crm_client duration=00:07:15
+2026-11-02T01:59:35Z telephony inbound call to=ops-desk(desk) display='+65 8000 0399' number=+65 8000 0399 in_directory=crm_client duration=00:06:13
+2026-11-02T02:05:46Z telephony inbound call to=ops-desk(desk) display='+65 8000 0508' number=+65 8000 0508 in_directory=crm_client duration=00:06:39
+2026-11-02T02:06:52Z telephony inbound call to=rajesh.kumar(desk) display='+65 8000 0692' number=+65 8000 0692 in_directory=crm_client duration=00:07:42
+2026-11-02T02:17:39Z telephony inbound call to=farah(desk) display='+65 8000 0830' number=+65 8000 0830 in_directory=crm_client duration=00:09:43
+2026-11-02T02:19:05Z telephony inbound call to=rajesh.kumar(desk) display='+65 8000 0779' number=+65 8000 0779 in_directory=crm_client duration=00:01:52
+2026-11-02T02:19:43Z telephony inbound call to=farah(desk) display='+65 8000 0472' number=+65 8000 0472 in_directory=crm_client duration=00:05:46
+2026-11-02T02:20:00Z telephony inbound call to=siti.rahman(mobile) display='Mei Ling' number=+65 9xxx xx04 in_directory=false duration=00:02:41
+2026-11-02T02:21:13Z telephony inbound call to=siti.rahman(mobile) display='+65 8000 0412' number=+65 8000 0412 in_directory=crm_client duration=00:07:44
+2026-11-02T02:21:30Z evidence WhatsApp from=+65 9xxx xx04 attachment=Payee_Change_Approval.pdf pages=1 text='Please action before 11am. Keep this discreet.'
+2026-11-02T02:22:10Z payments payee_change request=PCR-1102-01 status=requested by=siti.rahman payee='Harbour Escrow Services' amount_sgd=186,000 source=voice+whatsapp
+2026-11-02T02:24:00Z payments payee_change request=PCR-1102-01 status=rejected by=siti.rahman reason='callback to directory number: not requested by CEO'
+2026-11-02T02:26:26Z telephony inbound call to=ops-desk(desk) display='+65 8000 0350' number=+65 8000 0350 in_directory=crm_client duration=00:08:33
+2026-11-02T02:30:42Z telephony inbound call to=farah(desk) display='+65 8000 0861' number=+65 8000 0861 in_directory=crm_client duration=00:04:48
+2026-11-02T02:34:31Z telephony inbound call to=farah(desk) display='+65 8000 0756' number=+65 8000 0756 in_directory=crm_client duration=00:00:32
+2026-11-02T02:34:55Z telephony inbound call to=rajesh.kumar(desk) display='+65 8000 0405' number=+65 8000 0405 in_directory=crm_client duration=00:07:10
+2026-11-02T02:43:52Z telephony inbound call to=rajesh.kumar(desk) display='+65 8000 0610' number=+65 8000 0610 in_directory=crm_client duration=00:00:56
+2026-11-02T02:45:00Z payments run batch=PR-0245 payees=11 total_sgd=50,403 approvers=siti.rahman+rajesh.kumar
+2026-11-02T02:51:30Z payments payee_change request=PCR-1102-04 status=pending by=siti.rahman second_approver=- callback=directory
+2026-11-02T02:51:55Z telephony inbound call to=daniel.wong(mobile) display='+65 6721 6520' number=+65 6721 6520 in_directory=false duration=00:09:31
+2026-11-02T02:52:16Z telephony inbound call to=siti.rahman(mobile) display='+65 8000 0807' number=+65 8000 0807 in_directory=crm_client duration=00:01:45
+2026-11-02T02:54:16Z telephony inbound call to=farah(desk) display='+65 8000 0560' number=+65 8000 0560 in_directory=crm_client duration=00:05:54
+2026-11-02T02:54:58Z telephony inbound call to=ops-desk(desk) display='+65 6282 2328' number=+65 6282 2328 in_directory=false duration=00:07:54
+2026-11-02T02:55:24Z telephony inbound call to=daniel.wong(mobile) display='+65 8000 0561' number=+65 8000 0561 in_directory=crm_client duration=00:07:27
+2026-11-02T02:58:08Z telephony inbound call to=daniel.wong(mobile) display='+65 8000 0905' number=+65 8000 0905 in_directory=crm_client duration=00:09:31
+2026-11-02T02:59:32Z telephony inbound call to=rajesh.kumar(desk) display='+65 8000 0655' number=+65 8000 0655 in_directory=crm_client duration=00:09:28
+2026-11-02T03:01:23Z telephony inbound call to=siti.rahman(mobile) display='+65 8000 0486' number=+65 8000 0486 in_directory=crm_client duration=00:05:24
+2026-11-02T03:02:50Z telephony inbound call to=siti.rahman(mobile) display='+65 8000 0939' number=+65 8000 0939 in_directory=crm_client duration=00:09:55
+2026-11-02T03:06:13Z telephony inbound call to=farah(desk) display='+65 8000 0810' number=+65 8000 0810 in_directory=crm_client duration=00:07:10
+2026-11-02T03:07:14Z telephony inbound call to=farah(desk) display='+65 6302 7776' number=+65 6302 7776 in_directory=false duration=00:03:41
+2026-11-02T03:07:28Z telephony inbound call to=rajesh.kumar(desk) display='+65 8000 0316' number=+65 8000 0316 in_directory=crm_client duration=00:08:32
+2026-11-02T03:08:40Z telephony inbound call to=daniel.wong(mobile) display='+65 6210 2794' number=+65 6210 2794 in_directory=false duration=00:07:28
+2026-11-02T03:08:50Z telephony inbound call to=daniel.wong(mobile) display='+65 6322 5164' number=+65 6322 5164 in_directory=false duration=00:02:14

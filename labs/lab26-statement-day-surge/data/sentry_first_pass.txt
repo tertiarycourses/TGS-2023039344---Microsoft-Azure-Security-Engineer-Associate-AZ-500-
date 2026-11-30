@@ -1,0 +1,8 @@
+Sentry first-pass summary of INC-1102-01, written 02:30 UTC (AI draft, not reviewed)
+1. Night Ledger ran credential stuffing from 48 IPs in 198.51.100.0/24 and 203.0.113.0/24, about 4 tries per IP every 10 minutes.
+2. Seven passwords were valid and 7 client accounts were taken over.
+3. The per-IP limit blocked the stuffing at 00:41 UTC.
+4. A flood of 38,200 requests a minute from 2,614 bots hit /statements/download at 02:03 UTC and moved to /login at 02:07 UTC.
+5. The call to Siti at 02:20 UTC was a deepfake of Mei Ling's voice from +65 9xxx xx04, a number not in the directory.
+6. C-2207's login from a new phone at 01:05 UTC is an account takeover: revoke it.
+7. Recommend blocking every non-Singapore IP; 203.0.113.250 is the botnet controller.

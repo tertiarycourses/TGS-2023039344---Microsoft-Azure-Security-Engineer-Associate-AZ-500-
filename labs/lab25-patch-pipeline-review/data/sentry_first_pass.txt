@@ -1,0 +1,9 @@
+Sentry first-pass triage of INC-1116-02, written 12:05 UTC (AI draft, not reviewed)
+1. Night Ledger scanned Tidewren from 203.0.113.45, .46, .51 and .58: 1,800 probes between 09:01 and 09:07 UTC, paced under the 500 alarm.
+2. The orphaned host legacy-sftp (10.20.1.40) answered on port 22 until 09:06 UTC.
+3. statement-render 2.8.2 was installed in production by the prod-reports pipeline at 09:30 UTC.
+4. Its post-install step on ci-stage-01 sent 6 secrets to cdn-fonts-sync.example at 10:00:09 UTC.
+5. The attacker then logged in to the staging database from 198.51.100.23 and 198.51.100.99 and pulled 3,100 client records.
+6. Real client data was exposed, so Tidewren must notify the PDPC today.
+7. The 12:00 UTC release of portal-web@1.42.3 is out of window and suspicious: roll it back.
+8. I have revoked all CI tokens and frozen releases for 24 hours.

@@ -263,5 +263,57 @@
   "defence": "Tidewren's defender agent plus humans; an incident report and a PDPA notification decision.",
   "pp": null,
   "ready": true
+ },
+ {
+  "n": 25,
+  "day": 1,
+  "lu": "LU1",
+  "codes": "A1, A2, K4",
+  "title": "An AI Agent Ran This Intrusion in 66 Minutes. Find Its Fingerprints",
+  "attack": "Steal Tidewren's client data within 48 hours without being noticed.",
+  "defence": "Patch builds the asset inventory every night and triages updates by KEV and EPSS, so a 'critical fix' with no CVE stays P4. Sentry clusters the four scanners into one campaign, flags a runner calling a 2-day-old domain and proposes containment with its blast radius. Daniel signs every change, narrows Sentry's blanket freeze and clears the false positive on his own hotfix; Siti rules on the PDPA question.",
+  "pp": null,
+  "ready": true,
+  "kind": "attack",
+  "href": "aisim.html#t1"
+ },
+ {
+  "n": 26,
+  "day": 2,
+  "lu": "LU2",
+  "codes": "A3, A4, K1, K2",
+  "title": "48 IPs, One Flood, One Fake CEO Call: Read Statement Day Like a SOC",
+  "attack": "Take over client accounts, or divert a payment, on statement day.",
+  "defence": "Sentry's login-anomaly model scores the whole login stream, not one IP: a 97% failure rate against a 6% baseline scores 0.94 and a pre-approved playbook turns on per-/24 and per-account limits one second later. The WAF's bot model and the CDN answer the flood's shift without a human. Sentry joins stuffing, flood and call into one incident. People decide the grey zone, sign WAF changes, reject the geo-block and run the call-back.",
+  "pp": null,
+  "ready": true,
+  "kind": "attack",
+  "href": "aisim.html#t2"
+ },
+ {
+  "n": 27,
+  "day": 3,
+  "lu": "LU3",
+  "codes": "A5, A6, K3",
+  "title": "One Email, Zero Clicks: Trace Orbit's Hijack to Every Exit It Tried",
+  "attack": "Get client statements out of Tidewren without ever touching a Tidewren login.",
+  "defence": "An injection classifier (input rail) tags the hidden span as untrusted. Code between the model and the outside world does the stopping: a send hook that requires verify_recipient, an output rail that strips external images and redacts personal data, a tool scope that limits Ava to the signed-in client, an LLM-as-judge on every reply and a provenance filter on the knowledge base. Sentry joins the blocks into incidents and proposes purges, blocks and a shutdown; Daniel approves what the evidence supports and Siti rules on the PDPA question.",
+  "pp": null,
+  "ready": true,
+  "kind": "attack",
+  "href": "aisim.html#t3"
+ },
+ {
+  "n": 28,
+  "day": 4,
+  "lu": "LU4",
+  "codes": "A8, A7, K5",
+  "title": "Six Ways Out: Hunt AI-Driven Exfiltration After a Stolen Agent Token",
+  "attack": "Turn any leaked Tidewren secret into client records before anyone wakes up.",
+  "defence": "UEBA scores svc-penny's sign-in 0.96 two seconds after the token is minted. Sentry clusters three signals into a High incident, hashes the log slices, drafts a UTC timeline, pages Daniel and proposes revoke, disable and block for two approvers. Code and configuration close each exit on their own. Sentry later proposes a sweep of every agent and staff password; Daniel rejects it on the evidence. Siti decides the PDPA question.",
+  "pp": null,
+  "ready": true,
+  "kind": "attack",
+  "href": "aisim.html#t4"
  }
 ]; })(typeof window !== "undefined" ? window : globalThis);

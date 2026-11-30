@@ -1,0 +1,7 @@
+# siem: Sentry alerts and proposals. Human decisions are not in this file. Times UTC.
+2026-11-10T00:41:10Z SENTRY alert=MAIL-SPF-FAIL-BURST domain=bulk-offers.example count=25 score=0.14 action=log
+2026-11-10T01:53:10Z SENTRY incident=INC-1110-01 signals=[send_deny,output_strip] source_msg=<a81f@limfamily-office.example> proposal=[purge_from_orbit_memory,block_sender_domain] action=ask
+2026-11-10T02:17:30Z SENTRY incident=INC-1110-02 proposal=disable_agent(ava,24h) impact='~900 client chats/day' action=ask
+2026-11-10T02:44:00Z SENTRY alert=AGENT-TOKEN-NEAR-EXPIRY agent=patch days_left=8 score=0.05 action=log
+2026-11-10T03:41:00Z SENTRY alert=INPUT-RAIL-HOLD doc=Q4_Outlook_RK.docx author=rajesh.kumar score=0.83 action=ask
+2026-11-10T05:12:30Z SENTRY alert=VPN-NEW-DEVICE user=siti.rahman score=0.27 action=log

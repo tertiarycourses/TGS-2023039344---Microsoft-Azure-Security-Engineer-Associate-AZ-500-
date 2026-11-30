@@ -96,11 +96,15 @@ LOOPS = {
 
 def main():
     sys.path.insert(0, str(BUILD))
-    flows = {}
+    flows, skipped = {}, []
     for d in ("day1", "day2", "day3", "day4"):
         mod = importlib.import_module("labs." + d)
         for lab in mod.LABS:
             n = lab["num"]
+            # Labs 25-28 (realistic AI attack labs) run on docs/aisim.html, not a sims/lab-NN.js page: skip them.
+            if lab.get("aisim") or not (DOCS / "sims" / ("lab-%02d.js" % n)).exists() or not lab.get("flow"):
+                skipped.append(n)
+                continue
             flows["lab-%02d" % n] = {
                 "n": n, "title": lab["title"],
                 "flow": [{"icon": i, "title": t, "text": x, "who": w} for (i, t, x, w) in lab["flow"]],
@@ -116,9 +120,10 @@ def main():
           + json.dumps(flows, ensure_ascii=False, indent=1)
           + "; })(typeof window !== \"undefined\" ? window : globalThis);\n")
     (DOCS / "assets" / "flows.js").write_text(js, encoding="utf-8")
-    print("RESULT: %s - wrote docs/assets/flows.js: %d labs, %d with an agent tool loop (%s)%s" % (
+    print("RESULT: %s - wrote docs/assets/flows.js: %d labs, %d with an agent tool loop (%s)%s%s" % (
         "FAIL" if bad or len(flows) != 24 else "OK", len(flows), sum(1 for v in flows.values() if v["loop"]),
-        ", ".join(str(v["n"]) for v in flows.values() if v["loop"]), "; bad flow length: " + ", ".join(bad) if bad else ""))
+        ", ".join(str(v["n"]) for v in flows.values() if v["loop"]), "; bad flow length: " + ", ".join(bad) if bad else "",
+        "; skipped (no sims module, e.g. aisim labs): " + ", ".join(map(str, skipped)) if skipped else ""))
     return 1 if bad or len(flows) != 24 else 0
 
 

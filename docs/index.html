@@ -62,6 +62,17 @@
     </ol>
   </section>
 
+  <section class="card" id="aisim" aria-labelledby="ash">
+    <h2 id="ash">Incident replay: watch an AI attack unfold, and the AI that answers it</h2>
+    <p>Four realistic scenarios, one per topic, each tied to public real-world cases. A simulation clock plays every event with the log line a SOC would see; a live map shows systems probed, compromised and contained; and when containment needs a person, the replay stops for your decision.</p>
+    <div class="rb-hub">
+      <a href="aisim.html#t1"><span>Topic 1 · replay</span>Supply chain and the patch window</a>
+      <a href="aisim.html#t2"><span>Topic 2 · replay</span>AI-paced attacks on the client portal</a>
+      <a href="aisim.html#t3"><span>Topic 3 · replay</span>Prompt injection against Tidewren's agents</a>
+      <a href="aisim.html#t4"><span>Topic 4 · replay</span>A stolen agent token, investigated</a>
+    </div>
+  </section>
+
   <section class="card" id="redblue" aria-labelledby="rbh">
     <h2 id="rbh">Red team vs Blue team: AI attacks, AI defends, code keeps score</h2>
     <p>Four turn-based games, one per topic. Night Ledger's agent picks a move each round; Tidewren's agent sees only the alerts and picks a control; a referee in code applies both and holds high-impact moves for your Approve or Reject. Demo mode needs no key.</p>
@@ -102,15 +113,17 @@
   [1, 2, 3, 4].forEach(function (d) {
     var list = labs.filter(function (l) { return l.day === d; });
     html += '<section class="day" aria-labelledby="day' + d + '"><h2 id="day' + d + '">' + esc(DAYS[d].title) + '</h2><p class="pitch">' + esc(DAYS[d].pitch) + '</p>' +
-      '<p class="rb-link"><a href="redblue.html#t' + d + '">Red vs Blue, Topic ' + d + ': ' + esc(RBT[d]) + ' →</a></p><div class="labs">';
+      '<p class="rb-link"><a href="aisim.html#t' + d + '">Incident replay, Topic ' + d + ' →</a> · <a href="redblue.html#t' + d + '">Red vs Blue, Topic ' + d + ': ' + esc(RBT[d]) + ' →</a></p><div class="labs">';
     list.forEach(function (l) {
       var nn = (l.n < 10 ? "0" : "") + l.n;
-      html += '<a class="labcard" href="labs/lab-' + nn + '.html">' +
+      var atk = l.kind === "attack";
+      html += '<a class="labcard' + (atk ? " attack" : "") + '" href="' + (atk && l.href ? esc(l.href) : "labs/lab-" + nn + ".html") + '">' +
         '<span class="num">Lab ' + nn + " · " + esc(l.lu) + " · " + esc(l.codes) + "</span>" +
         "<h3>" + esc(l.title) + "</h3>" +
-        '<span class="line"><b>Attack:</b> ' + esc(l.attack) + "</span>" +
-        '<span class="line"><b>Defence:</b> ' + esc(l.defence) + "</span>" +
-        '<span class="meta">' + (l.ready ? '<span class="badge ready">Ready</span>' : '<span class="badge soon">In build</span>') + "</span></a>";
+        (l.attack ? '<span class="line"><b>Attack:</b> ' + esc(l.attack) + "</span>" : "") +
+        (l.defence ? '<span class="line"><b>Defence:</b> ' + esc(l.defence) + "</span>" : "") +
+        (atk ? '<span class="line">Runs in the incident replay: every event, its log line, the live system map and your human gates.</span>' : "") +
+        '<span class="meta">' + (atk ? '<span class="badge attack">Realistic AI attack lab</span>' : (l.ready ? '<span class="badge ready">Ready</span>' : '<span class="badge soon">In build</span>')) + "</span></a>";
     });
     html += "</div></section>";
   });

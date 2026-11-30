@@ -1,0 +1,5 @@
+change,approved_on,approved_by,window_utc,scope
+CHG-1118-02,2026-11-18,daniel.wong,2026-11-19T02:00Z-03:00Z,rotate TLS certificate on portal-web
+CHG-1120-01,2026-11-19,daniel.wong,2026-11-20T03:00Z-03:30Z,Ava prompt update v2.8 (bench pass ref nightly-2026-11-19)
+CHG-1120-04,2026-11-18,daniel.wong,2026-11-20T19:30Z-20:30Z,move svc-patch to new jump host 10.20.5.25 (old host 10.20.5.20 retired)
+CHG-1121-01,2026-11-19,siti.rahman,2026-11-21T06:00Z-06:30Z,CRM export cap review (svc-penny 1000 rows/h stays)

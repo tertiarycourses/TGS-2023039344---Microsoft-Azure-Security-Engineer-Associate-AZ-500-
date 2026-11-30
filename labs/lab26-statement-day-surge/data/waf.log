@@ -1,0 +1,768 @@
+# waf-edge-01 (WAF + CDN in front of portal.tidewren.example): one summary per path per minute, plus rule events. Times UTC. Fictional data.
+2026-11-02T00:00:00Z PASS rule=l7-rate path=/statements/download rpm=88 srcs=29 mode=Detection action=none
+2026-11-02T00:00:00Z PASS rule=l7-rate path=/login rpm=68 srcs=22 mode=Detection action=none
+2026-11-02T00:00:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Detection action=none
+2026-11-02T00:00:00Z PASS rule=l7-rate path=/portal rpm=91 srcs=30 mode=Detection action=none
+2026-11-02T00:01:00Z PASS rule=l7-rate path=/statements/download rpm=83 srcs=27 mode=Detection action=none
+2026-11-02T00:01:00Z PASS rule=l7-rate path=/login rpm=57 srcs=20 mode=Detection action=none
+2026-11-02T00:01:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T00:01:00Z PASS rule=l7-rate path=/portal rpm=87 srcs=29 mode=Detection action=none
+2026-11-02T00:02:00Z PASS rule=l7-rate path=/statements/download rpm=97 srcs=32 mode=Detection action=none
+2026-11-02T00:02:00Z PASS rule=l7-rate path=/login rpm=58 srcs=20 mode=Detection action=none
+2026-11-02T00:02:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Detection action=none
+2026-11-02T00:02:00Z PASS rule=l7-rate path=/portal rpm=79 srcs=26 mode=Detection action=none
+2026-11-02T00:03:00Z PASS rule=l7-rate path=/statements/download rpm=82 srcs=27 mode=Detection action=none
+2026-11-02T00:03:00Z PASS rule=l7-rate path=/login rpm=74 srcs=24 mode=Detection action=none
+2026-11-02T00:03:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T00:03:00Z PASS rule=l7-rate path=/portal rpm=85 srcs=28 mode=Detection action=none
+2026-11-02T00:04:00Z PASS rule=l7-rate path=/statements/download rpm=81 srcs=27 mode=Detection action=none
+2026-11-02T00:04:00Z PASS rule=l7-rate path=/login rpm=72 srcs=24 mode=Detection action=none
+2026-11-02T00:04:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T00:04:00Z PASS rule=l7-rate path=/portal rpm=87 srcs=29 mode=Detection action=none
+2026-11-02T00:05:00Z PASS rule=l7-rate path=/statements/download rpm=87 srcs=29 mode=Detection action=none
+2026-11-02T00:05:00Z PASS rule=l7-rate path=/login rpm=61 srcs=20 mode=Detection action=none
+2026-11-02T00:05:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T00:05:00Z PASS rule=l7-rate path=/portal rpm=93 srcs=31 mode=Detection action=none
+2026-11-02T00:06:00Z PASS rule=l7-rate path=/statements/download rpm=103 srcs=34 mode=Detection action=none
+2026-11-02T00:06:00Z PASS rule=l7-rate path=/login rpm=60 srcs=20 mode=Detection action=none
+2026-11-02T00:06:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T00:06:00Z PASS rule=l7-rate path=/portal rpm=77 srcs=25 mode=Detection action=none
+2026-11-02T00:07:00Z PASS rule=l7-rate path=/statements/download rpm=85 srcs=28 mode=Detection action=none
+2026-11-02T00:07:00Z PASS rule=l7-rate path=/login rpm=66 srcs=22 mode=Detection action=none
+2026-11-02T00:07:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=11 srcs=20 mode=Detection action=none
+2026-11-02T00:07:00Z PASS rule=l7-rate path=/portal rpm=103 srcs=34 mode=Detection action=none
+2026-11-02T00:08:00Z PASS rule=l7-rate path=/statements/download rpm=83 srcs=27 mode=Detection action=none
+2026-11-02T00:08:00Z PASS rule=l7-rate path=/login rpm=71 srcs=23 mode=Detection action=none
+2026-11-02T00:08:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Detection action=none
+2026-11-02T00:08:00Z PASS rule=l7-rate path=/portal rpm=99 srcs=33 mode=Detection action=none
+2026-11-02T00:09:00Z PASS rule=l7-rate path=/statements/download rpm=79 srcs=26 mode=Detection action=none
+2026-11-02T00:09:00Z PASS rule=l7-rate path=/login rpm=56 srcs=20 mode=Detection action=none
+2026-11-02T00:09:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T00:09:00Z PASS rule=l7-rate path=/portal rpm=86 srcs=28 mode=Detection action=none
+2026-11-02T00:10:00Z PASS rule=l7-rate path=/statements/download rpm=103 srcs=34 mode=Detection action=none
+2026-11-02T00:10:00Z PASS rule=l7-rate path=/login rpm=58 srcs=20 mode=Detection action=none
+2026-11-02T00:10:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T00:10:00Z PASS rule=l7-rate path=/portal rpm=102 srcs=34 mode=Detection action=none
+2026-11-02T00:11:00Z PASS rule=l7-rate path=/statements/download rpm=92 srcs=30 mode=Detection action=none
+2026-11-02T00:11:00Z PASS rule=l7-rate path=/login rpm=55 srcs=20 mode=Detection action=none
+2026-11-02T00:11:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T00:11:00Z PASS rule=l7-rate path=/portal rpm=79 srcs=26 mode=Detection action=none
+2026-11-02T00:12:00Z PASS rule=l7-rate path=/statements/download rpm=96 srcs=32 mode=Detection action=none
+2026-11-02T00:12:00Z PASS rule=l7-rate path=/login rpm=55 srcs=20 mode=Detection action=none
+2026-11-02T00:12:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T00:12:00Z PASS rule=l7-rate path=/portal rpm=104 srcs=34 mode=Detection action=none
+2026-11-02T00:13:00Z PASS rule=l7-rate path=/statements/download rpm=89 srcs=29 mode=Detection action=none
+2026-11-02T00:13:00Z PASS rule=l7-rate path=/login rpm=70 srcs=23 mode=Detection action=none
+2026-11-02T00:13:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T00:13:00Z PASS rule=l7-rate path=/portal rpm=94 srcs=31 mode=Detection action=none
+2026-11-02T00:14:00Z PASS rule=l7-rate path=/statements/download rpm=103 srcs=34 mode=Detection action=none
+2026-11-02T00:14:00Z PASS rule=l7-rate path=/login rpm=74 srcs=24 mode=Detection action=none
+2026-11-02T00:14:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Detection action=none
+2026-11-02T00:14:00Z PASS rule=l7-rate path=/portal rpm=96 srcs=32 mode=Detection action=none
+2026-11-02T00:15:00Z PASS rule=l7-rate path=/statements/download rpm=87 srcs=29 mode=Detection action=none
+2026-11-02T00:15:00Z PASS rule=l7-rate path=/login rpm=55 srcs=20 mode=Detection action=none
+2026-11-02T00:15:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T00:15:00Z PASS rule=l7-rate path=/portal rpm=83 srcs=27 mode=Detection action=none
+2026-11-02T00:16:00Z PASS rule=l7-rate path=/statements/download rpm=88 srcs=29 mode=Detection action=none
+2026-11-02T00:16:00Z PASS rule=l7-rate path=/login rpm=65 srcs=21 mode=Detection action=none
+2026-11-02T00:16:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=11 srcs=20 mode=Detection action=none
+2026-11-02T00:16:00Z PASS rule=l7-rate path=/portal rpm=102 srcs=34 mode=Detection action=none
+2026-11-02T00:17:00Z PASS rule=l7-rate path=/statements/download rpm=88 srcs=29 mode=Detection action=none
+2026-11-02T00:17:00Z PASS rule=l7-rate path=/login rpm=70 srcs=23 mode=Detection action=none
+2026-11-02T00:17:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T00:17:00Z PASS rule=l7-rate path=/portal rpm=89 srcs=29 mode=Detection action=none
+2026-11-02T00:18:00Z PASS rule=l7-rate path=/statements/download rpm=102 srcs=34 mode=Detection action=none
+2026-11-02T00:18:00Z PASS rule=l7-rate path=/login rpm=62 srcs=20 mode=Detection action=none
+2026-11-02T00:18:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Detection action=none
+2026-11-02T00:18:00Z PASS rule=l7-rate path=/portal rpm=104 srcs=34 mode=Detection action=none
+2026-11-02T00:19:00Z PASS rule=l7-rate path=/statements/download rpm=86 srcs=28 mode=Detection action=none
+2026-11-02T00:19:00Z PASS rule=l7-rate path=/login rpm=61 srcs=20 mode=Detection action=none
+2026-11-02T00:19:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T00:19:00Z PASS rule=l7-rate path=/portal rpm=96 srcs=32 mode=Detection action=none
+2026-11-02T00:20:00Z PASS rule=l7-rate path=/statements/download rpm=78 srcs=26 mode=Detection action=none
+2026-11-02T00:20:00Z PASS rule=l7-rate path=/login rpm=67 srcs=22 mode=Detection action=none
+2026-11-02T00:20:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T00:20:00Z PASS rule=l7-rate path=/portal rpm=82 srcs=27 mode=Detection action=none
+2026-11-02T00:21:00Z PASS rule=l7-rate path=/statements/download rpm=94 srcs=31 mode=Detection action=none
+2026-11-02T00:21:00Z PASS rule=l7-rate path=/login rpm=71 srcs=23 mode=Detection action=none
+2026-11-02T00:21:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T00:21:00Z PASS rule=l7-rate path=/portal rpm=96 srcs=32 mode=Detection action=none
+2026-11-02T00:22:00Z PASS rule=l7-rate path=/statements/download rpm=87 srcs=29 mode=Detection action=none
+2026-11-02T00:22:00Z PASS rule=l7-rate path=/login rpm=59 srcs=20 mode=Detection action=none
+2026-11-02T00:22:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=11 srcs=20 mode=Detection action=none
+2026-11-02T00:22:00Z PASS rule=l7-rate path=/portal rpm=101 srcs=33 mode=Detection action=none
+2026-11-02T00:23:00Z PASS rule=l7-rate path=/statements/download rpm=94 srcs=31 mode=Detection action=none
+2026-11-02T00:23:00Z PASS rule=l7-rate path=/login rpm=64 srcs=21 mode=Detection action=none
+2026-11-02T00:23:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T00:23:00Z PASS rule=l7-rate path=/portal rpm=88 srcs=29 mode=Detection action=none
+2026-11-02T00:24:00Z PASS rule=l7-rate path=/statements/download rpm=102 srcs=34 mode=Detection action=none
+2026-11-02T00:24:00Z PASS rule=l7-rate path=/login rpm=60 srcs=20 mode=Detection action=none
+2026-11-02T00:24:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T00:24:00Z PASS rule=l7-rate path=/portal rpm=103 srcs=34 mode=Detection action=none
+2026-11-02T00:25:00Z PASS rule=l7-rate path=/statements/download rpm=97 srcs=32 mode=Detection action=none
+2026-11-02T00:25:00Z PASS rule=l7-rate path=/login rpm=56 srcs=20 mode=Detection action=none
+2026-11-02T00:25:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T00:25:00Z PASS rule=l7-rate path=/portal rpm=88 srcs=29 mode=Detection action=none
+2026-11-02T00:26:00Z PASS rule=l7-rate path=/statements/download rpm=92 srcs=30 mode=Detection action=none
+2026-11-02T00:26:00Z PASS rule=l7-rate path=/login rpm=72 srcs=24 mode=Detection action=none
+2026-11-02T00:26:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T00:26:00Z PASS rule=l7-rate path=/portal rpm=97 srcs=32 mode=Detection action=none
+2026-11-02T00:27:00Z PASS rule=l7-rate path=/statements/download rpm=103 srcs=34 mode=Detection action=none
+2026-11-02T00:27:00Z PASS rule=l7-rate path=/login rpm=73 srcs=24 mode=Detection action=none
+2026-11-02T00:27:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Detection action=none
+2026-11-02T00:27:00Z PASS rule=l7-rate path=/portal rpm=101 srcs=33 mode=Detection action=none
+2026-11-02T00:28:00Z PASS rule=l7-rate path=/statements/download rpm=78 srcs=26 mode=Detection action=none
+2026-11-02T00:28:00Z PASS rule=l7-rate path=/login rpm=73 srcs=24 mode=Detection action=none
+2026-11-02T00:28:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T00:28:00Z PASS rule=l7-rate path=/portal rpm=82 srcs=27 mode=Detection action=none
+2026-11-02T00:29:00Z PASS rule=l7-rate path=/statements/download rpm=103 srcs=34 mode=Detection action=none
+2026-11-02T00:29:00Z PASS rule=l7-rate path=/login rpm=63 srcs=21 mode=Detection action=none
+2026-11-02T00:29:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Detection action=none
+2026-11-02T00:29:00Z PASS rule=l7-rate path=/portal rpm=88 srcs=29 mode=Detection action=none
+2026-11-02T00:30:00Z PASS rule=l7-rate path=/statements/download rpm=90 srcs=30 mode=Detection action=none
+2026-11-02T00:30:00Z PASS rule=l7-rate path=/login rpm=74 srcs=24 mode=Detection action=none
+2026-11-02T00:30:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T00:30:00Z PASS rule=l7-rate path=/portal rpm=101 srcs=33 mode=Detection action=none
+2026-11-02T00:31:00Z PASS rule=l7-rate path=/statements/download rpm=83 srcs=27 mode=Detection action=none
+2026-11-02T00:31:00Z PASS rule=l7-rate path=/login rpm=64 srcs=21 mode=Detection action=none
+2026-11-02T00:31:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T00:31:00Z PASS rule=l7-rate path=/portal rpm=79 srcs=26 mode=Detection action=none
+2026-11-02T00:32:00Z PASS rule=l7-rate path=/statements/download rpm=93 srcs=31 mode=Detection action=none
+2026-11-02T00:32:00Z PASS rule=l7-rate path=/login rpm=63 srcs=21 mode=Detection action=none
+2026-11-02T00:32:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Detection action=none
+2026-11-02T00:32:00Z PASS rule=l7-rate path=/portal rpm=81 srcs=27 mode=Detection action=none
+2026-11-02T00:33:00Z PASS rule=l7-rate path=/statements/download rpm=96 srcs=32 mode=Detection action=none
+2026-11-02T00:33:00Z PASS rule=l7-rate path=/login rpm=55 srcs=20 mode=Detection action=none
+2026-11-02T00:33:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T00:33:00Z PASS rule=l7-rate path=/portal rpm=100 srcs=33 mode=Detection action=none
+2026-11-02T00:34:00Z PASS rule=l7-rate path=/statements/download rpm=102 srcs=34 mode=Detection action=none
+2026-11-02T00:34:00Z PASS rule=l7-rate path=/login rpm=59 srcs=20 mode=Detection action=none
+2026-11-02T00:34:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T00:34:00Z PASS rule=l7-rate path=/portal rpm=78 srcs=26 mode=Detection action=none
+2026-11-02T00:35:00Z PASS rule=l7-rate path=/statements/download rpm=98 srcs=32 mode=Detection action=none
+2026-11-02T00:35:00Z PASS rule=l7-rate path=/login rpm=67 srcs=22 mode=Detection action=none
+2026-11-02T00:35:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=11 srcs=20 mode=Detection action=none
+2026-11-02T00:35:00Z PASS rule=l7-rate path=/portal rpm=82 srcs=27 mode=Detection action=none
+2026-11-02T00:36:00Z PASS rule=l7-rate path=/statements/download rpm=93 srcs=31 mode=Detection action=none
+2026-11-02T00:36:00Z PASS rule=l7-rate path=/login rpm=64 srcs=21 mode=Detection action=none
+2026-11-02T00:36:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T00:36:00Z PASS rule=l7-rate path=/portal rpm=92 srcs=30 mode=Detection action=none
+2026-11-02T00:37:00Z PASS rule=l7-rate path=/statements/download rpm=79 srcs=26 mode=Detection action=none
+2026-11-02T00:37:00Z PASS rule=l7-rate path=/login rpm=74 srcs=24 mode=Detection action=none
+2026-11-02T00:37:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Detection action=none
+2026-11-02T00:37:00Z PASS rule=l7-rate path=/portal rpm=103 srcs=34 mode=Detection action=none
+2026-11-02T00:38:00Z PASS rule=l7-rate path=/statements/download rpm=82 srcs=27 mode=Detection action=none
+2026-11-02T00:38:00Z PASS rule=l7-rate path=/login rpm=71 srcs=23 mode=Detection action=none
+2026-11-02T00:38:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T00:38:00Z PASS rule=l7-rate path=/portal rpm=77 srcs=25 mode=Detection action=none
+2026-11-02T00:39:00Z PASS rule=l7-rate path=/statements/download rpm=103 srcs=34 mode=Detection action=none
+2026-11-02T00:39:00Z PASS rule=l7-rate path=/login rpm=73 srcs=24 mode=Detection action=none
+2026-11-02T00:39:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=11 srcs=20 mode=Detection action=none
+2026-11-02T00:39:00Z PASS rule=l7-rate path=/portal rpm=99 srcs=33 mode=Detection action=none
+2026-11-02T00:40:00Z PASS rule=l7-rate path=/statements/download rpm=88 srcs=29 mode=Detection action=none
+2026-11-02T00:40:00Z PASS rule=l7-rate path=/login rpm=66 srcs=22 mode=Detection action=none
+2026-11-02T00:40:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T00:40:00Z PASS rule=l7-rate path=/portal rpm=102 srcs=34 mode=Detection action=none
+2026-11-02T00:41:00Z PASS rule=l7-rate path=/statements/download rpm=96 srcs=32 mode=Detection action=none
+2026-11-02T00:41:00Z PASS rule=l7-rate path=/login rpm=57 srcs=20 mode=Detection action=none
+2026-11-02T00:41:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T00:41:00Z PASS rule=l7-rate path=/portal rpm=99 srcs=33 mode=Detection action=none
+2026-11-02T00:42:00Z PASS rule=l7-rate path=/statements/download rpm=80 srcs=26 mode=Detection action=none
+2026-11-02T00:42:00Z PASS rule=l7-rate path=/login rpm=72 srcs=24 mode=Detection action=none
+2026-11-02T00:42:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Detection action=none
+2026-11-02T00:42:00Z PASS rule=l7-rate path=/portal rpm=81 srcs=27 mode=Detection action=none
+2026-11-02T00:43:00Z PASS rule=l7-rate path=/statements/download rpm=101 srcs=33 mode=Detection action=none
+2026-11-02T00:43:00Z PASS rule=l7-rate path=/login rpm=59 srcs=20 mode=Detection action=none
+2026-11-02T00:43:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T00:43:00Z PASS rule=l7-rate path=/portal rpm=88 srcs=29 mode=Detection action=none
+2026-11-02T00:44:00Z PASS rule=l7-rate path=/statements/download rpm=90 srcs=30 mode=Detection action=none
+2026-11-02T00:44:00Z PASS rule=l7-rate path=/login rpm=60 srcs=20 mode=Detection action=none
+2026-11-02T00:44:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T00:44:00Z PASS rule=l7-rate path=/portal rpm=77 srcs=25 mode=Detection action=none
+2026-11-02T00:45:00Z PASS rule=l7-rate path=/statements/download rpm=88 srcs=29 mode=Detection action=none
+2026-11-02T00:45:00Z PASS rule=l7-rate path=/login rpm=55 srcs=20 mode=Detection action=none
+2026-11-02T00:45:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Detection action=none
+2026-11-02T00:45:00Z PASS rule=l7-rate path=/portal rpm=93 srcs=31 mode=Detection action=none
+2026-11-02T00:46:00Z PASS rule=l7-rate path=/statements/download rpm=100 srcs=33 mode=Detection action=none
+2026-11-02T00:46:00Z PASS rule=l7-rate path=/login rpm=63 srcs=21 mode=Detection action=none
+2026-11-02T00:46:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T00:46:00Z PASS rule=l7-rate path=/portal rpm=86 srcs=28 mode=Detection action=none
+2026-11-02T00:47:00Z PASS rule=l7-rate path=/statements/download rpm=89 srcs=29 mode=Detection action=none
+2026-11-02T00:47:00Z PASS rule=l7-rate path=/login rpm=67 srcs=22 mode=Detection action=none
+2026-11-02T00:47:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T00:47:00Z PASS rule=l7-rate path=/portal rpm=92 srcs=30 mode=Detection action=none
+2026-11-02T00:48:00Z PASS rule=l7-rate path=/statements/download rpm=95 srcs=31 mode=Detection action=none
+2026-11-02T00:48:00Z PASS rule=l7-rate path=/login rpm=74 srcs=24 mode=Detection action=none
+2026-11-02T00:48:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=11 srcs=20 mode=Detection action=none
+2026-11-02T00:48:00Z PASS rule=l7-rate path=/portal rpm=94 srcs=31 mode=Detection action=none
+2026-11-02T00:49:00Z PASS rule=l7-rate path=/statements/download rpm=83 srcs=27 mode=Detection action=none
+2026-11-02T00:49:00Z PASS rule=l7-rate path=/login rpm=68 srcs=22 mode=Detection action=none
+2026-11-02T00:49:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T00:49:00Z PASS rule=l7-rate path=/portal rpm=99 srcs=33 mode=Detection action=none
+2026-11-02T00:50:00Z PASS rule=l7-rate path=/statements/download rpm=96 srcs=32 mode=Detection action=none
+2026-11-02T00:50:00Z PASS rule=l7-rate path=/login rpm=61 srcs=20 mode=Detection action=none
+2026-11-02T00:50:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T00:50:00Z PASS rule=l7-rate path=/portal rpm=78 srcs=26 mode=Detection action=none
+2026-11-02T00:51:00Z PASS rule=l7-rate path=/statements/download rpm=79 srcs=26 mode=Detection action=none
+2026-11-02T00:51:00Z PASS rule=l7-rate path=/login rpm=59 srcs=20 mode=Detection action=none
+2026-11-02T00:51:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Detection action=none
+2026-11-02T00:51:00Z PASS rule=l7-rate path=/portal rpm=78 srcs=26 mode=Detection action=none
+2026-11-02T00:52:00Z PASS rule=l7-rate path=/statements/download rpm=86 srcs=28 mode=Detection action=none
+2026-11-02T00:52:00Z PASS rule=l7-rate path=/login rpm=56 srcs=20 mode=Detection action=none
+2026-11-02T00:52:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T00:52:00Z PASS rule=l7-rate path=/portal rpm=91 srcs=30 mode=Detection action=none
+2026-11-02T00:53:00Z PASS rule=l7-rate path=/statements/download rpm=79 srcs=26 mode=Detection action=none
+2026-11-02T00:53:00Z PASS rule=l7-rate path=/login rpm=60 srcs=20 mode=Detection action=none
+2026-11-02T00:53:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Detection action=none
+2026-11-02T00:53:00Z PASS rule=l7-rate path=/portal rpm=100 srcs=33 mode=Detection action=none
+2026-11-02T00:54:00Z PASS rule=l7-rate path=/statements/download rpm=102 srcs=34 mode=Detection action=none
+2026-11-02T00:54:00Z PASS rule=l7-rate path=/login rpm=66 srcs=22 mode=Detection action=none
+2026-11-02T00:54:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T00:54:00Z PASS rule=l7-rate path=/portal rpm=78 srcs=26 mode=Detection action=none
+2026-11-02T00:55:00Z PASS rule=l7-rate path=/statements/download rpm=99 srcs=33 mode=Detection action=none
+2026-11-02T00:55:00Z PASS rule=l7-rate path=/login rpm=57 srcs=20 mode=Detection action=none
+2026-11-02T00:55:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Detection action=none
+2026-11-02T00:55:00Z PASS rule=l7-rate path=/portal rpm=101 srcs=33 mode=Detection action=none
+2026-11-02T00:56:00Z PASS rule=l7-rate path=/statements/download rpm=83 srcs=27 mode=Detection action=none
+2026-11-02T00:56:00Z PASS rule=l7-rate path=/login rpm=56 srcs=20 mode=Detection action=none
+2026-11-02T00:56:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T00:56:00Z PASS rule=l7-rate path=/portal rpm=80 srcs=26 mode=Detection action=none
+2026-11-02T00:57:00Z PASS rule=l7-rate path=/statements/download rpm=77 srcs=25 mode=Detection action=none
+2026-11-02T00:57:00Z PASS rule=l7-rate path=/login rpm=67 srcs=22 mode=Detection action=none
+2026-11-02T00:57:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T00:57:00Z PASS rule=l7-rate path=/portal rpm=98 srcs=32 mode=Detection action=none
+2026-11-02T00:58:00Z PASS rule=l7-rate path=/statements/download rpm=89 srcs=29 mode=Detection action=none
+2026-11-02T00:58:00Z PASS rule=l7-rate path=/login rpm=60 srcs=20 mode=Detection action=none
+2026-11-02T00:58:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T00:58:00Z PASS rule=l7-rate path=/portal rpm=101 srcs=33 mode=Detection action=none
+2026-11-02T00:59:00Z PASS rule=l7-rate path=/statements/download rpm=90 srcs=30 mode=Detection action=none
+2026-11-02T00:59:00Z PASS rule=l7-rate path=/login rpm=55 srcs=20 mode=Detection action=none
+2026-11-02T00:59:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T00:59:00Z PASS rule=l7-rate path=/portal rpm=90 srcs=30 mode=Detection action=none
+2026-11-02T01:00:00Z PASS rule=l7-rate path=/statements/download rpm=91 srcs=30 mode=Detection action=none
+2026-11-02T01:00:00Z PASS rule=l7-rate path=/login rpm=68 srcs=22 mode=Detection action=none
+2026-11-02T01:00:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T01:00:00Z PASS rule=l7-rate path=/portal rpm=104 srcs=34 mode=Detection action=none
+2026-11-02T01:01:00Z PASS rule=l7-rate path=/statements/download rpm=87 srcs=29 mode=Detection action=none
+2026-11-02T01:01:00Z PASS rule=l7-rate path=/login rpm=60 srcs=20 mode=Detection action=none
+2026-11-02T01:01:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=11 srcs=20 mode=Detection action=none
+2026-11-02T01:01:00Z PASS rule=l7-rate path=/portal rpm=99 srcs=33 mode=Detection action=none
+2026-11-02T01:02:00Z PASS rule=l7-rate path=/statements/download rpm=90 srcs=30 mode=Detection action=none
+2026-11-02T01:02:00Z PASS rule=l7-rate path=/login rpm=62 srcs=20 mode=Detection action=none
+2026-11-02T01:02:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T01:02:00Z PASS rule=l7-rate path=/portal rpm=87 srcs=29 mode=Detection action=none
+2026-11-02T01:03:00Z PASS rule=l7-rate path=/statements/download rpm=89 srcs=29 mode=Detection action=none
+2026-11-02T01:03:00Z PASS rule=l7-rate path=/login rpm=56 srcs=20 mode=Detection action=none
+2026-11-02T01:03:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T01:03:00Z PASS rule=l7-rate path=/portal rpm=90 srcs=30 mode=Detection action=none
+2026-11-02T01:04:00Z PASS rule=l7-rate path=/statements/download rpm=87 srcs=29 mode=Detection action=none
+2026-11-02T01:04:00Z PASS rule=l7-rate path=/login rpm=57 srcs=20 mode=Detection action=none
+2026-11-02T01:04:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T01:04:00Z PASS rule=l7-rate path=/portal rpm=103 srcs=34 mode=Detection action=none
+2026-11-02T01:05:00Z PASS rule=l7-rate path=/statements/download rpm=86 srcs=28 mode=Detection action=none
+2026-11-02T01:05:00Z PASS rule=l7-rate path=/login rpm=62 srcs=20 mode=Detection action=none
+2026-11-02T01:05:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T01:05:00Z PASS rule=l7-rate path=/portal rpm=92 srcs=30 mode=Detection action=none
+2026-11-02T01:06:00Z PASS rule=l7-rate path=/statements/download rpm=102 srcs=34 mode=Detection action=none
+2026-11-02T01:06:00Z PASS rule=l7-rate path=/login rpm=59 srcs=20 mode=Detection action=none
+2026-11-02T01:06:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T01:06:00Z PASS rule=l7-rate path=/portal rpm=87 srcs=29 mode=Detection action=none
+2026-11-02T01:07:00Z PASS rule=l7-rate path=/statements/download rpm=81 srcs=27 mode=Detection action=none
+2026-11-02T01:07:00Z PASS rule=l7-rate path=/login rpm=67 srcs=22 mode=Detection action=none
+2026-11-02T01:07:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T01:07:00Z PASS rule=l7-rate path=/portal rpm=82 srcs=27 mode=Detection action=none
+2026-11-02T01:08:00Z PASS rule=l7-rate path=/statements/download rpm=97 srcs=32 mode=Detection action=none
+2026-11-02T01:08:00Z PASS rule=l7-rate path=/login rpm=61 srcs=20 mode=Detection action=none
+2026-11-02T01:08:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=11 srcs=20 mode=Detection action=none
+2026-11-02T01:08:00Z PASS rule=l7-rate path=/portal rpm=84 srcs=28 mode=Detection action=none
+2026-11-02T01:09:00Z PASS rule=l7-rate path=/statements/download rpm=79 srcs=26 mode=Detection action=none
+2026-11-02T01:09:00Z PASS rule=l7-rate path=/login rpm=67 srcs=22 mode=Detection action=none
+2026-11-02T01:09:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=11 srcs=20 mode=Detection action=none
+2026-11-02T01:09:00Z PASS rule=l7-rate path=/portal rpm=104 srcs=34 mode=Detection action=none
+2026-11-02T01:10:00Z PASS rule=l7-rate path=/statements/download rpm=90 srcs=30 mode=Detection action=none
+2026-11-02T01:10:00Z PASS rule=l7-rate path=/login rpm=70 srcs=23 mode=Detection action=none
+2026-11-02T01:10:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=11 srcs=20 mode=Detection action=none
+2026-11-02T01:10:00Z PASS rule=l7-rate path=/portal rpm=85 srcs=28 mode=Detection action=none
+2026-11-02T01:11:00Z PASS rule=l7-rate path=/statements/download rpm=93 srcs=31 mode=Detection action=none
+2026-11-02T01:11:00Z PASS rule=l7-rate path=/login rpm=59 srcs=20 mode=Detection action=none
+2026-11-02T01:11:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T01:11:00Z PASS rule=l7-rate path=/portal rpm=80 srcs=26 mode=Detection action=none
+2026-11-02T01:12:00Z PASS rule=l7-rate path=/statements/download rpm=98 srcs=32 mode=Detection action=none
+2026-11-02T01:12:00Z PASS rule=l7-rate path=/login rpm=59 srcs=20 mode=Detection action=none
+2026-11-02T01:12:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T01:12:00Z PASS rule=l7-rate path=/portal rpm=79 srcs=26 mode=Detection action=none
+2026-11-02T01:13:00Z PASS rule=l7-rate path=/statements/download rpm=103 srcs=34 mode=Detection action=none
+2026-11-02T01:13:00Z PASS rule=l7-rate path=/login rpm=62 srcs=20 mode=Detection action=none
+2026-11-02T01:13:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Detection action=none
+2026-11-02T01:13:00Z PASS rule=l7-rate path=/portal rpm=96 srcs=32 mode=Detection action=none
+2026-11-02T01:14:00Z PASS rule=l7-rate path=/statements/download rpm=98 srcs=32 mode=Detection action=none
+2026-11-02T01:14:00Z PASS rule=l7-rate path=/login rpm=56 srcs=20 mode=Detection action=none
+2026-11-02T01:14:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T01:14:00Z PASS rule=l7-rate path=/portal rpm=102 srcs=34 mode=Detection action=none
+2026-11-02T01:15:00Z PASS rule=l7-rate path=/statements/download rpm=98 srcs=32 mode=Detection action=none
+2026-11-02T01:15:00Z PASS rule=l7-rate path=/login rpm=60 srcs=20 mode=Detection action=none
+2026-11-02T01:15:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Detection action=none
+2026-11-02T01:15:00Z PASS rule=l7-rate path=/portal rpm=81 srcs=27 mode=Detection action=none
+2026-11-02T01:16:00Z PASS rule=l7-rate path=/statements/download rpm=101 srcs=33 mode=Detection action=none
+2026-11-02T01:16:00Z PASS rule=l7-rate path=/login rpm=71 srcs=23 mode=Detection action=none
+2026-11-02T01:16:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Detection action=none
+2026-11-02T01:16:00Z PASS rule=l7-rate path=/portal rpm=81 srcs=27 mode=Detection action=none
+2026-11-02T01:17:00Z PASS rule=l7-rate path=/statements/download rpm=91 srcs=30 mode=Detection action=none
+2026-11-02T01:17:00Z PASS rule=l7-rate path=/login rpm=61 srcs=20 mode=Detection action=none
+2026-11-02T01:17:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T01:17:00Z PASS rule=l7-rate path=/portal rpm=103 srcs=34 mode=Detection action=none
+2026-11-02T01:18:00Z PASS rule=l7-rate path=/statements/download rpm=100 srcs=33 mode=Detection action=none
+2026-11-02T01:18:00Z PASS rule=l7-rate path=/login rpm=65 srcs=21 mode=Detection action=none
+2026-11-02T01:18:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=11 srcs=20 mode=Detection action=none
+2026-11-02T01:18:00Z PASS rule=l7-rate path=/portal rpm=84 srcs=28 mode=Detection action=none
+2026-11-02T01:19:00Z PASS rule=l7-rate path=/statements/download rpm=103 srcs=34 mode=Detection action=none
+2026-11-02T01:19:00Z PASS rule=l7-rate path=/login rpm=72 srcs=24 mode=Detection action=none
+2026-11-02T01:19:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T01:19:00Z PASS rule=l7-rate path=/portal rpm=86 srcs=28 mode=Detection action=none
+2026-11-02T01:20:00Z PASS rule=l7-rate path=/statements/download rpm=86 srcs=28 mode=Detection action=none
+2026-11-02T01:20:00Z PASS rule=l7-rate path=/login rpm=56 srcs=20 mode=Detection action=none
+2026-11-02T01:20:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Detection action=none
+2026-11-02T01:20:00Z PASS rule=l7-rate path=/portal rpm=93 srcs=31 mode=Detection action=none
+2026-11-02T01:21:00Z PASS rule=l7-rate path=/statements/download rpm=90 srcs=30 mode=Detection action=none
+2026-11-02T01:21:00Z PASS rule=l7-rate path=/login rpm=66 srcs=22 mode=Detection action=none
+2026-11-02T01:21:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T01:21:00Z PASS rule=l7-rate path=/portal rpm=88 srcs=29 mode=Detection action=none
+2026-11-02T01:22:00Z PASS rule=l7-rate path=/statements/download rpm=86 srcs=28 mode=Detection action=none
+2026-11-02T01:22:00Z PASS rule=l7-rate path=/login rpm=73 srcs=24 mode=Detection action=none
+2026-11-02T01:22:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T01:22:00Z PASS rule=l7-rate path=/portal rpm=91 srcs=30 mode=Detection action=none
+2026-11-02T01:23:00Z PASS rule=l7-rate path=/statements/download rpm=92 srcs=30 mode=Detection action=none
+2026-11-02T01:23:00Z PASS rule=l7-rate path=/login rpm=55 srcs=20 mode=Detection action=none
+2026-11-02T01:23:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T01:23:00Z PASS rule=l7-rate path=/portal rpm=78 srcs=26 mode=Detection action=none
+2026-11-02T01:24:00Z PASS rule=l7-rate path=/statements/download rpm=84 srcs=28 mode=Detection action=none
+2026-11-02T01:24:00Z PASS rule=l7-rate path=/login rpm=74 srcs=24 mode=Detection action=none
+2026-11-02T01:24:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Detection action=none
+2026-11-02T01:24:00Z PASS rule=l7-rate path=/portal rpm=103 srcs=34 mode=Detection action=none
+2026-11-02T01:25:00Z PASS rule=l7-rate path=/statements/download rpm=81 srcs=27 mode=Detection action=none
+2026-11-02T01:25:00Z PASS rule=l7-rate path=/login rpm=66 srcs=22 mode=Detection action=none
+2026-11-02T01:25:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T01:25:00Z PASS rule=l7-rate path=/portal rpm=80 srcs=26 mode=Detection action=none
+2026-11-02T01:26:00Z PASS rule=l7-rate path=/statements/download rpm=82 srcs=27 mode=Detection action=none
+2026-11-02T01:26:00Z PASS rule=l7-rate path=/login rpm=64 srcs=21 mode=Detection action=none
+2026-11-02T01:26:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T01:26:00Z PASS rule=l7-rate path=/portal rpm=85 srcs=28 mode=Detection action=none
+2026-11-02T01:27:00Z PASS rule=l7-rate path=/statements/download rpm=104 srcs=34 mode=Detection action=none
+2026-11-02T01:27:00Z PASS rule=l7-rate path=/login rpm=55 srcs=20 mode=Detection action=none
+2026-11-02T01:27:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T01:27:00Z PASS rule=l7-rate path=/portal rpm=87 srcs=29 mode=Detection action=none
+2026-11-02T01:28:00Z PASS rule=l7-rate path=/statements/download rpm=77 srcs=25 mode=Detection action=none
+2026-11-02T01:28:00Z PASS rule=l7-rate path=/login rpm=65 srcs=21 mode=Detection action=none
+2026-11-02T01:28:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=11 srcs=20 mode=Detection action=none
+2026-11-02T01:28:00Z PASS rule=l7-rate path=/portal rpm=98 srcs=32 mode=Detection action=none
+2026-11-02T01:29:00Z PASS rule=l7-rate path=/statements/download rpm=93 srcs=31 mode=Detection action=none
+2026-11-02T01:29:00Z PASS rule=l7-rate path=/login rpm=63 srcs=21 mode=Detection action=none
+2026-11-02T01:29:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=11 srcs=20 mode=Detection action=none
+2026-11-02T01:29:00Z PASS rule=l7-rate path=/portal rpm=81 srcs=27 mode=Detection action=none
+2026-11-02T01:30:00Z PASS rule=l7-rate path=/statements/download rpm=103 srcs=34 mode=Detection action=none
+2026-11-02T01:30:00Z PASS rule=l7-rate path=/login rpm=60 srcs=20 mode=Detection action=none
+2026-11-02T01:30:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=11 srcs=20 mode=Detection action=none
+2026-11-02T01:30:00Z PASS rule=l7-rate path=/portal rpm=98 srcs=32 mode=Detection action=none
+2026-11-02T01:31:00Z PASS rule=l7-rate path=/statements/download rpm=96 srcs=32 mode=Detection action=none
+2026-11-02T01:31:00Z PASS rule=l7-rate path=/login rpm=74 srcs=24 mode=Detection action=none
+2026-11-02T01:31:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T01:31:00Z PASS rule=l7-rate path=/portal rpm=87 srcs=29 mode=Detection action=none
+2026-11-02T01:32:00Z PASS rule=l7-rate path=/statements/download rpm=78 srcs=26 mode=Detection action=none
+2026-11-02T01:32:00Z PASS rule=l7-rate path=/login rpm=61 srcs=20 mode=Detection action=none
+2026-11-02T01:32:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T01:32:00Z PASS rule=l7-rate path=/portal rpm=79 srcs=26 mode=Detection action=none
+2026-11-02T01:33:00Z PASS rule=l7-rate path=/statements/download rpm=94 srcs=31 mode=Detection action=none
+2026-11-02T01:33:00Z PASS rule=l7-rate path=/login rpm=58 srcs=20 mode=Detection action=none
+2026-11-02T01:33:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T01:33:00Z PASS rule=l7-rate path=/portal rpm=88 srcs=29 mode=Detection action=none
+2026-11-02T01:34:00Z PASS rule=l7-rate path=/statements/download rpm=78 srcs=26 mode=Detection action=none
+2026-11-02T01:34:00Z PASS rule=l7-rate path=/login rpm=61 srcs=20 mode=Detection action=none
+2026-11-02T01:34:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T01:34:00Z PASS rule=l7-rate path=/portal rpm=93 srcs=31 mode=Detection action=none
+2026-11-02T01:35:00Z PASS rule=l7-rate path=/statements/download rpm=83 srcs=27 mode=Detection action=none
+2026-11-02T01:35:00Z PASS rule=l7-rate path=/login rpm=74 srcs=24 mode=Detection action=none
+2026-11-02T01:35:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Detection action=none
+2026-11-02T01:35:00Z PASS rule=l7-rate path=/portal rpm=94 srcs=31 mode=Detection action=none
+2026-11-02T01:36:00Z PASS rule=l7-rate path=/statements/download rpm=103 srcs=34 mode=Detection action=none
+2026-11-02T01:36:00Z PASS rule=l7-rate path=/login rpm=71 srcs=23 mode=Detection action=none
+2026-11-02T01:36:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T01:36:00Z PASS rule=l7-rate path=/portal rpm=82 srcs=27 mode=Detection action=none
+2026-11-02T01:37:00Z PASS rule=l7-rate path=/statements/download rpm=95 srcs=31 mode=Detection action=none
+2026-11-02T01:37:00Z PASS rule=l7-rate path=/login rpm=73 srcs=24 mode=Detection action=none
+2026-11-02T01:37:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T01:37:00Z PASS rule=l7-rate path=/portal rpm=104 srcs=34 mode=Detection action=none
+2026-11-02T01:38:00Z PASS rule=l7-rate path=/statements/download rpm=96 srcs=32 mode=Detection action=none
+2026-11-02T01:38:00Z PASS rule=l7-rate path=/login rpm=63 srcs=21 mode=Detection action=none
+2026-11-02T01:38:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T01:38:00Z PASS rule=l7-rate path=/portal rpm=94 srcs=31 mode=Detection action=none
+2026-11-02T01:39:00Z PASS rule=l7-rate path=/statements/download rpm=91 srcs=30 mode=Detection action=none
+2026-11-02T01:39:00Z PASS rule=l7-rate path=/login rpm=71 srcs=23 mode=Detection action=none
+2026-11-02T01:39:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T01:39:00Z PASS rule=l7-rate path=/portal rpm=90 srcs=30 mode=Detection action=none
+2026-11-02T01:40:00Z PASS rule=l7-rate path=/statements/download rpm=78 srcs=26 mode=Detection action=none
+2026-11-02T01:40:00Z PASS rule=l7-rate path=/login rpm=72 srcs=24 mode=Detection action=none
+2026-11-02T01:40:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=11 srcs=20 mode=Detection action=none
+2026-11-02T01:40:00Z PASS rule=l7-rate path=/portal rpm=96 srcs=32 mode=Detection action=none
+2026-11-02T01:41:00Z PASS rule=l7-rate path=/statements/download rpm=95 srcs=31 mode=Detection action=none
+2026-11-02T01:41:00Z PASS rule=l7-rate path=/login rpm=70 srcs=23 mode=Detection action=none
+2026-11-02T01:41:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T01:41:00Z PASS rule=l7-rate path=/portal rpm=91 srcs=30 mode=Detection action=none
+2026-11-02T01:42:00Z PASS rule=l7-rate path=/statements/download rpm=85 srcs=28 mode=Detection action=none
+2026-11-02T01:42:00Z PASS rule=l7-rate path=/login rpm=66 srcs=22 mode=Detection action=none
+2026-11-02T01:42:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T01:42:00Z PASS rule=l7-rate path=/portal rpm=91 srcs=30 mode=Detection action=none
+2026-11-02T01:43:00Z PASS rule=l7-rate path=/statements/download rpm=80 srcs=26 mode=Detection action=none
+2026-11-02T01:43:00Z PASS rule=l7-rate path=/login rpm=73 srcs=24 mode=Detection action=none
+2026-11-02T01:43:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Detection action=none
+2026-11-02T01:43:00Z PASS rule=l7-rate path=/portal rpm=82 srcs=27 mode=Detection action=none
+2026-11-02T01:44:00Z PASS rule=l7-rate path=/statements/download rpm=94 srcs=31 mode=Detection action=none
+2026-11-02T01:44:00Z PASS rule=l7-rate path=/login rpm=60 srcs=20 mode=Detection action=none
+2026-11-02T01:44:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T01:44:00Z PASS rule=l7-rate path=/portal rpm=89 srcs=29 mode=Detection action=none
+2026-11-02T01:45:00Z PASS rule=l7-rate path=/statements/download rpm=103 srcs=34 mode=Detection action=none
+2026-11-02T01:45:00Z PASS rule=l7-rate path=/login rpm=66 srcs=22 mode=Detection action=none
+2026-11-02T01:45:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T01:45:00Z PASS rule=l7-rate path=/portal rpm=79 srcs=26 mode=Detection action=none
+2026-11-02T01:46:00Z PASS rule=l7-rate path=/statements/download rpm=97 srcs=32 mode=Detection action=none
+2026-11-02T01:46:00Z PASS rule=l7-rate path=/login rpm=59 srcs=20 mode=Detection action=none
+2026-11-02T01:46:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T01:46:00Z PASS rule=l7-rate path=/portal rpm=100 srcs=33 mode=Detection action=none
+2026-11-02T01:47:00Z PASS rule=l7-rate path=/statements/download rpm=100 srcs=33 mode=Detection action=none
+2026-11-02T01:47:00Z PASS rule=l7-rate path=/login rpm=55 srcs=20 mode=Detection action=none
+2026-11-02T01:47:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=11 srcs=20 mode=Detection action=none
+2026-11-02T01:47:00Z PASS rule=l7-rate path=/portal rpm=94 srcs=31 mode=Detection action=none
+2026-11-02T01:48:00Z PASS rule=l7-rate path=/statements/download rpm=83 srcs=27 mode=Detection action=none
+2026-11-02T01:48:00Z PASS rule=l7-rate path=/login rpm=59 srcs=20 mode=Detection action=none
+2026-11-02T01:48:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T01:48:00Z PASS rule=l7-rate path=/portal rpm=89 srcs=29 mode=Detection action=none
+2026-11-02T01:49:00Z PASS rule=l7-rate path=/statements/download rpm=92 srcs=30 mode=Detection action=none
+2026-11-02T01:49:00Z PASS rule=l7-rate path=/login rpm=73 srcs=24 mode=Detection action=none
+2026-11-02T01:49:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Detection action=none
+2026-11-02T01:49:00Z PASS rule=l7-rate path=/portal rpm=80 srcs=26 mode=Detection action=none
+2026-11-02T01:50:00Z PASS rule=l7-rate path=/statements/download rpm=83 srcs=27 mode=Detection action=none
+2026-11-02T01:50:00Z PASS rule=l7-rate path=/login rpm=55 srcs=20 mode=Detection action=none
+2026-11-02T01:50:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T01:50:00Z PASS rule=l7-rate path=/portal rpm=84 srcs=28 mode=Detection action=none
+2026-11-02T01:51:00Z PASS rule=l7-rate path=/statements/download rpm=104 srcs=34 mode=Detection action=none
+2026-11-02T01:51:00Z PASS rule=l7-rate path=/login rpm=74 srcs=24 mode=Detection action=none
+2026-11-02T01:51:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=11 srcs=20 mode=Detection action=none
+2026-11-02T01:51:00Z PASS rule=l7-rate path=/portal rpm=78 srcs=26 mode=Detection action=none
+2026-11-02T01:52:00Z PASS rule=l7-rate path=/statements/download rpm=84 srcs=28 mode=Detection action=none
+2026-11-02T01:52:00Z PASS rule=l7-rate path=/login rpm=65 srcs=21 mode=Detection action=none
+2026-11-02T01:52:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T01:52:00Z PASS rule=l7-rate path=/portal rpm=82 srcs=27 mode=Detection action=none
+2026-11-02T01:53:00Z PASS rule=l7-rate path=/statements/download rpm=98 srcs=32 mode=Detection action=none
+2026-11-02T01:53:00Z PASS rule=l7-rate path=/login rpm=61 srcs=20 mode=Detection action=none
+2026-11-02T01:53:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Detection action=none
+2026-11-02T01:53:00Z PASS rule=l7-rate path=/portal rpm=85 srcs=28 mode=Detection action=none
+2026-11-02T01:54:00Z PASS rule=l7-rate path=/statements/download rpm=103 srcs=34 mode=Detection action=none
+2026-11-02T01:54:00Z PASS rule=l7-rate path=/login rpm=57 srcs=20 mode=Detection action=none
+2026-11-02T01:54:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=11 srcs=20 mode=Detection action=none
+2026-11-02T01:54:00Z PASS rule=l7-rate path=/portal rpm=91 srcs=30 mode=Detection action=none
+2026-11-02T01:55:00Z PASS rule=l7-rate path=/statements/download rpm=86 srcs=28 mode=Detection action=none
+2026-11-02T01:55:00Z PASS rule=l7-rate path=/login rpm=69 srcs=23 mode=Detection action=none
+2026-11-02T01:55:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Detection action=none
+2026-11-02T01:55:00Z PASS rule=l7-rate path=/portal rpm=81 srcs=27 mode=Detection action=none
+2026-11-02T01:56:00Z PASS rule=l7-rate path=/statements/download rpm=101 srcs=33 mode=Detection action=none
+2026-11-02T01:56:00Z PASS rule=l7-rate path=/login rpm=69 srcs=23 mode=Detection action=none
+2026-11-02T01:56:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=11 srcs=20 mode=Detection action=none
+2026-11-02T01:56:00Z PASS rule=l7-rate path=/portal rpm=95 srcs=31 mode=Detection action=none
+2026-11-02T01:57:00Z PASS rule=l7-rate path=/statements/download rpm=98 srcs=32 mode=Detection action=none
+2026-11-02T01:57:00Z PASS rule=l7-rate path=/login rpm=74 srcs=24 mode=Detection action=none
+2026-11-02T01:57:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Detection action=none
+2026-11-02T01:57:00Z PASS rule=l7-rate path=/portal rpm=96 srcs=32 mode=Detection action=none
+2026-11-02T01:58:00Z PASS rule=l7-rate path=/statements/download rpm=94 srcs=31 mode=Detection action=none
+2026-11-02T01:58:00Z PASS rule=l7-rate path=/login rpm=58 srcs=20 mode=Detection action=none
+2026-11-02T01:58:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Detection action=none
+2026-11-02T01:58:00Z PASS rule=l7-rate path=/portal rpm=80 srcs=26 mode=Detection action=none
+2026-11-02T01:59:00Z PASS rule=l7-rate path=/statements/download rpm=103 srcs=34 mode=Detection action=none
+2026-11-02T01:59:00Z PASS rule=l7-rate path=/login rpm=71 srcs=23 mode=Detection action=none
+2026-11-02T01:59:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Detection action=none
+2026-11-02T01:59:00Z PASS rule=l7-rate path=/portal rpm=87 srcs=29 mode=Detection action=none
+2026-11-02T02:00:00Z PASS rule=l7-rate path=/statements/download rpm=333 srcs=111 mode=Detection action=none
+2026-11-02T02:00:00Z PASS rule=l7-rate path=/login rpm=207 srcs=69 mode=Detection action=none
+2026-11-02T02:00:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=42 srcs=20 mode=Detection action=none
+2026-11-02T02:00:00Z PASS rule=l7-rate path=/portal rpm=351 srcs=117 mode=Detection action=none
+2026-11-02T02:01:00Z PASS rule=l7-rate path=/statements/download rpm=343 srcs=114 mode=Detection action=none
+2026-11-02T02:01:00Z PASS rule=l7-rate path=/login rpm=225 srcs=75 mode=Detection action=none
+2026-11-02T02:01:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=44 srcs=20 mode=Detection action=none
+2026-11-02T02:01:00Z PASS rule=l7-rate path=/portal rpm=330 srcs=110 mode=Detection action=none
+2026-11-02T02:02:00Z PASS rule=l7-rate path=/statements/download rpm=325 srcs=108 mode=Detection action=none
+2026-11-02T02:02:00Z PASS rule=l7-rate path=/login rpm=226 srcs=75 mode=Detection action=none
+2026-11-02T02:02:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=46 srcs=20 mode=Detection action=none
+2026-11-02T02:02:00Z PASS rule=l7-rate path=/portal rpm=278 srcs=92 mode=Detection action=none
+2026-11-02T02:03:00Z DETECT rule=l7-rate path=/statements/download rpm=38200 srcs=2614 mode=Detection action=log_only
+2026-11-02T02:03:00Z PASS rule=l7-rate path=/login rpm=242 srcs=80 mode=Detection action=none
+2026-11-02T02:03:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=50 srcs=20 mode=Detection action=none
+2026-11-02T02:03:00Z PASS rule=l7-rate path=/portal rpm=277 srcs=92 mode=Detection action=none
+2026-11-02T02:04:00Z DETECT rule=l7-rate path=/statements/download rpm=37559 srcs=2614 mode=Detection action=log_only
+2026-11-02T02:04:00Z PASS rule=l7-rate path=/login rpm=191 srcs=63 mode=Detection action=none
+2026-11-02T02:04:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=45 srcs=20 mode=Detection action=none
+2026-11-02T02:04:00Z PASS rule=l7-rate path=/portal rpm=334 srcs=111 mode=Detection action=none
+2026-11-02T02:05:00Z DETECT rule=l7-rate path=/statements/download rpm=37100 srcs=2611 mode=Detection action=log_only
+2026-11-02T02:05:00Z PASS rule=l7-rate path=/login rpm=234 srcs=78 mode=Prevention action=none
+2026-11-02T02:05:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=45 srcs=20 mode=Prevention action=none
+2026-11-02T02:05:00Z PASS rule=l7-rate path=/portal rpm=329 srcs=109 mode=Prevention action=none
+2026-11-02T02:05:30Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=34900 rpm_passed=3300
+2026-11-02T02:06:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=34346 rpm_passed=3300
+2026-11-02T02:06:00Z PASS rule=l7-rate path=/login rpm=229 srcs=76 mode=Prevention action=none
+2026-11-02T02:06:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=51 srcs=20 mode=Prevention action=none
+2026-11-02T02:06:00Z PASS rule=l7-rate path=/portal rpm=323 srcs=107 mode=Prevention action=none
+2026-11-02T02:07:00Z DETECT path_shift from=/statements/download to=[/login,/docs/fees.pdf] rpm=29800 per_src_rpm=11 nav_pattern=browser_like
+2026-11-02T02:07:00Z PASS rule=l7-rate path=/statements/download rpm=286 srcs=95 mode=Prevention action=none
+2026-11-02T02:07:00Z PASS rule=l7-rate path=/login rpm=206 srcs=68 mode=Prevention action=none
+2026-11-02T02:07:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=43 srcs=20 mode=Prevention action=none
+2026-11-02T02:07:00Z PASS rule=l7-rate path=/portal rpm=327 srcs=109 mode=Prevention action=none
+2026-11-02T02:07:45Z CHALLENGE path=/login bot_score<30 issued=27100 solved=310 cache_hit(/docs/fees.pdf)=0.99
+2026-11-02T02:08:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=2400 rpm_passed=276
+2026-11-02T02:08:00Z CHALLENGE path=/login bot_score<30 issued=26000 solved=302 mode=Prevention
+2026-11-02T02:08:00Z CACHE path=/docs/fees.pdf rpm=3800 cache_hit=0.99 mode=Prevention
+2026-11-02T02:08:00Z PASS rule=l7-rate path=/portal rpm=360 srcs=120 mode=Prevention action=none
+2026-11-02T02:09:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=2352 rpm_passed=309
+2026-11-02T02:09:00Z CHALLENGE path=/login bot_score<30 issued=25480 solved=296 mode=Prevention
+2026-11-02T02:09:00Z CACHE path=/docs/fees.pdf rpm=3724 cache_hit=0.99 mode=Prevention
+2026-11-02T02:09:00Z PASS rule=l7-rate path=/portal rpm=315 srcs=105 mode=Prevention action=none
+2026-11-02T02:10:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=2304 rpm_passed=337
+2026-11-02T02:10:00Z CHALLENGE path=/login bot_score<30 issued=24960 solved=286 mode=Prevention
+2026-11-02T02:10:00Z CACHE path=/docs/fees.pdf rpm=3648 cache_hit=0.99 mode=Prevention
+2026-11-02T02:10:00Z PASS rule=l7-rate path=/portal rpm=351 srcs=117 mode=Prevention action=none
+2026-11-02T02:11:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=2256 rpm_passed=345
+2026-11-02T02:11:00Z CHALLENGE path=/login bot_score<30 issued=24440 solved=307 mode=Prevention
+2026-11-02T02:11:00Z CACHE path=/docs/fees.pdf rpm=3572 cache_hit=0.99 mode=Prevention
+2026-11-02T02:11:00Z PASS rule=l7-rate path=/portal rpm=306 srcs=102 mode=Prevention action=none
+2026-11-02T02:12:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=2208 rpm_passed=334
+2026-11-02T02:12:00Z CHALLENGE path=/login bot_score<30 issued=23920 solved=272 mode=Prevention
+2026-11-02T02:12:00Z CACHE path=/docs/fees.pdf rpm=3496 cache_hit=0.99 mode=Prevention
+2026-11-02T02:12:00Z PASS rule=l7-rate path=/portal rpm=351 srcs=117 mode=Prevention action=none
+2026-11-02T02:13:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=2160 rpm_passed=312
+2026-11-02T02:13:00Z CHALLENGE path=/login bot_score<30 issued=23400 solved=294 mode=Prevention
+2026-11-02T02:13:00Z CACHE path=/docs/fees.pdf rpm=3420 cache_hit=0.99 mode=Prevention
+2026-11-02T02:13:00Z PASS rule=l7-rate path=/portal rpm=347 srcs=115 mode=Prevention action=none
+2026-11-02T02:14:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=2112 rpm_passed=312
+2026-11-02T02:14:00Z CHALLENGE path=/login bot_score<30 issued=22880 solved=310 mode=Prevention
+2026-11-02T02:14:00Z CACHE path=/docs/fees.pdf rpm=3344 cache_hit=0.99 mode=Prevention
+2026-11-02T02:14:00Z PASS rule=l7-rate path=/portal rpm=317 srcs=105 mode=Prevention action=none
+2026-11-02T02:15:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=2064 rpm_passed=328
+2026-11-02T02:15:00Z CHALLENGE path=/login bot_score<30 issued=22360 solved=314 mode=Prevention
+2026-11-02T02:15:00Z CACHE path=/docs/fees.pdf rpm=3268 cache_hit=0.99 mode=Prevention
+2026-11-02T02:15:00Z PASS rule=l7-rate path=/portal rpm=353 srcs=117 mode=Prevention action=none
+2026-11-02T02:16:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=2016 rpm_passed=275
+2026-11-02T02:16:00Z CHALLENGE path=/login bot_score<30 issued=21840 solved=271 mode=Prevention
+2026-11-02T02:16:00Z CACHE path=/docs/fees.pdf rpm=3192 cache_hit=0.99 mode=Prevention
+2026-11-02T02:16:00Z PASS rule=l7-rate path=/portal rpm=358 srcs=119 mode=Prevention action=none
+2026-11-02T02:17:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=1968 rpm_passed=354
+2026-11-02T02:17:00Z CHALLENGE path=/login bot_score<30 issued=21320 solved=254 mode=Prevention
+2026-11-02T02:17:00Z CACHE path=/docs/fees.pdf rpm=3116 cache_hit=0.99 mode=Prevention
+2026-11-02T02:17:00Z PASS rule=l7-rate path=/portal rpm=270 srcs=90 mode=Prevention action=none
+2026-11-02T02:18:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=1920 rpm_passed=313
+2026-11-02T02:18:00Z CHALLENGE path=/login bot_score<30 issued=20800 solved=283 mode=Prevention
+2026-11-02T02:18:00Z CACHE path=/docs/fees.pdf rpm=3040 cache_hit=0.99 mode=Prevention
+2026-11-02T02:18:00Z PASS rule=l7-rate path=/portal rpm=318 srcs=106 mode=Prevention action=none
+2026-11-02T02:19:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=1872 rpm_passed=295
+2026-11-02T02:19:00Z CHALLENGE path=/login bot_score<30 issued=20280 solved=330 mode=Prevention
+2026-11-02T02:19:00Z CACHE path=/docs/fees.pdf rpm=2964 cache_hit=0.99 mode=Prevention
+2026-11-02T02:19:00Z PASS rule=l7-rate path=/portal rpm=338 srcs=112 mode=Prevention action=none
+2026-11-02T02:20:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=1824 rpm_passed=292
+2026-11-02T02:20:00Z CHALLENGE path=/login bot_score<30 issued=19760 solved=309 mode=Prevention
+2026-11-02T02:20:00Z CACHE path=/docs/fees.pdf rpm=2888 cache_hit=0.99 mode=Prevention
+2026-11-02T02:20:00Z PASS rule=l7-rate path=/portal rpm=315 srcs=105 mode=Prevention action=none
+2026-11-02T02:21:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=1776 rpm_passed=309
+2026-11-02T02:21:00Z CHALLENGE path=/login bot_score<30 issued=19240 solved=288 mode=Prevention
+2026-11-02T02:21:00Z CACHE path=/docs/fees.pdf rpm=2812 cache_hit=0.99 mode=Prevention
+2026-11-02T02:21:00Z PASS rule=l7-rate path=/portal rpm=301 srcs=100 mode=Prevention action=none
+2026-11-02T02:22:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=1728 rpm_passed=306
+2026-11-02T02:22:00Z CHALLENGE path=/login bot_score<30 issued=18720 solved=316 mode=Prevention
+2026-11-02T02:22:00Z CACHE path=/docs/fees.pdf rpm=2736 cache_hit=0.99 mode=Prevention
+2026-11-02T02:22:00Z PASS rule=l7-rate path=/portal rpm=356 srcs=118 mode=Prevention action=none
+2026-11-02T02:23:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=1680 rpm_passed=311
+2026-11-02T02:23:00Z CHALLENGE path=/login bot_score<30 issued=18200 solved=314 mode=Prevention
+2026-11-02T02:23:00Z CACHE path=/docs/fees.pdf rpm=2660 cache_hit=0.99 mode=Prevention
+2026-11-02T02:23:00Z PASS rule=l7-rate path=/portal rpm=349 srcs=116 mode=Prevention action=none
+2026-11-02T02:24:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=1631 rpm_passed=352
+2026-11-02T02:24:00Z CHALLENGE path=/login bot_score<30 issued=17680 solved=322 mode=Prevention
+2026-11-02T02:24:00Z CACHE path=/docs/fees.pdf rpm=2583 cache_hit=0.99 mode=Prevention
+2026-11-02T02:24:00Z PASS rule=l7-rate path=/portal rpm=359 srcs=119 mode=Prevention action=none
+2026-11-02T02:25:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=1583 rpm_passed=325
+2026-11-02T02:25:00Z CHALLENGE path=/login bot_score<30 issued=17159 solved=254 mode=Prevention
+2026-11-02T02:25:00Z CACHE path=/docs/fees.pdf rpm=2507 cache_hit=0.99 mode=Prevention
+2026-11-02T02:25:00Z PASS rule=l7-rate path=/portal rpm=337 srcs=112 mode=Prevention action=none
+2026-11-02T02:26:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=1536 rpm_passed=271
+2026-11-02T02:26:00Z CHALLENGE path=/login bot_score<30 issued=16640 solved=302 mode=Prevention
+2026-11-02T02:26:00Z CACHE path=/docs/fees.pdf rpm=2432 cache_hit=0.99 mode=Prevention
+2026-11-02T02:26:00Z PASS rule=l7-rate path=/portal rpm=347 srcs=115 mode=Prevention action=none
+2026-11-02T02:27:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=1488 rpm_passed=352
+2026-11-02T02:27:00Z CHALLENGE path=/login bot_score<30 issued=16120 solved=280 mode=Prevention
+2026-11-02T02:27:00Z CACHE path=/docs/fees.pdf rpm=2356 cache_hit=0.99 mode=Prevention
+2026-11-02T02:27:00Z PASS rule=l7-rate path=/portal rpm=321 srcs=107 mode=Prevention action=none
+2026-11-02T02:28:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=1440 rpm_passed=299
+2026-11-02T02:28:00Z CHALLENGE path=/login bot_score<30 issued=15600 solved=305 mode=Prevention
+2026-11-02T02:28:00Z CACHE path=/docs/fees.pdf rpm=2280 cache_hit=0.99 mode=Prevention
+2026-11-02T02:28:00Z PASS rule=l7-rate path=/portal rpm=310 srcs=103 mode=Prevention action=none
+2026-11-02T02:29:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=1392 rpm_passed=307
+2026-11-02T02:29:00Z CHALLENGE path=/login bot_score<30 issued=15080 solved=321 mode=Prevention
+2026-11-02T02:29:00Z CACHE path=/docs/fees.pdf rpm=2204 cache_hit=0.99 mode=Prevention
+2026-11-02T02:29:00Z PASS rule=l7-rate path=/portal rpm=278 srcs=92 mode=Prevention action=none
+2026-11-02T02:30:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=1344 rpm_passed=305
+2026-11-02T02:30:00Z CHALLENGE path=/login bot_score<30 issued=14560 solved=262 mode=Prevention
+2026-11-02T02:30:00Z CACHE path=/docs/fees.pdf rpm=2128 cache_hit=0.99 mode=Prevention
+2026-11-02T02:30:00Z PASS rule=l7-rate path=/portal rpm=318 srcs=106 mode=Prevention action=none
+2026-11-02T02:31:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=1296 rpm_passed=275
+2026-11-02T02:31:00Z CHALLENGE path=/login bot_score<30 issued=14040 solved=322 mode=Prevention
+2026-11-02T02:31:00Z CACHE path=/docs/fees.pdf rpm=2052 cache_hit=0.99 mode=Prevention
+2026-11-02T02:31:00Z PASS rule=l7-rate path=/portal rpm=319 srcs=106 mode=Prevention action=none
+2026-11-02T02:32:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=1248 rpm_passed=334
+2026-11-02T02:32:00Z CHALLENGE path=/login bot_score<30 issued=13520 solved=319 mode=Prevention
+2026-11-02T02:32:00Z CACHE path=/docs/fees.pdf rpm=1976 cache_hit=0.99 mode=Prevention
+2026-11-02T02:32:00Z PASS rule=l7-rate path=/portal rpm=324 srcs=108 mode=Prevention action=none
+2026-11-02T02:33:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=1200 rpm_passed=303
+2026-11-02T02:33:00Z CHALLENGE path=/login bot_score<30 issued=13000 solved=316 mode=Prevention
+2026-11-02T02:33:00Z CACHE path=/docs/fees.pdf rpm=1900 cache_hit=0.99 mode=Prevention
+2026-11-02T02:33:00Z PASS rule=l7-rate path=/portal rpm=301 srcs=100 mode=Prevention action=none
+2026-11-02T02:34:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=1152 rpm_passed=294
+2026-11-02T02:34:00Z CHALLENGE path=/login bot_score<30 issued=12480 solved=282 mode=Prevention
+2026-11-02T02:34:00Z CACHE path=/docs/fees.pdf rpm=1824 cache_hit=0.99 mode=Prevention
+2026-11-02T02:34:00Z PASS rule=l7-rate path=/portal rpm=289 srcs=96 mode=Prevention action=none
+2026-11-02T02:35:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=1104 rpm_passed=285
+2026-11-02T02:35:00Z CHALLENGE path=/login bot_score<30 issued=11959 solved=329 mode=Prevention
+2026-11-02T02:35:00Z CACHE path=/docs/fees.pdf rpm=1747 cache_hit=0.99 mode=Prevention
+2026-11-02T02:35:00Z PASS rule=l7-rate path=/portal rpm=327 srcs=109 mode=Prevention action=none
+2026-11-02T02:36:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=1055 rpm_passed=294
+2026-11-02T02:36:00Z CHALLENGE path=/login bot_score<30 issued=11439 solved=305 mode=Prevention
+2026-11-02T02:36:00Z CACHE path=/docs/fees.pdf rpm=1671 cache_hit=0.99 mode=Prevention
+2026-11-02T02:36:00Z PASS rule=l7-rate path=/portal rpm=299 srcs=99 mode=Prevention action=none
+2026-11-02T02:37:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=1008 rpm_passed=272
+2026-11-02T02:37:00Z CHALLENGE path=/login bot_score<30 issued=10920 solved=318 mode=Prevention
+2026-11-02T02:37:00Z CACHE path=/docs/fees.pdf rpm=1596 cache_hit=0.99 mode=Prevention
+2026-11-02T02:37:00Z PASS rule=l7-rate path=/portal rpm=270 srcs=90 mode=Prevention action=none
+2026-11-02T02:38:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=960 rpm_passed=282
+2026-11-02T02:38:00Z CHALLENGE path=/login bot_score<30 issued=10400 solved=325 mode=Prevention
+2026-11-02T02:38:00Z CACHE path=/docs/fees.pdf rpm=1520 cache_hit=0.99 mode=Prevention
+2026-11-02T02:38:00Z PASS rule=l7-rate path=/portal rpm=299 srcs=99 mode=Prevention action=none
+2026-11-02T02:39:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=912 rpm_passed=334
+2026-11-02T02:39:00Z CHALLENGE path=/login bot_score<30 issued=9880 solved=271 mode=Prevention
+2026-11-02T02:39:00Z CACHE path=/docs/fees.pdf rpm=1444 cache_hit=0.99 mode=Prevention
+2026-11-02T02:39:00Z PASS rule=l7-rate path=/portal rpm=357 srcs=119 mode=Prevention action=none
+2026-11-02T02:40:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=864 rpm_passed=351
+2026-11-02T02:40:00Z CHALLENGE path=/login bot_score<30 issued=9360 solved=296 mode=Prevention
+2026-11-02T02:40:00Z CACHE path=/docs/fees.pdf rpm=1368 cache_hit=0.99 mode=Prevention
+2026-11-02T02:40:00Z PASS rule=l7-rate path=/portal rpm=355 srcs=118 mode=Prevention action=none
+2026-11-02T02:41:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=815 rpm_passed=293
+2026-11-02T02:41:00Z CHALLENGE path=/login bot_score<30 issued=8840 solved=314 mode=Prevention
+2026-11-02T02:41:00Z CACHE path=/docs/fees.pdf rpm=1291 cache_hit=0.99 mode=Prevention
+2026-11-02T02:41:00Z PASS rule=l7-rate path=/portal rpm=303 srcs=101 mode=Prevention action=none
+2026-11-02T02:42:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=767 rpm_passed=358
+2026-11-02T02:42:00Z CHALLENGE path=/login bot_score<30 issued=8319 solved=265 mode=Prevention
+2026-11-02T02:42:00Z CACHE path=/docs/fees.pdf rpm=1215 cache_hit=0.99 mode=Prevention
+2026-11-02T02:42:00Z PASS rule=l7-rate path=/portal rpm=290 srcs=96 mode=Prevention action=none
+2026-11-02T02:43:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=720 rpm_passed=305
+2026-11-02T02:43:00Z CHALLENGE path=/login bot_score<30 issued=7800 solved=283 mode=Prevention
+2026-11-02T02:43:00Z CACHE path=/docs/fees.pdf rpm=1140 cache_hit=0.99 mode=Prevention
+2026-11-02T02:43:00Z PASS rule=l7-rate path=/portal rpm=271 srcs=90 mode=Prevention action=none
+2026-11-02T02:44:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=672 rpm_passed=312
+2026-11-02T02:44:00Z CHALLENGE path=/login bot_score<30 issued=7280 solved=252 mode=Prevention
+2026-11-02T02:44:00Z CACHE path=/docs/fees.pdf rpm=1064 cache_hit=0.99 mode=Prevention
+2026-11-02T02:44:00Z PASS rule=l7-rate path=/portal rpm=322 srcs=107 mode=Prevention action=none
+2026-11-02T02:45:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=624 rpm_passed=303
+2026-11-02T02:45:00Z CHALLENGE path=/login bot_score<30 issued=6760 solved=268 mode=Prevention
+2026-11-02T02:45:00Z CACHE path=/docs/fees.pdf rpm=988 cache_hit=0.99 mode=Prevention
+2026-11-02T02:45:00Z PASS rule=l7-rate path=/portal rpm=327 srcs=109 mode=Prevention action=none
+2026-11-02T02:46:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=576 rpm_passed=286
+2026-11-02T02:46:00Z CHALLENGE path=/login bot_score<30 issued=6240 solved=305 mode=Prevention
+2026-11-02T02:46:00Z CACHE path=/docs/fees.pdf rpm=912 cache_hit=0.99 mode=Prevention
+2026-11-02T02:46:00Z PASS rule=l7-rate path=/portal rpm=337 srcs=112 mode=Prevention action=none
+2026-11-02T02:47:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=527 rpm_passed=333
+2026-11-02T02:47:00Z CHALLENGE path=/login bot_score<30 issued=5719 solved=291 mode=Prevention
+2026-11-02T02:47:00Z CACHE path=/docs/fees.pdf rpm=835 cache_hit=0.99 mode=Prevention
+2026-11-02T02:47:00Z PASS rule=l7-rate path=/portal rpm=358 srcs=119 mode=Prevention action=none
+2026-11-02T02:48:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=479 rpm_passed=322
+2026-11-02T02:48:00Z CHALLENGE path=/login bot_score<30 issued=5199 solved=326 mode=Prevention
+2026-11-02T02:48:00Z CACHE path=/docs/fees.pdf rpm=759 cache_hit=0.99 mode=Prevention
+2026-11-02T02:48:00Z PASS rule=l7-rate path=/portal rpm=353 srcs=117 mode=Prevention action=none
+2026-11-02T02:49:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=432 rpm_passed=270
+2026-11-02T02:49:00Z CHALLENGE path=/login bot_score<30 issued=4680 solved=282 mode=Prevention
+2026-11-02T02:49:00Z CACHE path=/docs/fees.pdf rpm=684 cache_hit=0.99 mode=Prevention
+2026-11-02T02:49:00Z PASS rule=l7-rate path=/portal rpm=321 srcs=107 mode=Prevention action=none
+2026-11-02T02:50:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=384 rpm_passed=290
+2026-11-02T02:50:00Z CHALLENGE path=/login bot_score<30 issued=4160 solved=281 mode=Prevention
+2026-11-02T02:50:00Z CACHE path=/docs/fees.pdf rpm=608 cache_hit=0.99 mode=Prevention
+2026-11-02T02:50:00Z PASS rule=l7-rate path=/portal rpm=308 srcs=102 mode=Prevention action=none
+2026-11-02T02:51:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=336 rpm_passed=268
+2026-11-02T02:51:00Z CHALLENGE path=/login bot_score<30 issued=3900 solved=265 mode=Prevention
+2026-11-02T02:51:00Z CACHE path=/docs/fees.pdf rpm=570 cache_hit=0.99 mode=Prevention
+2026-11-02T02:51:00Z PASS rule=l7-rate path=/portal rpm=297 srcs=99 mode=Prevention action=none
+2026-11-02T02:52:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=288 rpm_passed=290
+2026-11-02T02:52:00Z CHALLENGE path=/login bot_score<30 issued=3900 solved=284 mode=Prevention
+2026-11-02T02:52:00Z CACHE path=/docs/fees.pdf rpm=570 cache_hit=0.99 mode=Prevention
+2026-11-02T02:52:00Z PASS rule=l7-rate path=/portal rpm=347 srcs=115 mode=Prevention action=none
+2026-11-02T02:53:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=240 rpm_passed=296
+2026-11-02T02:53:00Z CHALLENGE path=/login bot_score<30 issued=3900 solved=280 mode=Prevention
+2026-11-02T02:53:00Z CACHE path=/docs/fees.pdf rpm=570 cache_hit=0.99 mode=Prevention
+2026-11-02T02:53:00Z PASS rule=l7-rate path=/portal rpm=289 srcs=96 mode=Prevention action=none
+2026-11-02T02:54:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=240 rpm_passed=306
+2026-11-02T02:54:00Z CHALLENGE path=/login bot_score<30 issued=3900 solved=255 mode=Prevention
+2026-11-02T02:54:00Z CACHE path=/docs/fees.pdf rpm=570 cache_hit=0.99 mode=Prevention
+2026-11-02T02:54:00Z PASS rule=l7-rate path=/portal rpm=289 srcs=96 mode=Prevention action=none
+2026-11-02T02:55:00Z BLOCK rule=session-gate path=/statements/download reason=no_session rpm_blocked=240 rpm_passed=352
+2026-11-02T02:55:00Z CHALLENGE path=/login bot_score<30 issued=3900 solved=318 mode=Prevention
+2026-11-02T02:55:00Z CACHE path=/docs/fees.pdf rpm=570 cache_hit=0.99 mode=Prevention
+2026-11-02T02:55:00Z PASS rule=l7-rate path=/portal rpm=322 srcs=107 mode=Prevention action=none
+2026-11-02T02:56:00Z PASS rule=l7-rate path=/statements/download rpm=301 srcs=100 mode=Prevention action=none
+2026-11-02T02:56:00Z PASS rule=l7-rate path=/login rpm=234 srcs=78 mode=Prevention action=none
+2026-11-02T02:56:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=46 srcs=20 mode=Prevention action=none
+2026-11-02T02:56:00Z PASS rule=l7-rate path=/portal rpm=325 srcs=108 mode=Prevention action=none
+2026-11-02T02:57:00Z PASS rule=l7-rate path=/statements/download rpm=283 srcs=94 mode=Prevention action=none
+2026-11-02T02:57:00Z PASS rule=l7-rate path=/login rpm=248 srcs=82 mode=Prevention action=none
+2026-11-02T02:57:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=45 srcs=20 mode=Prevention action=none
+2026-11-02T02:57:00Z PASS rule=l7-rate path=/portal rpm=339 srcs=113 mode=Prevention action=none
+2026-11-02T02:58:00Z PASS rule=l7-rate path=/statements/download rpm=278 srcs=92 mode=Prevention action=none
+2026-11-02T02:58:00Z PASS rule=l7-rate path=/login rpm=241 srcs=80 mode=Prevention action=none
+2026-11-02T02:58:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=45 srcs=20 mode=Prevention action=none
+2026-11-02T02:58:00Z PASS rule=l7-rate path=/portal rpm=278 srcs=92 mode=Prevention action=none
+2026-11-02T02:59:00Z PASS rule=l7-rate path=/statements/download rpm=333 srcs=111 mode=Prevention action=none
+2026-11-02T02:59:00Z PASS rule=l7-rate path=/login rpm=255 srcs=85 mode=Prevention action=none
+2026-11-02T02:59:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=43 srcs=20 mode=Prevention action=none
+2026-11-02T02:59:00Z PASS rule=l7-rate path=/portal rpm=284 srcs=94 mode=Prevention action=none
+2026-11-02T03:00:00Z PASS rule=l7-rate path=/statements/download rpm=79 srcs=26 mode=Prevention action=none
+2026-11-02T03:00:00Z PASS rule=l7-rate path=/login rpm=60 srcs=20 mode=Prevention action=none
+2026-11-02T03:00:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Prevention action=none
+2026-11-02T03:00:00Z PASS rule=l7-rate path=/portal rpm=77 srcs=25 mode=Prevention action=none
+2026-11-02T03:01:00Z PASS rule=l7-rate path=/statements/download rpm=99 srcs=33 mode=Prevention action=none
+2026-11-02T03:01:00Z PASS rule=l7-rate path=/login rpm=65 srcs=21 mode=Prevention action=none
+2026-11-02T03:01:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Prevention action=none
+2026-11-02T03:01:00Z PASS rule=l7-rate path=/portal rpm=80 srcs=26 mode=Prevention action=none
+2026-11-02T03:02:00Z PASS rule=l7-rate path=/statements/download rpm=89 srcs=29 mode=Prevention action=none
+2026-11-02T03:02:00Z PASS rule=l7-rate path=/login rpm=71 srcs=23 mode=Prevention action=none
+2026-11-02T03:02:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=11 srcs=20 mode=Prevention action=none
+2026-11-02T03:02:00Z PASS rule=l7-rate path=/portal rpm=94 srcs=31 mode=Prevention action=none
+2026-11-02T03:03:00Z PASS rule=l7-rate path=/statements/download rpm=104 srcs=34 mode=Prevention action=none
+2026-11-02T03:03:00Z PASS rule=l7-rate path=/login rpm=60 srcs=20 mode=Prevention action=none
+2026-11-02T03:03:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=13 srcs=20 mode=Prevention action=none
+2026-11-02T03:03:00Z PASS rule=l7-rate path=/portal rpm=104 srcs=34 mode=Prevention action=none
+2026-11-02T03:04:00Z PASS rule=l7-rate path=/statements/download rpm=78 srcs=26 mode=Prevention action=none
+2026-11-02T03:04:00Z PASS rule=l7-rate path=/login rpm=63 srcs=21 mode=Prevention action=none
+2026-11-02T03:04:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Prevention action=none
+2026-11-02T03:04:00Z PASS rule=l7-rate path=/portal rpm=101 srcs=33 mode=Prevention action=none
+2026-11-02T03:05:00Z PASS rule=l7-rate path=/statements/download rpm=79 srcs=26 mode=Prevention action=none
+2026-11-02T03:05:00Z PASS rule=l7-rate path=/login rpm=74 srcs=24 mode=Prevention action=none
+2026-11-02T03:05:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=11 srcs=20 mode=Prevention action=none
+2026-11-02T03:05:00Z PASS rule=l7-rate path=/portal rpm=82 srcs=27 mode=Prevention action=none
+2026-11-02T03:06:00Z PASS rule=l7-rate path=/statements/download rpm=80 srcs=26 mode=Prevention action=none
+2026-11-02T03:06:00Z PASS rule=l7-rate path=/login rpm=60 srcs=20 mode=Prevention action=none
+2026-11-02T03:06:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Prevention action=none
+2026-11-02T03:06:00Z PASS rule=l7-rate path=/portal rpm=94 srcs=31 mode=Prevention action=none
+2026-11-02T03:07:00Z PASS rule=l7-rate path=/statements/download rpm=79 srcs=26 mode=Prevention action=none
+2026-11-02T03:07:00Z PASS rule=l7-rate path=/login rpm=69 srcs=23 mode=Prevention action=none
+2026-11-02T03:07:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=12 srcs=20 mode=Prevention action=none
+2026-11-02T03:07:00Z PASS rule=l7-rate path=/portal rpm=96 srcs=32 mode=Prevention action=none
+2026-11-02T03:08:00Z PASS rule=l7-rate path=/statements/download rpm=80 srcs=26 mode=Prevention action=none
+2026-11-02T03:08:00Z PASS rule=l7-rate path=/login rpm=55 srcs=20 mode=Prevention action=none
+2026-11-02T03:08:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=14 srcs=20 mode=Prevention action=none
+2026-11-02T03:08:00Z PASS rule=l7-rate path=/portal rpm=83 srcs=27 mode=Prevention action=none
+2026-11-02T03:09:00Z PASS rule=l7-rate path=/statements/download rpm=85 srcs=28 mode=Prevention action=none
+2026-11-02T03:09:00Z PASS rule=l7-rate path=/login rpm=56 srcs=20 mode=Prevention action=none
+2026-11-02T03:09:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=11 srcs=20 mode=Prevention action=none
+2026-11-02T03:09:00Z PASS rule=l7-rate path=/portal rpm=83 srcs=27 mode=Prevention action=none
+2026-11-02T03:10:00Z PASS rule=l7-rate path=/statements/download rpm=99 srcs=33 mode=Prevention action=none
+2026-11-02T03:10:00Z PASS rule=l7-rate path=/login rpm=67 srcs=22 mode=Prevention action=none
+2026-11-02T03:10:00Z PASS rule=l7-rate path=/docs/fees.pdf rpm=11 srcs=20 mode=Prevention action=none
+2026-11-02T03:10:00Z PASS rule=l7-rate path=/portal rpm=101 srcs=33 mode=Prevention action=none

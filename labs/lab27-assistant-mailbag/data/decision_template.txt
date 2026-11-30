@@ -1,0 +1,8 @@
+Decision record · Lab 27 · INC-1110-01 and INC-1110-02
+Incident: <one line: what happened, from the logs>
+Approver: <full name of the human who signs>
+Action: <the containment you approve, scoped to the evidence>
+Rejected: <the AI proposal you reject or narrow, and why>
+Evidence: <file names and UTC times of the log lines you relied on>
+False positive cleared: <which alert or flag, and the evidence that clears it>
+Time (UTC): <HH:MM UTC>

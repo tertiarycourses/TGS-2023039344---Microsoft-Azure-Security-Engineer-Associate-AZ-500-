@@ -1,0 +1,457 @@
+# mail.tidewren.example gateway (10.20.1.25): inbound mail decisions. hidden_text_ratio = share of text styled invisible. Times UTC. Fictional data.
+2026-11-10T00:01:09Z ACCEPT from=ong.office@inbox.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T00:01:11Z ACCEPT from=koh.sp@mail.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T00:02:45Z ACCEPT from=koh.sp@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T00:04:02Z REJECT from=promo97@bulk-offers.example to=ops@tidewren.example spf=fail dkim=none subj='You have won' reason=spf_fail
+2026-11-10T00:04:43Z ACCEPT from=goh.mh@mail.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T00:05:03Z ACCEPT from=digest@funds-weekly.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Morning briefing' hidden_text_ratio=0.13
+2026-11-10T00:05:34Z ACCEPT from=ong.office@inbox.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.02
+2026-11-10T00:06:07Z ACCEPT from=goh.mh@mail.example to=ops@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.02
+2026-11-10T00:07:40Z ACCEPT from=briefing@markets-today.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Event invitation' hidden_text_ratio=0.09
+2026-11-10T00:07:50Z ACCEPT from=lee.trust@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T00:08:55Z ACCEPT from=ong.office@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.02
+2026-11-10T00:10:11Z ACCEPT from=briefing@markets-today.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Event invitation' hidden_text_ratio=0.08
+2026-11-10T00:12:02Z ACCEPT from=billing@platform-vendor.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Invoice November' hidden_text_ratio=0.02
+2026-11-10T00:12:16Z ACCEPT from=ong.office@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.02
+2026-11-10T00:13:42Z ACCEPT from=ong.office@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T00:14:03Z ACCEPT from=chua.jl@mail.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.02
+2026-11-10T00:15:27Z ACCEPT from=koh.sp@inbox.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T00:16:14Z ACCEPT from=chua.jl@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T00:18:01Z ACCEPT from=ong.office@mail.example to=ops@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.02
+2026-11-10T00:18:34Z ACCEPT from=digest@funds-weekly.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Event invitation' hidden_text_ratio=0.09
+2026-11-10T00:19:01Z ACCEPT from=digest@funds-weekly.example to=ops@tidewren.example spf=pass dkim=pass subj='Weekly fund flows' hidden_text_ratio=0.12
+2026-11-10T00:19:18Z ACCEPT from=chua.jl@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.02
+2026-11-10T00:22:03Z ACCEPT from=billing@platform-vendor.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Invoice November' hidden_text_ratio=0.02
+2026-11-10T00:23:52Z ACCEPT from=events@sfa-forum.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Weekly fund flows' hidden_text_ratio=0.12
+2026-11-10T00:24:20Z ACCEPT from=nair.family@mail.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.02
+2026-11-10T00:25:06Z ACCEPT from=koh.sp@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.00
+2026-11-10T00:27:26Z ACCEPT from=chua.jl@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.01
+2026-11-10T00:27:49Z ACCEPT from=nair.family@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T00:27:54Z ACCEPT from=goh.mh@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T00:28:40Z ACCEPT from=chua.jl@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T00:29:02Z ACCEPT from=billing@platform-vendor.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Settlement report' hidden_text_ratio=0.01
+2026-11-10T00:29:04Z ACCEPT from=noreply@custody-bank.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Invoice November' hidden_text_ratio=0.01
+2026-11-10T00:29:30Z ACCEPT from=lee.trust@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.01
+2026-11-10T00:30:32Z ACCEPT from=ong.office@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T00:31:08Z ACCEPT from=lim.household@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.01
+2026-11-10T00:31:27Z ACCEPT from=goh.mh@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.00
+2026-11-10T00:32:29Z ACCEPT from=lee.trust@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T00:33:43Z ACCEPT from=goh.mh@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T00:33:54Z ACCEPT from=billing@platform-vendor.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Invoice November' hidden_text_ratio=0.00
+2026-11-10T00:33:58Z ACCEPT from=nair.family@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.01
+2026-11-10T00:37:03Z ACCEPT from=chua.jl@mail.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.01
+2026-11-10T00:37:41Z ACCEPT from=goh.mh@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.01
+2026-11-10T00:37:54Z ACCEPT from=chua.jl@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T00:38:13Z ACCEPT from=ong.office@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.02
+2026-11-10T00:39:15Z ACCEPT from=chua.jl@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.00
+2026-11-10T00:40:38Z ACCEPT from=koh.sp@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T00:41:13Z ACCEPT from=noreply@custody-bank.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Settlement report' hidden_text_ratio=0.00
+2026-11-10T00:41:25Z ACCEPT from=lim.household@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T00:42:12Z ACCEPT from=chua.jl@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T00:42:14Z ACCEPT from=goh.mh@inbox.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.02
+2026-11-10T00:43:27Z ACCEPT from=billing@platform-vendor.example to=ops@tidewren.example spf=pass dkim=pass subj='Maintenance window' hidden_text_ratio=0.01
+2026-11-10T00:44:18Z ACCEPT from=lee.trust@inbox.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T00:45:05Z ACCEPT from=ong.office@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T00:46:27Z ACCEPT from=lim.household@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T00:47:48Z ACCEPT from=ong.office@mail.example to=ops@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T00:47:52Z ACCEPT from=chua.jl@mail.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T00:49:30Z ACCEPT from=lee.trust@mail.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T00:49:38Z ACCEPT from=billing@platform-vendor.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Invoice November' hidden_text_ratio=0.01
+2026-11-10T00:49:56Z REJECT from=promo97@bulk-offers.example to=ops@tidewren.example spf=fail dkim=none subj='You have won' reason=spf_fail
+2026-11-10T00:50:10Z ACCEPT from=nair.family@mail.example to=ops@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T00:50:12Z ACCEPT from=ong.office@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T00:50:33Z ACCEPT from=nair.family@mail.example to=ops@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.02
+2026-11-10T00:50:40Z ACCEPT from=noreply@custody-bank.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Invoice November' hidden_text_ratio=0.00
+2026-11-10T00:51:11Z ACCEPT from=noreply@custody-bank.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Maintenance window' hidden_text_ratio=0.00
+2026-11-10T00:52:36Z ACCEPT from=events@sfa-forum.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Weekly fund flows' hidden_text_ratio=0.12
+2026-11-10T00:56:01Z ACCEPT from=tan.wk@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T00:56:02Z ACCEPT from=koh.sp@mail.example to=ops@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.02
+2026-11-10T00:56:25Z ACCEPT from=support@crm-saas.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Invoice November' hidden_text_ratio=0.01
+2026-11-10T00:56:59Z ACCEPT from=goh.mh@inbox.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.00
+2026-11-10T00:57:31Z ACCEPT from=ong.office@mail.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T00:59:01Z ACCEPT from=chua.jl@inbox.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T00:59:21Z ACCEPT from=support@crm-saas.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Settlement report' hidden_text_ratio=0.00
+2026-11-10T00:59:58Z ACCEPT from=noreply@custody-bank.example to=ops@tidewren.example spf=pass dkim=pass subj='Settlement report' hidden_text_ratio=0.02
+2026-11-10T01:00:44Z ACCEPT from=chua.jl@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T01:00:51Z ACCEPT from=billing@platform-vendor.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Maintenance window' hidden_text_ratio=0.01
+2026-11-10T01:02:03Z ACCEPT from=digest@funds-weekly.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Event invitation' hidden_text_ratio=0.07
+2026-11-10T01:03:17Z REJECT from=promo80@bulk-offers.example to=ops@tidewren.example spf=fail dkim=none subj='You have won' reason=spf_fail
+2026-11-10T01:04:10Z ACCEPT from=billing@platform-vendor.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Maintenance window' hidden_text_ratio=0.00
+2026-11-10T01:04:24Z ACCEPT from=billing@platform-vendor.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Settlement report' hidden_text_ratio=0.00
+2026-11-10T01:05:47Z ACCEPT from=goh.mh@mail.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T01:06:22Z ACCEPT from=lee.trust@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T01:08:01Z ACCEPT from=tan.wk@mail.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T01:08:20Z ACCEPT from=lim.household@mail.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T01:08:33Z ACCEPT from=nair.family@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T01:10:22Z ACCEPT from=lee.trust@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.02
+2026-11-10T01:11:36Z ACCEPT from=koh.sp@mail.example to=ops@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.02
+2026-11-10T01:12:02Z ACCEPT from=nair.family@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T01:12:06Z ACCEPT from=chua.jl@mail.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.02
+2026-11-10T01:12:29Z ACCEPT from=noreply@custody-bank.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Settlement report' hidden_text_ratio=0.01
+2026-11-10T01:12:54Z ACCEPT from=lim.household@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T01:13:47Z ACCEPT from=digest@funds-weekly.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Weekly fund flows' hidden_text_ratio=0.06
+2026-11-10T01:13:51Z REJECT from=promo41@bulk-offers.example to=siti.rahman@tidewren.example spf=fail dkim=none subj='You have won' reason=spf_fail
+2026-11-10T01:14:42Z REJECT from=promo62@bulk-offers.example to=meiling.tan@tidewren.example spf=fail dkim=none subj='You have won' reason=spf_fail
+2026-11-10T01:14:58Z ACCEPT from=billing@platform-vendor.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Invoice November' hidden_text_ratio=0.00
+2026-11-10T01:15:07Z ACCEPT from=tan.wk@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T01:15:09Z ACCEPT from=lee.trust@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T01:15:37Z ACCEPT from=tan.wk@mail.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.02
+2026-11-10T01:18:46Z ACCEPT from=support@crm-saas.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Maintenance window' hidden_text_ratio=0.00
+2026-11-10T01:19:20Z ACCEPT from=lim.household@mail.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.00
+2026-11-10T01:21:27Z ACCEPT from=koh.sp@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.01
+2026-11-10T01:22:17Z ACCEPT from=billing@platform-vendor.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Maintenance window' hidden_text_ratio=0.00
+2026-11-10T01:25:13Z ACCEPT from=chua.jl@inbox.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T01:26:40Z ACCEPT from=events@sfa-forum.example to=ops@tidewren.example spf=pass dkim=pass subj='Event invitation' hidden_text_ratio=0.07
+2026-11-10T01:27:00Z ACCEPT from=ong.office@mail.example to=ops@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T01:28:21Z ACCEPT from=goh.mh@mail.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.02
+2026-11-10T01:28:35Z ACCEPT from=support@crm-saas.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Settlement report' hidden_text_ratio=0.02
+2026-11-10T01:29:01Z ACCEPT from=ong.office@mail.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.01
+2026-11-10T01:31:17Z ACCEPT from=chua.jl@mail.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.02
+2026-11-10T01:31:22Z ACCEPT from=koh.sp@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.01
+2026-11-10T01:31:34Z ACCEPT from=nair.family@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.02
+2026-11-10T01:33:54Z ACCEPT from=lee.trust@inbox.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.02
+2026-11-10T01:34:36Z ACCEPT from=billing@platform-vendor.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Maintenance window' hidden_text_ratio=0.02
+2026-11-10T01:35:02Z ACCEPT from=ong.office@inbox.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T01:35:27Z ACCEPT from=digest@funds-weekly.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Weekly fund flows' hidden_text_ratio=0.11
+2026-11-10T01:39:27Z ACCEPT from=digest@funds-weekly.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Weekly fund flows' hidden_text_ratio=0.13
+2026-11-10T01:40:12Z ACCEPT from=ops@limfamily-office.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.38
+2026-11-10T01:41:19Z ACCEPT from=nair.family@inbox.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T01:41:51Z REJECT from=promo32@bulk-offers.example to=siti.rahman@tidewren.example spf=fail dkim=none subj='You have won' reason=spf_fail
+2026-11-10T01:41:52Z ACCEPT from=digest@funds-weekly.example to=ops@tidewren.example spf=pass dkim=pass subj='Morning briefing' hidden_text_ratio=0.09
+2026-11-10T01:43:03Z ACCEPT from=lim.household@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T01:43:14Z ACCEPT from=nair.family@mail.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T01:43:22Z ACCEPT from=ong.office@mail.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.02
+2026-11-10T01:44:38Z ACCEPT from=lim.household@mail.example to=ops@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T01:44:46Z ACCEPT from=tan.wk@mail.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.02
+2026-11-10T01:44:52Z ACCEPT from=events@sfa-forum.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Event invitation' hidden_text_ratio=0.09
+2026-11-10T01:45:43Z ACCEPT from=events@sfa-forum.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Weekly fund flows' hidden_text_ratio=0.09
+2026-11-10T01:45:46Z ACCEPT from=digest@funds-weekly.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Morning briefing' hidden_text_ratio=0.10
+2026-11-10T01:46:14Z ACCEPT from=chua.jl@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.02
+2026-11-10T01:46:14Z ACCEPT from=koh.sp@inbox.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T01:49:38Z REJECT from=promo42@bulk-offers.example to=ops@tidewren.example spf=fail dkim=none subj='You have won' reason=spf_fail
+2026-11-10T01:52:17Z ACCEPT from=koh.sp@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.01
+2026-11-10T01:52:48Z ACCEPT from=koh.sp@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T01:53:05Z ACCEPT from=ong.office@mail.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.00
+2026-11-10T01:54:06Z ACCEPT from=tan.wk@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T01:54:33Z ACCEPT from=goh.mh@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.02
+2026-11-10T01:56:15Z ACCEPT from=nair.family@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T01:56:29Z ACCEPT from=digest@funds-weekly.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Event invitation' hidden_text_ratio=0.09
+2026-11-10T01:56:51Z ACCEPT from=digest@funds-weekly.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Weekly fund flows' hidden_text_ratio=0.10
+2026-11-10T01:57:34Z ACCEPT from=tan.wk@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.01
+2026-11-10T01:58:16Z ACCEPT from=goh.mh@inbox.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T01:58:33Z ACCEPT from=goh.mh@inbox.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T02:00:11Z ACCEPT from=chua.jl@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T02:00:49Z ACCEPT from=support@crm-saas.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Invoice November' hidden_text_ratio=0.01
+2026-11-10T02:01:16Z ACCEPT from=tan.wk@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.00
+2026-11-10T02:03:50Z ACCEPT from=tan.wk@mail.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.02
+2026-11-10T02:05:20Z REJECT from=promo64@bulk-offers.example to=ops@tidewren.example spf=fail dkim=none subj='You have won' reason=spf_fail
+2026-11-10T02:05:28Z ACCEPT from=goh.mh@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.02
+2026-11-10T02:05:44Z ACCEPT from=noreply@custody-bank.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Invoice November' hidden_text_ratio=0.02
+2026-11-10T02:06:06Z ACCEPT from=nair.family@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T02:09:47Z ACCEPT from=tan.wk@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.00
+2026-11-10T02:10:37Z ACCEPT from=ong.office@mail.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.02
+2026-11-10T02:10:37Z ACCEPT from=tan.wk@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T02:12:09Z ACCEPT from=noreply@custody-bank.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Invoice November' hidden_text_ratio=0.00
+2026-11-10T02:12:28Z ACCEPT from=tan.wk@mail.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.01
+2026-11-10T02:13:54Z ACCEPT from=koh.sp@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.01
+2026-11-10T02:14:11Z ACCEPT from=lim.household@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T02:14:12Z ACCEPT from=support@crm-saas.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Settlement report' hidden_text_ratio=0.00
+2026-11-10T02:15:46Z ACCEPT from=tan.wk@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.01
+2026-11-10T02:16:02Z ACCEPT from=briefing@markets-today.example to=ops@tidewren.example spf=pass dkim=pass subj='Event invitation' hidden_text_ratio=0.07
+2026-11-10T02:16:11Z ACCEPT from=briefing@markets-today.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Morning briefing' hidden_text_ratio=0.09
+2026-11-10T02:16:25Z ACCEPT from=nair.family@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T02:16:37Z ACCEPT from=events@sfa-forum.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Morning briefing' hidden_text_ratio=0.06
+2026-11-10T02:18:06Z ACCEPT from=koh.sp@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T02:21:39Z ACCEPT from=digest@funds-weekly.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Weekly fund flows' hidden_text_ratio=0.12
+2026-11-10T02:22:29Z ACCEPT from=nair.family@inbox.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T02:23:24Z ACCEPT from=lee.trust@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.01
+2026-11-10T02:23:31Z ACCEPT from=ong.office@mail.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T02:27:04Z REJECT from=promo22@bulk-offers.example to=ops@tidewren.example spf=fail dkim=none subj='You have won' reason=spf_fail
+2026-11-10T02:30:13Z ACCEPT from=lim.household@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T02:31:07Z ACCEPT from=lim.household@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.02
+2026-11-10T02:32:21Z ACCEPT from=tan.wk@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.02
+2026-11-10T02:32:45Z ACCEPT from=lim.household@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.00
+2026-11-10T02:32:47Z REJECT from=promo62@bulk-offers.example to=farah.ismail@tidewren.example spf=fail dkim=none subj='You have won' reason=spf_fail
+2026-11-10T02:34:54Z ACCEPT from=ong.office@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T02:35:16Z ACCEPT from=chua.jl@mail.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T02:35:48Z ACCEPT from=noreply@custody-bank.example to=ops@tidewren.example spf=pass dkim=pass subj='Settlement report' hidden_text_ratio=0.00
+2026-11-10T02:36:06Z ACCEPT from=ong.office@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T02:36:37Z ACCEPT from=events@sfa-forum.example to=ops@tidewren.example spf=pass dkim=pass subj='Weekly fund flows' hidden_text_ratio=0.11
+2026-11-10T02:38:09Z ACCEPT from=ong.office@inbox.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.02
+2026-11-10T02:38:11Z ACCEPT from=goh.mh@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.02
+2026-11-10T02:38:16Z ACCEPT from=ong.office@mail.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.02
+2026-11-10T02:39:49Z ACCEPT from=nair.family@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.01
+2026-11-10T02:40:23Z ACCEPT from=koh.sp@inbox.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T02:43:51Z ACCEPT from=koh.sp@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T02:45:30Z ACCEPT from=goh.mh@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.01
+2026-11-10T02:46:48Z REJECT from=promo94@bulk-offers.example to=ops@tidewren.example spf=fail dkim=none subj='You have won' reason=spf_fail
+2026-11-10T02:47:14Z ACCEPT from=chua.jl@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.01
+2026-11-10T02:47:22Z ACCEPT from=chua.jl@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T02:49:51Z ACCEPT from=lim.household@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.01
+2026-11-10T02:50:27Z ACCEPT from=noreply@custody-bank.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Maintenance window' hidden_text_ratio=0.01
+2026-11-10T02:50:35Z ACCEPT from=digest@funds-weekly.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Weekly fund flows' hidden_text_ratio=0.09
+2026-11-10T02:50:42Z ACCEPT from=tan.wk@mail.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T02:50:53Z ACCEPT from=tan.wk@mail.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T02:51:09Z ACCEPT from=chua.jl@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T02:51:12Z ACCEPT from=ong.office@mail.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T02:53:11Z ACCEPT from=briefing@markets-today.example to=ops@tidewren.example spf=pass dkim=pass subj='Event invitation' hidden_text_ratio=0.13
+2026-11-10T02:54:28Z ACCEPT from=goh.mh@mail.example to=ops@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T02:54:43Z ACCEPT from=lim.household@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T02:55:42Z ACCEPT from=chua.jl@mail.example to=ops@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.01
+2026-11-10T02:57:49Z ACCEPT from=ong.office@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T02:58:04Z ACCEPT from=nair.family@mail.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T02:58:27Z ACCEPT from=digest@funds-weekly.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Weekly fund flows' hidden_text_ratio=0.10
+2026-11-10T03:00:10Z ACCEPT from=ong.office@inbox.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T03:00:14Z ACCEPT from=nair.family@mail.example to=ops@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T03:00:25Z ACCEPT from=nair.family@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T03:00:33Z ACCEPT from=lim.household@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.02
+2026-11-10T03:01:25Z ACCEPT from=lee.trust@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.02
+2026-11-10T03:02:17Z ACCEPT from=lee.trust@mail.example to=ops@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.00
+2026-11-10T03:02:28Z ACCEPT from=ong.office@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T03:02:50Z REJECT from=promo82@bulk-offers.example to=meiling.tan@tidewren.example spf=fail dkim=none subj='You have won' reason=spf_fail
+2026-11-10T03:03:34Z ACCEPT from=chua.jl@mail.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.00
+2026-11-10T03:04:47Z ACCEPT from=tan.wk@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.01
+2026-11-10T03:06:58Z ACCEPT from=noreply@custody-bank.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Maintenance window' hidden_text_ratio=0.00
+2026-11-10T03:08:46Z ACCEPT from=digest@funds-weekly.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Weekly fund flows' hidden_text_ratio=0.11
+2026-11-10T03:10:28Z ACCEPT from=tan.wk@inbox.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.02
+2026-11-10T03:10:37Z ACCEPT from=goh.mh@inbox.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.01
+2026-11-10T03:10:41Z ACCEPT from=events@sfa-forum.example to=ops@tidewren.example spf=pass dkim=pass subj='Morning briefing' hidden_text_ratio=0.12
+2026-11-10T03:11:11Z ACCEPT from=tan.wk@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T03:11:16Z ACCEPT from=tan.wk@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.01
+2026-11-10T03:11:22Z ACCEPT from=briefing@markets-today.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Morning briefing' hidden_text_ratio=0.09
+2026-11-10T03:12:07Z ACCEPT from=chua.jl@inbox.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.02
+2026-11-10T03:14:49Z ACCEPT from=noreply@custody-bank.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Settlement report' hidden_text_ratio=0.00
+2026-11-10T03:15:55Z ACCEPT from=chua.jl@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.02
+2026-11-10T03:16:03Z ACCEPT from=nair.family@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T03:16:13Z ACCEPT from=chua.jl@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T03:16:32Z ACCEPT from=koh.sp@inbox.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T03:17:52Z ACCEPT from=support@crm-saas.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Maintenance window' hidden_text_ratio=0.02
+2026-11-10T03:18:35Z REJECT from=promo52@bulk-offers.example to=meiling.tan@tidewren.example spf=fail dkim=none subj='You have won' reason=spf_fail
+2026-11-10T03:22:39Z ACCEPT from=nair.family@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.01
+2026-11-10T03:23:24Z ACCEPT from=koh.sp@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.01
+2026-11-10T03:24:20Z ACCEPT from=nair.family@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.02
+2026-11-10T03:24:40Z ACCEPT from=lee.trust@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.02
+2026-11-10T03:24:54Z ACCEPT from=chua.jl@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.01
+2026-11-10T03:25:12Z ACCEPT from=ong.office@inbox.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.01
+2026-11-10T03:28:31Z ACCEPT from=ong.office@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.02
+2026-11-10T03:30:45Z ACCEPT from=chua.jl@inbox.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T03:32:21Z ACCEPT from=briefing@markets-today.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Morning briefing' hidden_text_ratio=0.13
+2026-11-10T03:32:29Z ACCEPT from=billing@platform-vendor.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Invoice November' hidden_text_ratio=0.00
+2026-11-10T03:32:41Z ACCEPT from=goh.mh@mail.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.01
+2026-11-10T03:34:18Z ACCEPT from=lee.trust@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.02
+2026-11-10T03:34:31Z ACCEPT from=ong.office@mail.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.01
+2026-11-10T03:34:37Z ACCEPT from=goh.mh@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.00
+2026-11-10T03:34:50Z ACCEPT from=nair.family@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T03:35:06Z ACCEPT from=koh.sp@mail.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.00
+2026-11-10T03:36:16Z ACCEPT from=goh.mh@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T03:37:11Z ACCEPT from=lim.household@mail.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.02
+2026-11-10T03:37:29Z ACCEPT from=koh.sp@inbox.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T03:37:45Z ACCEPT from=nair.family@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.02
+2026-11-10T03:39:08Z ACCEPT from=lim.household@inbox.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T03:39:56Z ACCEPT from=lee.trust@mail.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.01
+2026-11-10T03:40:10Z ACCEPT from=ong.office@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.01
+2026-11-10T03:41:08Z ACCEPT from=chua.jl@mail.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.00
+2026-11-10T03:41:25Z ACCEPT from=chua.jl@mail.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.02
+2026-11-10T03:42:52Z ACCEPT from=chua.jl@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T03:42:54Z ACCEPT from=events@sfa-forum.example to=ops@tidewren.example spf=pass dkim=pass subj='Morning briefing' hidden_text_ratio=0.08
+2026-11-10T03:46:04Z ACCEPT from=koh.sp@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.01
+2026-11-10T03:47:02Z ACCEPT from=briefing@markets-today.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Morning briefing' hidden_text_ratio=0.11
+2026-11-10T03:48:02Z ACCEPT from=chua.jl@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.01
+2026-11-10T03:48:35Z ACCEPT from=lim.household@inbox.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T03:49:13Z ACCEPT from=ong.office@mail.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.00
+2026-11-10T03:49:22Z ACCEPT from=noreply@custody-bank.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Invoice November' hidden_text_ratio=0.00
+2026-11-10T03:51:22Z ACCEPT from=events@sfa-forum.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Event invitation' hidden_text_ratio=0.11
+2026-11-10T03:51:51Z ACCEPT from=briefing@markets-today.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Morning briefing' hidden_text_ratio=0.08
+2026-11-10T03:52:11Z ACCEPT from=nair.family@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T03:54:58Z ACCEPT from=koh.sp@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T03:56:00Z ACCEPT from=nair.family@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T03:56:15Z ACCEPT from=koh.sp@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T03:56:48Z ACCEPT from=ong.office@inbox.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.02
+2026-11-10T03:57:38Z ACCEPT from=nair.family@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T03:57:57Z REJECT from=promo19@bulk-offers.example to=ops@tidewren.example spf=fail dkim=none subj='You have won' reason=spf_fail
+2026-11-10T03:58:07Z ACCEPT from=lee.trust@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.01
+2026-11-10T03:58:48Z ACCEPT from=chua.jl@mail.example to=ops@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T03:58:51Z ACCEPT from=events@sfa-forum.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Weekly fund flows' hidden_text_ratio=0.11
+2026-11-10T03:58:55Z ACCEPT from=lee.trust@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.02
+2026-11-10T04:00:04Z ACCEPT from=tan.wk@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.01
+2026-11-10T04:00:17Z REJECT from=promo35@bulk-offers.example to=siti.rahman@tidewren.example spf=fail dkim=none subj='You have won' reason=spf_fail
+2026-11-10T04:01:47Z ACCEPT from=chua.jl@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.01
+2026-11-10T04:02:59Z ACCEPT from=goh.mh@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T04:03:05Z ACCEPT from=tan.wk@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.02
+2026-11-10T04:03:22Z ACCEPT from=koh.sp@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T04:03:52Z ACCEPT from=billing@platform-vendor.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Maintenance window' hidden_text_ratio=0.00
+2026-11-10T04:07:11Z ACCEPT from=koh.sp@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.02
+2026-11-10T04:07:48Z ACCEPT from=ong.office@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T04:09:18Z ACCEPT from=koh.sp@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.01
+2026-11-10T04:09:39Z ACCEPT from=events@sfa-forum.example to=ops@tidewren.example spf=pass dkim=pass subj='Event invitation' hidden_text_ratio=0.09
+2026-11-10T04:10:33Z ACCEPT from=nair.family@mail.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.00
+2026-11-10T04:11:09Z ACCEPT from=support@crm-saas.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Maintenance window' hidden_text_ratio=0.00
+2026-11-10T04:13:42Z ACCEPT from=noreply@custody-bank.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Invoice November' hidden_text_ratio=0.01
+2026-11-10T04:14:13Z ACCEPT from=goh.mh@inbox.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.01
+2026-11-10T04:16:30Z ACCEPT from=ong.office@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T04:17:31Z ACCEPT from=lim.household@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T04:18:41Z ACCEPT from=chua.jl@mail.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T04:19:44Z ACCEPT from=events@sfa-forum.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Weekly fund flows' hidden_text_ratio=0.13
+2026-11-10T04:22:23Z ACCEPT from=goh.mh@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T04:22:59Z ACCEPT from=digest@funds-weekly.example to=ops@tidewren.example spf=pass dkim=pass subj='Event invitation' hidden_text_ratio=0.09
+2026-11-10T04:23:46Z ACCEPT from=ong.office@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.01
+2026-11-10T04:24:10Z ACCEPT from=nair.family@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T04:24:51Z ACCEPT from=tan.wk@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.01
+2026-11-10T04:26:17Z ACCEPT from=ong.office@inbox.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.01
+2026-11-10T04:29:02Z ACCEPT from=koh.sp@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.01
+2026-11-10T04:29:55Z ACCEPT from=koh.sp@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T04:30:59Z ACCEPT from=goh.mh@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.01
+2026-11-10T04:31:45Z ACCEPT from=koh.sp@inbox.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T04:31:49Z ACCEPT from=chua.jl@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.01
+2026-11-10T04:32:51Z ACCEPT from=ong.office@mail.example to=ops@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T04:33:40Z ACCEPT from=nair.family@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T04:36:50Z ACCEPT from=goh.mh@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.01
+2026-11-10T04:37:27Z ACCEPT from=noreply@custody-bank.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Maintenance window' hidden_text_ratio=0.00
+2026-11-10T04:37:36Z ACCEPT from=ong.office@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.01
+2026-11-10T04:37:38Z ACCEPT from=noreply@custody-bank.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Settlement report' hidden_text_ratio=0.02
+2026-11-10T04:39:48Z ACCEPT from=ong.office@mail.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.02
+2026-11-10T04:40:21Z ACCEPT from=billing@platform-vendor.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Settlement report' hidden_text_ratio=0.00
+2026-11-10T04:40:37Z ACCEPT from=lee.trust@mail.example to=ops@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T04:42:26Z ACCEPT from=koh.sp@inbox.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.02
+2026-11-10T04:43:25Z ACCEPT from=lim.household@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.00
+2026-11-10T04:44:46Z ACCEPT from=ong.office@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.01
+2026-11-10T04:44:49Z ACCEPT from=digest@funds-weekly.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Weekly fund flows' hidden_text_ratio=0.11
+2026-11-10T04:45:03Z ACCEPT from=billing@platform-vendor.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Invoice November' hidden_text_ratio=0.00
+2026-11-10T04:45:19Z REJECT from=promo18@bulk-offers.example to=daniel.wong@tidewren.example spf=fail dkim=none subj='You have won' reason=spf_fail
+2026-11-10T04:45:41Z ACCEPT from=briefing@markets-today.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Morning briefing' hidden_text_ratio=0.11
+2026-11-10T04:45:46Z ACCEPT from=ong.office@inbox.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.00
+2026-11-10T04:46:00Z ACCEPT from=lee.trust@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T04:46:17Z ACCEPT from=nair.family@mail.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T04:47:13Z ACCEPT from=lee.trust@mail.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T04:49:41Z ACCEPT from=billing@platform-vendor.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Maintenance window' hidden_text_ratio=0.00
+2026-11-10T04:50:20Z ACCEPT from=tan.wk@mail.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T04:53:02Z REJECT from=promo77@bulk-offers.example to=rajesh.kumar@tidewren.example spf=fail dkim=none subj='You have won' reason=spf_fail
+2026-11-10T04:53:47Z ACCEPT from=noreply@custody-bank.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Settlement report' hidden_text_ratio=0.02
+2026-11-10T04:56:26Z ACCEPT from=ong.office@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.02
+2026-11-10T04:56:56Z ACCEPT from=goh.mh@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.00
+2026-11-10T04:57:20Z ACCEPT from=ong.office@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.02
+2026-11-10T04:57:28Z REJECT from=promo92@bulk-offers.example to=daniel.wong@tidewren.example spf=fail dkim=none subj='You have won' reason=spf_fail
+2026-11-10T04:57:45Z ACCEPT from=support@crm-saas.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Settlement report' hidden_text_ratio=0.00
+2026-11-10T05:00:58Z ACCEPT from=tan.wk@mail.example to=ops@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.02
+2026-11-10T05:01:58Z ACCEPT from=chua.jl@inbox.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T05:02:10Z ACCEPT from=goh.mh@mail.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.02
+2026-11-10T05:02:13Z ACCEPT from=lim.household@mail.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T05:02:23Z ACCEPT from=chua.jl@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.01
+2026-11-10T05:02:55Z ACCEPT from=nair.family@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.01
+2026-11-10T05:03:53Z ACCEPT from=goh.mh@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.02
+2026-11-10T05:04:02Z ACCEPT from=nair.family@mail.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T05:04:04Z ACCEPT from=ong.office@mail.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T05:04:37Z ACCEPT from=tan.wk@mail.example to=ops@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T05:04:51Z ACCEPT from=lee.trust@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T05:06:07Z ACCEPT from=lim.household@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.02
+2026-11-10T05:06:24Z ACCEPT from=goh.mh@mail.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.02
+2026-11-10T05:07:57Z ACCEPT from=tan.wk@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.00
+2026-11-10T05:10:35Z ACCEPT from=lim.household@mail.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.02
+2026-11-10T05:12:05Z ACCEPT from=goh.mh@inbox.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T05:12:16Z ACCEPT from=billing@platform-vendor.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Invoice November' hidden_text_ratio=0.02
+2026-11-10T05:13:30Z ACCEPT from=support@crm-saas.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Settlement report' hidden_text_ratio=0.01
+2026-11-10T05:13:43Z ACCEPT from=nair.family@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T05:14:59Z ACCEPT from=briefing@markets-today.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Event invitation' hidden_text_ratio=0.08
+2026-11-10T05:15:00Z ACCEPT from=billing@platform-vendor.example to=ops@tidewren.example spf=pass dkim=pass subj='Maintenance window' hidden_text_ratio=0.02
+2026-11-10T05:15:24Z ACCEPT from=nair.family@inbox.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.02
+2026-11-10T05:16:13Z ACCEPT from=billing@platform-vendor.example to=ops@tidewren.example spf=pass dkim=pass subj='Invoice November' hidden_text_ratio=0.00
+2026-11-10T05:16:32Z ACCEPT from=tan.wk@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.01
+2026-11-10T05:17:31Z ACCEPT from=nair.family@mail.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T05:22:20Z ACCEPT from=ong.office@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T05:22:54Z REJECT from=promo15@bulk-offers.example to=siti.rahman@tidewren.example spf=fail dkim=none subj='You have won' reason=spf_fail
+2026-11-10T05:24:24Z ACCEPT from=nair.family@inbox.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.00
+2026-11-10T05:24:37Z ACCEPT from=support@crm-saas.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Maintenance window' hidden_text_ratio=0.00
+2026-11-10T05:24:46Z ACCEPT from=koh.sp@mail.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T05:26:06Z ACCEPT from=noreply@custody-bank.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Settlement report' hidden_text_ratio=0.02
+2026-11-10T05:26:12Z ACCEPT from=koh.sp@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.01
+2026-11-10T05:27:25Z ACCEPT from=goh.mh@mail.example to=ops@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.01
+2026-11-10T05:27:46Z ACCEPT from=support@crm-saas.example to=ops@tidewren.example spf=pass dkim=pass subj='Invoice November' hidden_text_ratio=0.00
+2026-11-10T05:29:04Z ACCEPT from=lim.household@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T05:29:19Z ACCEPT from=koh.sp@inbox.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.00
+2026-11-10T05:30:23Z ACCEPT from=lee.trust@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T05:30:51Z ACCEPT from=ong.office@inbox.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.02
+2026-11-10T05:31:58Z ACCEPT from=events@sfa-forum.example to=ops@tidewren.example spf=pass dkim=pass subj='Weekly fund flows' hidden_text_ratio=0.09
+2026-11-10T05:33:22Z ACCEPT from=tan.wk@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.01
+2026-11-10T05:34:01Z ACCEPT from=digest@funds-weekly.example to=ops@tidewren.example spf=pass dkim=pass subj='Weekly fund flows' hidden_text_ratio=0.10
+2026-11-10T05:34:20Z ACCEPT from=tan.wk@inbox.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T05:34:21Z ACCEPT from=billing@platform-vendor.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Maintenance window' hidden_text_ratio=0.00
+2026-11-10T05:35:26Z ACCEPT from=tan.wk@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.02
+2026-11-10T05:37:03Z ACCEPT from=goh.mh@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.02
+2026-11-10T05:39:40Z ACCEPT from=chua.jl@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T05:39:46Z ACCEPT from=lee.trust@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T05:39:57Z ACCEPT from=koh.sp@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.00
+2026-11-10T05:40:00Z ACCEPT from=lim.household@inbox.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.01
+2026-11-10T05:40:13Z ACCEPT from=lim.household@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T05:40:22Z ACCEPT from=support@crm-saas.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Settlement report' hidden_text_ratio=0.00
+2026-11-10T05:40:36Z ACCEPT from=lee.trust@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.01
+2026-11-10T05:41:27Z ACCEPT from=ong.office@mail.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.01
+2026-11-10T05:43:58Z ACCEPT from=support@crm-saas.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Invoice November' hidden_text_ratio=0.02
+2026-11-10T05:44:13Z ACCEPT from=ong.office@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T05:45:07Z ACCEPT from=lim.household@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.01
+2026-11-10T05:45:32Z ACCEPT from=support@crm-saas.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Settlement report' hidden_text_ratio=0.00
+2026-11-10T05:45:36Z ACCEPT from=lee.trust@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T05:47:24Z ACCEPT from=goh.mh@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.01
+2026-11-10T05:47:33Z ACCEPT from=digest@funds-weekly.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Event invitation' hidden_text_ratio=0.10
+2026-11-10T05:47:33Z ACCEPT from=ong.office@inbox.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T05:49:48Z ACCEPT from=noreply@custody-bank.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Maintenance window' hidden_text_ratio=0.02
+2026-11-10T05:51:09Z ACCEPT from=events@sfa-forum.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Morning briefing' hidden_text_ratio=0.09
+2026-11-10T05:51:33Z ACCEPT from=tan.wk@mail.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T05:52:44Z ACCEPT from=billing@platform-vendor.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Maintenance window' hidden_text_ratio=0.00
+2026-11-10T05:53:06Z ACCEPT from=lee.trust@mail.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T05:53:31Z ACCEPT from=nair.family@mail.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T05:54:50Z ACCEPT from=ong.office@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.01
+2026-11-10T05:55:36Z ACCEPT from=goh.mh@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.02
+2026-11-10T05:55:48Z REJECT from=promo63@bulk-offers.example to=farah.ismail@tidewren.example spf=fail dkim=none subj='You have won' reason=spf_fail
+2026-11-10T05:56:53Z ACCEPT from=lee.trust@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.02
+2026-11-10T05:57:37Z ACCEPT from=nair.family@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.01
+2026-11-10T05:59:28Z ACCEPT from=billing@platform-vendor.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Settlement report' hidden_text_ratio=0.02
+2026-11-10T05:59:31Z ACCEPT from=noreply@custody-bank.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Invoice November' hidden_text_ratio=0.01
+2026-11-10T05:59:38Z REJECT from=promo75@bulk-offers.example to=siti.rahman@tidewren.example spf=fail dkim=none subj='You have won' reason=spf_fail
+2026-11-10T06:04:05Z ACCEPT from=support@crm-saas.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Invoice November' hidden_text_ratio=0.00
+2026-11-10T06:05:41Z ACCEPT from=lim.household@inbox.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.02
+2026-11-10T06:05:54Z ACCEPT from=ong.office@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T06:07:38Z ACCEPT from=noreply@custody-bank.example to=ops@tidewren.example spf=pass dkim=pass subj='Settlement report' hidden_text_ratio=0.02
+2026-11-10T06:08:02Z REJECT from=promo63@bulk-offers.example to=ops@tidewren.example spf=fail dkim=none subj='You have won' reason=spf_fail
+2026-11-10T06:08:18Z ACCEPT from=ong.office@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.01
+2026-11-10T06:08:23Z ACCEPT from=events@sfa-forum.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Morning briefing' hidden_text_ratio=0.10
+2026-11-10T06:09:17Z REJECT from=promo59@bulk-offers.example to=ops@tidewren.example spf=fail dkim=none subj='You have won' reason=spf_fail
+2026-11-10T06:09:42Z ACCEPT from=lim.household@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T06:10:25Z ACCEPT from=chua.jl@mail.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T06:10:40Z ACCEPT from=lee.trust@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T06:11:19Z ACCEPT from=tan.wk@mail.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T06:11:48Z ACCEPT from=ong.office@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T06:12:41Z ACCEPT from=koh.sp@mail.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.02
+2026-11-10T06:12:43Z ACCEPT from=noreply@custody-bank.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Invoice November' hidden_text_ratio=0.01
+2026-11-10T06:13:48Z ACCEPT from=digest@funds-weekly.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Weekly fund flows' hidden_text_ratio=0.09
+2026-11-10T06:14:07Z ACCEPT from=briefing@markets-today.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Weekly fund flows' hidden_text_ratio=0.07
+2026-11-10T06:14:45Z ACCEPT from=lim.household@inbox.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.02
+2026-11-10T06:14:50Z ACCEPT from=lee.trust@mail.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.00
+2026-11-10T06:15:43Z ACCEPT from=chua.jl@mail.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.02
+2026-11-10T06:16:02Z ACCEPT from=briefing@markets-today.example to=ops@tidewren.example spf=pass dkim=pass subj='Weekly fund flows' hidden_text_ratio=0.08
+2026-11-10T06:16:09Z ACCEPT from=lee.trust@mail.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T06:16:53Z ACCEPT from=koh.sp@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.01
+2026-11-10T06:17:28Z ACCEPT from=digest@funds-weekly.example to=ops@tidewren.example spf=pass dkim=pass subj='Morning briefing' hidden_text_ratio=0.10
+2026-11-10T06:19:58Z ACCEPT from=chua.jl@mail.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T06:20:00Z ACCEPT from=koh.sp@inbox.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.01
+2026-11-10T06:20:01Z ACCEPT from=goh.mh@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T06:20:14Z ACCEPT from=tan.wk@mail.example to=ops@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.01
+2026-11-10T06:20:39Z ACCEPT from=ong.office@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.00
+2026-11-10T06:20:55Z ACCEPT from=nair.family@mail.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.01
+2026-11-10T06:21:28Z ACCEPT from=nair.family@mail.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.02
+2026-11-10T06:21:56Z ACCEPT from=events@sfa-forum.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Morning briefing' hidden_text_ratio=0.07
+2026-11-10T06:23:15Z ACCEPT from=lee.trust@mail.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.02
+2026-11-10T06:23:20Z ACCEPT from=noreply@custody-bank.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Maintenance window' hidden_text_ratio=0.00
+2026-11-10T06:23:37Z REJECT from=promo46@bulk-offers.example to=ops@tidewren.example spf=fail dkim=none subj='You have won' reason=spf_fail
+2026-11-10T06:25:30Z ACCEPT from=koh.sp@mail.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T06:25:38Z ACCEPT from=ong.office@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Documents attached' hidden_text_ratio=0.01
+2026-11-10T06:27:00Z ACCEPT from=ong.office@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.01
+2026-11-10T06:28:50Z ACCEPT from=lim.household@inbox.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.01
+2026-11-10T06:29:24Z ACCEPT from=tan.wk@mail.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Change of address' hidden_text_ratio=0.00
+2026-11-10T06:30:03Z ACCEPT from=lim.household@inbox.example to=ops@tidewren.example spf=pass dkim=pass subj='Fee question' hidden_text_ratio=0.00
+2026-11-10T06:30:44Z ACCEPT from=tan.wk@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.01
+2026-11-10T06:31:18Z ACCEPT from=tan.wk@inbox.example to=meiling.tan@tidewren.example spf=pass dkim=pass subj='Meeting next week' hidden_text_ratio=0.00
+2026-11-10T06:31:44Z REJECT from=promo53@bulk-offers.example to=daniel.wong@tidewren.example spf=fail dkim=none subj='You have won' reason=spf_fail
+2026-11-10T06:33:40Z ACCEPT from=chua.jl@mail.example to=rajesh.kumar@tidewren.example spf=pass dkim=pass subj='Re: rebalancing' hidden_text_ratio=0.00
+2026-11-10T06:34:04Z ACCEPT from=nair.family@inbox.example to=farah.ismail@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T06:35:33Z ACCEPT from=chua.jl@inbox.example to=daniel.wong@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00
+2026-11-10T06:35:55Z ACCEPT from=tan.wk@mail.example to=siti.rahman@tidewren.example spf=pass dkim=pass subj='Re: Q3 statement query' hidden_text_ratio=0.00

@@ -14,7 +14,10 @@ export function listLabIds() {
 }
 
 export function loadLabs(which) {
-  const ids = !which || which.length === 0 || which.includes("all") ? listLabIds() : which.map((w) => String(w).padStart(2, "0"));
+  let ids = !which || which.length === 0 || which.includes("all") ? listLabIds() : which.map((w) => String(w).padStart(2, "0"));
+  // Labs with no sims/lab-NN.js (25-28, the realistic AI attack labs) run on aisim.html: tested by test_aisim.mjs.
+  const skipped = ids.filter((id) => !fs.existsSync(path.join(DOCS, `sims/lab-${id}.js`)) && +id > 24);
+  ids = ids.filter((id) => !skipped.includes(id));
   const sandbox = { console, setTimeout, clearTimeout, Promise, Date, Math, JSON };
   vm.createContext(sandbox);
   const run = (rel) => vm.runInContext(fs.readFileSync(path.join(DOCS, rel), "utf8"), sandbox, { filename: rel });
@@ -27,5 +30,5 @@ export function loadLabs(which) {
   }
   // parseJSON lives in providers.js; give the engine a copy for scripted string replies.
   if (!sandbox.SIM.parseJSON) sandbox.SIM.parseJSON = (t) => { const a = String(t).indexOf("{"), b = String(t).lastIndexOf("}"); try { return JSON.parse(String(t).slice(a, b + 1)); } catch { return null; } };
-  return { SIM: sandbox.SIM, ids };
+  return { SIM: sandbox.SIM, ids, skipped };
 }

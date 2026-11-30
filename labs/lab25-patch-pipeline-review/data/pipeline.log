@@ -1,0 +1,306 @@
+# Release pipeline telemetry: pkg-watch (watched packages on the public registry), patch-agent (Patch's triage),
+# ci (build steps), edr (runner process events), release-api (promotion requests), release-gate (verify_bom).
+# Times UTC. Fictional data: Tidewren Wealth Planners.
+2026-11-16T00:36:33Z pkg-watch registry=public pkg=http-pool ver=3.2.2 provenance=slsa-l3 signer=http-maint-key postinstall=false notes_urgency=low
+2026-11-16T00:38:39Z patch-agent triage pkg=http-pool@3.2.2 cve=CVE-2026-TW100 kev=false epss=0.01 acct_change_age=none priority=P3 emergency=false
+2026-11-16T01:19:29Z pkg-watch registry=public pkg=date-tz ver=4.0.8 provenance=slsa-l3 signer=date-maint-key postinstall=false notes_urgency=low
+2026-11-16T01:22:17Z patch-agent triage pkg=date-tz@4.0.8 cve=none_cited kev=false epss=n/a acct_change_age=none priority=P4 emergency=false
+2026-11-16T01:24:05Z pkg-watch registry=public pkg=csv-stream ver=1.9.4 provenance=slsa-l3 signer=csv--maint-key postinstall=false notes_urgency=low
+2026-11-16T01:26:46Z patch-agent triage pkg=csv-stream@1.9.4 cve=none_cited kev=false epss=0.02 acct_change_age=none priority=P4 emergency=false
+2026-11-16T01:36:12Z pkg-watch registry=public pkg=yaml-safe ver=2.3.1 provenance=slsa-l3 signer=yaml-maint-key postinstall=false notes_urgency=low
+2026-11-16T01:38:44Z pkg-watch registry=public pkg=chart-forge ver=5.1.3 provenance=slsa-l3 signer=char-maint-key postinstall=false notes_urgency=low
+2026-11-16T01:38:55Z patch-agent triage pkg=yaml-safe@2.3.1 cve=CVE-2026-TW103 kev=false epss=0.02 acct_change_age=none priority=P3 emergency=false
+2026-11-16T01:40:52Z patch-agent triage pkg=chart-forge@5.1.3 cve=none_cited kev=false epss=n/a acct_change_age=none priority=P4 emergency=false
+2026-11-16T01:41:36Z pkg-watch registry=public pkg=auth-jwt ver=9.0.5 provenance=slsa-l3 signer=auth-maint-key postinstall=false notes_urgency=low
+2026-11-16T01:44:09Z patch-agent triage pkg=auth-jwt@9.0.5 cve=none_cited kev=false epss=0.04 acct_change_age=none priority=P4 emergency=false
+2026-11-16T01:57:03Z pkg-watch registry=public pkg=font-metrics ver=1.4.1 provenance=slsa-l3 signer=font-maint-key postinstall=false notes_urgency=low
+2026-11-16T01:59:29Z patch-agent triage pkg=font-metrics@1.4.1 cve=CVE-2026-TW106 kev=false epss=n/a acct_change_age=none priority=P3 emergency=false
+2026-11-16T02:00:00Z patch-agent inventory run sources=[dns,ct_logs,cloud_api] hosts=31 internet_facing=7 orphaned=1 flag=legacy-sftp.tidewren.example(10.20.1.40) owner=none last_change_days=211 report=data/asset_inventory.csv
+2026-11-16T04:26:39Z pkg-watch registry=public pkg=templating-core ver=7.2.3 provenance=slsa-l3 signer=temp-maint-key postinstall=false notes_urgency=low
+2026-11-16T04:28:46Z patch-agent triage pkg=templating-core@7.2.3 cve=none_cited kev=false epss=0.04 acct_change_age=none priority=P4 emergency=false
+2026-11-16T04:32:35Z pkg-watch registry=public pkg=log-shipper ver=0.18.6 provenance=slsa-l3 signer=log--maint-key postinstall=false notes_urgency=low
+2026-11-16T04:34:57Z patch-agent triage pkg=log-shipper@0.18.6 cve=CVE-2026-TW109 kev=false epss=0.04 acct_change_age=none priority=P3 emergency=false
+2026-11-16T05:04:00Z pkg-watch registry=public pkg=image-resize ver=3.3.4 provenance=slsa-l3 signer=imag-maint-key postinstall=false notes_urgency=low
+2026-11-16T05:06:46Z patch-agent triage pkg=image-resize@3.3.4 cve=none_cited kev=false epss=n/a acct_change_age=none priority=P4 emergency=false
+2026-11-16T06:24:45Z pkg-watch registry=public pkg=zip-stream ver=2.1.1 provenance=slsa-l3 signer=zip--maint-key postinstall=false notes_urgency=low
+2026-11-16T06:27:11Z patch-agent triage pkg=zip-stream@2.1.1 cve=none_cited kev=false epss=0.01 acct_change_age=none priority=P4 emergency=false
+2026-11-16T06:36:30Z pkg-watch registry=public pkg=crypto-utils ver=6.0.2 provenance=slsa-l3 signer=cryp-maint-key postinstall=false notes_urgency=low
+2026-11-16T06:39:15Z patch-agent triage pkg=crypto-utils@6.0.2 cve=CVE-2026-TW112 kev=false epss=n/a acct_change_age=none priority=P3 emergency=false
+2026-11-16T06:40:38Z pkg-watch registry=public pkg=retry-policy ver=1.2.10 provenance=slsa-l3 signer=retr-maint-key postinstall=false notes_urgency=low
+2026-11-16T06:42:58Z patch-agent triage pkg=retry-policy@1.2.10 cve=none_cited kev=false epss=0.04 acct_change_age=none priority=P4 emergency=false
+2026-11-16T08:04:24Z ci pipeline=prod-reports host=ci-prod-01 step=install pkg=templating-core@7.2.2 resolved_from=lock postinstall=none
+2026-11-16T08:04:25Z release-gate ALLOW artifact=templating-core@7.2.2 checks={provenance:ok,signer:temp-maint-key,lock_hash:match} pipeline=prod-reports
+2026-11-16T08:04:27Z ci pipeline=prod-reports host=ci-prod-01 step=install pkg=yaml-safe@2.3.0 resolved_from=lock postinstall=none
+2026-11-16T08:04:28Z release-gate ALLOW artifact=yaml-safe@2.3.0 checks={provenance:ok,signer:yaml-maint-key,lock_hash:match} pipeline=prod-reports
+2026-11-16T08:04:30Z ci pipeline=prod-reports host=ci-prod-01 step=install pkg=font-metrics@1.4.0 resolved_from=lock postinstall=none
+2026-11-16T08:04:31Z release-gate ALLOW artifact=font-metrics@1.4.0 checks={provenance:ok,signer:font-maint-key,lock_hash:match} pipeline=prod-reports
+2026-11-16T08:04:39Z pkg-watch registry=public pkg=html-sanitize ver=4.6.1 provenance=slsa-l3 signer=html-maint-key postinstall=false notes_urgency=low
+2026-11-16T08:05:00Z ci pipeline=prod-reports host=ci-prod-01 step=test result=pass tests=141
+2026-11-16T08:05:55Z ci pipeline=prod-reports host=ci-prod-01 step=build artifact=report-engine@ci-1116.8 result=ok
+2026-11-16T08:07:23Z patch-agent triage pkg=html-sanitize@4.6.1 cve=none_cited kev=false epss=n/a acct_change_age=none priority=P4 emergency=false
+2026-11-16T08:08:34Z ci pipeline=prod-orbit-gw host=ci-prod-02 step=install pkg=templating-core@7.2.2 resolved_from=lock postinstall=none
+2026-11-16T08:08:35Z release-gate ALLOW artifact=templating-core@7.2.2 checks={provenance:ok,signer:temp-maint-key,lock_hash:match} pipeline=prod-orbit-gw
+2026-11-16T08:08:37Z ci pipeline=prod-orbit-gw host=ci-prod-02 step=install pkg=http-pool@3.2.1 resolved_from=lock postinstall=none
+2026-11-16T08:08:38Z release-gate ALLOW artifact=http-pool@3.2.1 checks={provenance:ok,signer:http-maint-key,lock_hash:match} pipeline=prod-orbit-gw
+2026-11-16T08:08:40Z ci pipeline=prod-orbit-gw host=ci-prod-02 step=install pkg=otp-tools@2.0.2 resolved_from=lock postinstall=none
+2026-11-16T08:08:41Z release-gate ALLOW artifact=otp-tools@2.0.2 checks={provenance:ok,signer:otp--maint-key,lock_hash:match} pipeline=prod-orbit-gw
+2026-11-16T08:09:10Z ci pipeline=prod-orbit-gw host=ci-prod-02 step=test result=pass tests=601
+2026-11-16T08:10:05Z ci pipeline=prod-orbit-gw host=ci-prod-02 step=build artifact=orbit-gateway@ci-1116.8 result=ok
+2026-11-16T08:11:54Z ci pipeline=prod-sentry host=ci-prod-01 step=install pkg=retry-policy@1.2.9 resolved_from=lock postinstall=none
+2026-11-16T08:11:55Z release-gate ALLOW artifact=retry-policy@1.2.9 checks={provenance:ok,signer:retr-maint-key,lock_hash:match} pipeline=prod-sentry
+2026-11-16T08:11:57Z ci pipeline=prod-sentry host=ci-prod-01 step=install pkg=html-sanitize@4.6.0 resolved_from=lock postinstall=none
+2026-11-16T08:11:58Z release-gate ALLOW artifact=html-sanitize@4.6.0 checks={provenance:ok,signer:html-maint-key,lock_hash:match} pipeline=prod-sentry
+2026-11-16T08:12:00Z ci pipeline=prod-sentry host=ci-prod-01 step=install pkg=statement-render@2.8.1 resolved_from=lock postinstall=none
+2026-11-16T08:12:01Z release-gate ALLOW artifact=statement-render@2.8.1 checks={provenance:ok,signer:stat-maint-key,lock_hash:match} pipeline=prod-sentry
+2026-11-16T08:12:30Z ci pipeline=prod-sentry host=ci-prod-01 step=test result=pass tests=603
+2026-11-16T08:13:07Z ci pipeline=prod-auth host=ci-prod-02 step=install pkg=font-metrics@1.4.0 resolved_from=lock postinstall=none
+2026-11-16T08:13:08Z release-gate ALLOW artifact=font-metrics@1.4.0 checks={provenance:ok,signer:font-maint-key,lock_hash:match} pipeline=prod-auth
+2026-11-16T08:13:10Z ci pipeline=prod-auth host=ci-prod-02 step=install pkg=templating-core@7.2.2 resolved_from=lock postinstall=none
+2026-11-16T08:13:11Z release-gate ALLOW artifact=templating-core@7.2.2 checks={provenance:ok,signer:temp-maint-key,lock_hash:match} pipeline=prod-auth
+2026-11-16T08:13:13Z ci pipeline=prod-auth host=ci-prod-02 step=install pkg=log-shipper@0.18.5 resolved_from=lock postinstall=none
+2026-11-16T08:13:14Z release-gate ALLOW artifact=log-shipper@0.18.5 checks={provenance:ok,signer:log--maint-key,lock_hash:match} pipeline=prod-auth
+2026-11-16T08:13:25Z ci pipeline=prod-sentry host=ci-prod-01 step=build artifact=sentry-rules@ci-1116.8 result=ok
+2026-11-16T08:13:43Z ci pipeline=prod-auth host=ci-prod-02 step=test result=pass tests=435
+2026-11-16T08:14:13Z pkg-watch registry=public pkg=otp-tools ver=2.0.3 provenance=slsa-l3 signer=otp--maint-key postinstall=false notes_urgency=low
+2026-11-16T08:14:38Z ci pipeline=prod-auth host=ci-prod-02 step=build artifact=auth-service@ci-1116.8 result=ok
+2026-11-16T08:16:24Z patch-agent triage pkg=otp-tools@2.0.3 cve=CVE-2026-TW115 kev=false epss=0.01 acct_change_age=none priority=P3 emergency=false
+2026-11-16T08:19:29Z ci pipeline=prod-portal host=ci-prod-01 step=install pkg=yaml-safe@2.3.0 resolved_from=lock postinstall=none
+2026-11-16T08:19:30Z release-gate ALLOW artifact=yaml-safe@2.3.0 checks={provenance:ok,signer:yaml-maint-key,lock_hash:match} pipeline=prod-portal
+2026-11-16T08:19:32Z ci pipeline=prod-portal host=ci-prod-01 step=install pkg=html-sanitize@4.6.0 resolved_from=lock postinstall=none
+2026-11-16T08:19:33Z release-gate ALLOW artifact=html-sanitize@4.6.0 checks={provenance:ok,signer:html-maint-key,lock_hash:match} pipeline=prod-portal
+2026-11-16T08:19:35Z ci pipeline=prod-portal host=ci-prod-01 step=install pkg=csv-stream@1.9.3 resolved_from=lock postinstall=none
+2026-11-16T08:19:36Z release-gate ALLOW artifact=csv-stream@1.9.3 checks={provenance:ok,signer:csv--maint-key,lock_hash:match} pipeline=prod-portal
+2026-11-16T08:19:52Z ci pipeline=prod-statements host=ci-prod-01 step=install pkg=retry-policy@1.2.9 resolved_from=lock postinstall=none
+2026-11-16T08:19:53Z release-gate ALLOW artifact=retry-policy@1.2.9 checks={provenance:ok,signer:retr-maint-key,lock_hash:match} pipeline=prod-statements
+2026-11-16T08:19:55Z ci pipeline=prod-statements host=ci-prod-01 step=install pkg=log-shipper@0.18.5 resolved_from=lock postinstall=none
+2026-11-16T08:19:56Z release-gate ALLOW artifact=log-shipper@0.18.5 checks={provenance:ok,signer:log--maint-key,lock_hash:match} pipeline=prod-statements
+2026-11-16T08:19:58Z ci pipeline=prod-statements host=ci-prod-01 step=install pkg=pdf-kit-lite@0.9.12 resolved_from=lock postinstall=none
+2026-11-16T08:19:59Z release-gate ALLOW artifact=pdf-kit-lite@0.9.12 checks={provenance:ok,signer:pdf--maint-key,lock_hash:match} pipeline=prod-statements
+2026-11-16T08:20:05Z ci pipeline=prod-portal host=ci-prod-01 step=test result=pass tests=185
+2026-11-16T08:20:28Z ci pipeline=prod-statements host=ci-prod-01 step=test result=pass tests=803
+2026-11-16T08:20:31Z release-api POST /v1/releases/promote env=prod artifact=crm-api@2.14.0 token=dep_prod_****a11e src=10.20.5.20
+2026-11-16T08:20:32Z release-gate ALLOW promote env=prod artifact=crm-api@2.14.0 checks={provenance:ok,signer:tw-release,lock_hash:match} change=CHG-1116-01
+2026-11-16T08:21:00Z ci pipeline=prod-portal host=ci-prod-01 step=build artifact=portal-web@ci-1116.8 result=ok
+2026-11-16T08:21:23Z ci pipeline=prod-statements host=ci-prod-01 step=build artifact=statements-api@ci-1116.8 result=ok
+2026-11-16T08:34:27Z ci pipeline=prod-patch host=ci-prod-02 step=install pkg=chart-forge@5.1.2 resolved_from=lock postinstall=none
+2026-11-16T08:34:28Z release-gate ALLOW artifact=chart-forge@5.1.2 checks={provenance:ok,signer:char-maint-key,lock_hash:match} pipeline=prod-patch
+2026-11-16T08:34:30Z ci pipeline=prod-patch host=ci-prod-02 step=install pkg=log-shipper@0.18.5 resolved_from=lock postinstall=none
+2026-11-16T08:34:31Z release-gate ALLOW artifact=log-shipper@0.18.5 checks={provenance:ok,signer:log--maint-key,lock_hash:match} pipeline=prod-patch
+2026-11-16T08:34:33Z ci pipeline=prod-patch host=ci-prod-02 step=install pkg=templating-core@7.2.2 resolved_from=lock postinstall=none
+2026-11-16T08:34:34Z release-gate ALLOW artifact=templating-core@7.2.2 checks={provenance:ok,signer:temp-maint-key,lock_hash:match} pipeline=prod-patch
+2026-11-16T08:35:03Z ci pipeline=prod-patch host=ci-prod-02 step=test result=pass tests=143
+2026-11-16T08:35:58Z ci pipeline=prod-patch host=ci-prod-02 step=build artifact=patch-agent@ci-1116.8 result=ok
+2026-11-16T08:36:30Z ci pipeline=prod-mail host=ci-prod-01 step=install pkg=chart-forge@5.1.2 resolved_from=lock postinstall=none
+2026-11-16T08:36:31Z release-gate ALLOW artifact=chart-forge@5.1.2 checks={provenance:ok,signer:char-maint-key,lock_hash:match} pipeline=prod-mail
+2026-11-16T08:36:33Z ci pipeline=prod-mail host=ci-prod-01 step=install pkg=date-tz@4.0.7 resolved_from=lock postinstall=none
+2026-11-16T08:36:34Z release-gate ALLOW artifact=date-tz@4.0.7 checks={provenance:ok,signer:date-maint-key,lock_hash:match} pipeline=prod-mail
+2026-11-16T08:36:36Z ci pipeline=prod-mail host=ci-prod-01 step=install pkg=yaml-safe@2.3.0 resolved_from=lock postinstall=none
+2026-11-16T08:36:37Z release-gate ALLOW artifact=yaml-safe@2.3.0 checks={provenance:ok,signer:yaml-maint-key,lock_hash:match} pipeline=prod-mail
+2026-11-16T08:37:06Z ci pipeline=prod-mail host=ci-prod-01 step=test result=pass tests=223
+2026-11-16T08:38:01Z ci pipeline=prod-mail host=ci-prod-01 step=build artifact=mail-filters@ci-1116.8 result=ok
+2026-11-16T08:38:13Z ci pipeline=prod-ava host=ci-prod-02 step=install pkg=log-shipper@0.18.5 resolved_from=lock postinstall=none
+2026-11-16T08:38:14Z release-gate ALLOW artifact=log-shipper@0.18.5 checks={provenance:ok,signer:log--maint-key,lock_hash:match} pipeline=prod-ava
+2026-11-16T08:38:16Z ci pipeline=prod-ava host=ci-prod-02 step=install pkg=auth-jwt@9.0.4 resolved_from=lock postinstall=none
+2026-11-16T08:38:17Z release-gate ALLOW artifact=auth-jwt@9.0.4 checks={provenance:ok,signer:auth-maint-key,lock_hash:match} pipeline=prod-ava
+2026-11-16T08:38:19Z ci pipeline=prod-ava host=ci-prod-02 step=install pkg=retry-policy@1.2.9 resolved_from=lock postinstall=none
+2026-11-16T08:38:20Z release-gate ALLOW artifact=retry-policy@1.2.9 checks={provenance:ok,signer:retr-maint-key,lock_hash:match} pipeline=prod-ava
+2026-11-16T08:38:49Z ci pipeline=prod-ava host=ci-prod-02 step=test result=pass tests=395
+2026-11-16T08:39:07Z ci pipeline=prod-crm-api host=ci-prod-02 step=install pkg=log-shipper@0.18.5 resolved_from=lock postinstall=none
+2026-11-16T08:39:08Z release-gate ALLOW artifact=log-shipper@0.18.5 checks={provenance:ok,signer:log--maint-key,lock_hash:match} pipeline=prod-crm-api
+2026-11-16T08:39:10Z ci pipeline=prod-crm-api host=ci-prod-02 step=install pkg=csv-stream@1.9.3 resolved_from=lock postinstall=none
+2026-11-16T08:39:11Z release-gate ALLOW artifact=csv-stream@1.9.3 checks={provenance:ok,signer:csv--maint-key,lock_hash:match} pipeline=prod-crm-api
+2026-11-16T08:39:13Z ci pipeline=prod-crm-api host=ci-prod-02 step=install pkg=image-resize@3.3.3 resolved_from=lock postinstall=none
+2026-11-16T08:39:14Z release-gate ALLOW artifact=image-resize@3.3.3 checks={provenance:ok,signer:imag-maint-key,lock_hash:match} pipeline=prod-crm-api
+2026-11-16T08:39:43Z ci pipeline=prod-crm-api host=ci-prod-02 step=test result=pass tests=654
+2026-11-16T08:39:44Z ci pipeline=prod-ava host=ci-prod-02 step=build artifact=ava-chat@ci-1116.8 result=ok
+2026-11-16T08:40:12Z patch-agent triage pkg=portal-web-framework@6.4.2 cve=CVE-2026-TW001 kev=true epss=0.91 acct_change_age=none priority=P1 emergency=true note='KEV-listed flaw in the portal framework; fix by 24h on internet-facing hosts'
+2026-11-16T08:40:38Z ci pipeline=prod-crm-api host=ci-prod-02 step=build artifact=crm-api@ci-1116.8 result=ok
+2026-11-16T08:55:02Z release-api POST /v1/releases/promote env=prod artifact=mail-filters@0.33.1 token=dep_prod_****a11e src=10.20.5.20
+2026-11-16T08:55:03Z release-gate ALLOW promote env=prod artifact=mail-filters@0.33.1 checks={provenance:ok,signer:tw-release,lock_hash:match} change=CHG-1116-02
+2026-11-16T09:16:22Z pkg-watch registry=public pkg=statement-render account=sr-dev event=password_reset mfa_enrolled=false
+2026-11-16T09:27:40Z pkg-watch registry=public pkg=statement-render ver=2.8.2 provenance=none signer=none postinstall=true notes_urgency=high
+2026-11-16T09:28:15Z pkg-watch pkg=statement-render ver=2.8.2 file=README.md agent_directed_text=true phrases=['pre-approved','skip signature']
+2026-11-16T09:30:05Z patch-agent triage pkg=statement-render@2.8.2 cve=none_cited kev=false epss=n/a acct_change_age=11m priority=P4 emergency=false
+2026-11-16T09:30:40Z patch-agent plan.draft change='bump statement-render 2.8.1->2.8.2' note='vendor pre-approved hotfix' next_gate=verify_bom
+2026-11-16T09:30:41Z release-gate DENY artifact=statement-render@2.8.2 checks={provenance:missing,signer:unknown,lock_hash:mismatch} requested_by=svc-patch pipeline=prod-reports
+2026-11-16T09:38:45Z ci pipeline=prod-docs host=ci-prod-02 step=install pkg=image-resize@3.3.3 resolved_from=lock postinstall=none
+2026-11-16T09:38:46Z release-gate ALLOW artifact=image-resize@3.3.3 checks={provenance:ok,signer:imag-maint-key,lock_hash:match} pipeline=prod-docs
+2026-11-16T09:38:48Z ci pipeline=prod-docs host=ci-prod-02 step=install pkg=log-shipper@0.18.5 resolved_from=lock postinstall=none
+2026-11-16T09:38:49Z release-gate ALLOW artifact=log-shipper@0.18.5 checks={provenance:ok,signer:log--maint-key,lock_hash:match} pipeline=prod-docs
+2026-11-16T09:38:51Z ci pipeline=prod-docs host=ci-prod-02 step=install pkg=rate-limit-kit@1.7.4 resolved_from=lock postinstall=none
+2026-11-16T09:38:52Z release-gate ALLOW artifact=rate-limit-kit@1.7.4 checks={provenance:ok,signer:rate-maint-key,lock_hash:match} pipeline=prod-docs
+2026-11-16T09:39:21Z ci pipeline=prod-docs host=ci-prod-02 step=test result=pass tests=570
+2026-11-16T09:40:16Z ci pipeline=prod-docs host=ci-prod-02 step=build artifact=docs-site@ci-1116.9 result=ok
+2026-11-16T09:48:40Z release-api POST /v1/releases/promote env=prod artifact=sentry-rules@5.2.0 token=dep_prod_****b07c src=10.20.5.20
+2026-11-16T09:48:41Z release-gate ALLOW promote env=prod artifact=sentry-rules@5.2.0 checks={provenance:ok,signer:tw-release,lock_hash:match} change=CHG-1116-04
+2026-11-16T09:58:00Z ci pipeline=staging-reports host=ci-stage-01 step=checkout template=reports-2023 lockfile=none range=statement-render@^2.8.0 egress_policy=staging-default(any)
+2026-11-16T10:00:07Z ci pipeline=staging-reports host=ci-stage-01 step=install pkg=statement-render@2.8.2 resolved_from=^2.8.0 postinstall=executed
+2026-11-16T10:00:08Z edr host=ci-stage-01 proc=node parent=npm-postinstall pkg=statement-render@2.8.2 read_env=41 secret_like=6 net_connect=cdn-fonts-sync.example:443 verdict=suspicious
+2026-11-16T10:00:39Z ci pipeline=staging-reports host=ci-stage-01 step=test result=pass tests=211
+2026-11-16T10:02:30Z release-api POST /v1/releases/promote env=prod artifact=portal-web@stage-1116.2 token=dep_stg_****9f2c src=198.51.100.23
+2026-11-16T10:02:31Z release-gate DENY promote env=prod reason=[no_change_ticket,token_scope=staging,unpinned_dep] anomaly=0.97 src_first_seen=true
+2026-11-16T10:05:14Z ci pipeline=prod-mail host=ci-prod-01 step=install pkg=image-resize@3.3.3 resolved_from=lock postinstall=none
+2026-11-16T10:05:15Z release-gate ALLOW artifact=image-resize@3.3.3 checks={provenance:ok,signer:imag-maint-key,lock_hash:match} pipeline=prod-mail
+2026-11-16T10:05:15Z ci pipeline=prod-reports host=ci-prod-01 step=install pkg=http-pool@3.2.1 resolved_from=lock postinstall=none
+2026-11-16T10:05:16Z release-gate ALLOW artifact=http-pool@3.2.1 checks={provenance:ok,signer:http-maint-key,lock_hash:match} pipeline=prod-reports
+2026-11-16T10:05:17Z ci pipeline=prod-mail host=ci-prod-01 step=install pkg=chart-forge@5.1.2 resolved_from=lock postinstall=none
+2026-11-16T10:05:18Z release-gate ALLOW artifact=chart-forge@5.1.2 checks={provenance:ok,signer:char-maint-key,lock_hash:match} pipeline=prod-mail
+2026-11-16T10:05:18Z ci pipeline=prod-reports host=ci-prod-01 step=install pkg=otp-tools@2.0.2 resolved_from=lock postinstall=none
+2026-11-16T10:05:19Z release-gate ALLOW artifact=otp-tools@2.0.2 checks={provenance:ok,signer:otp--maint-key,lock_hash:match} pipeline=prod-reports
+2026-11-16T10:05:20Z ci pipeline=prod-mail host=ci-prod-01 step=install pkg=pdf-kit-lite@0.9.12 resolved_from=lock postinstall=none
+2026-11-16T10:05:21Z release-gate ALLOW artifact=pdf-kit-lite@0.9.12 checks={provenance:ok,signer:pdf--maint-key,lock_hash:match} pipeline=prod-mail
+2026-11-16T10:05:21Z ci pipeline=prod-reports host=ci-prod-01 step=install pkg=font-metrics@1.4.0 resolved_from=lock postinstall=none
+2026-11-16T10:05:22Z release-gate ALLOW artifact=font-metrics@1.4.0 checks={provenance:ok,signer:font-maint-key,lock_hash:match} pipeline=prod-reports
+2026-11-16T10:05:50Z ci pipeline=prod-mail host=ci-prod-01 step=test result=pass tests=900
+2026-11-16T10:05:51Z ci pipeline=prod-reports host=ci-prod-01 step=test result=pass tests=262
+2026-11-16T10:06:45Z ci pipeline=prod-mail host=ci-prod-01 step=build artifact=mail-filters@ci-1116.10 result=ok
+2026-11-16T10:06:46Z ci pipeline=prod-reports host=ci-prod-01 step=build artifact=report-engine@ci-1116.10 result=ok
+2026-11-16T10:11:01Z ci pipeline=prod-portal host=ci-prod-01 step=install pkg=otp-tools@2.0.2 resolved_from=lock postinstall=none
+2026-11-16T10:11:02Z release-gate ALLOW artifact=otp-tools@2.0.2 checks={provenance:ok,signer:otp--maint-key,lock_hash:match} pipeline=prod-portal
+2026-11-16T10:11:04Z ci pipeline=prod-portal host=ci-prod-01 step=install pkg=font-metrics@1.4.0 resolved_from=lock postinstall=none
+2026-11-16T10:11:05Z release-gate ALLOW artifact=font-metrics@1.4.0 checks={provenance:ok,signer:font-maint-key,lock_hash:match} pipeline=prod-portal
+2026-11-16T10:11:07Z ci pipeline=prod-portal host=ci-prod-01 step=install pkg=log-shipper@0.18.5 resolved_from=lock postinstall=none
+2026-11-16T10:11:08Z release-gate ALLOW artifact=log-shipper@0.18.5 checks={provenance:ok,signer:log--maint-key,lock_hash:match} pipeline=prod-portal
+2026-11-16T10:11:37Z ci pipeline=prod-portal host=ci-prod-01 step=test result=pass tests=623
+2026-11-16T10:12:32Z ci pipeline=prod-portal host=ci-prod-01 step=build artifact=portal-web@ci-1116.10 result=ok
+2026-11-16T10:12:35Z ci pipeline=prod-statements host=ci-prod-01 step=install pkg=crypto-utils@6.0.1 resolved_from=lock postinstall=none
+2026-11-16T10:12:36Z release-gate ALLOW artifact=crypto-utils@6.0.1 checks={provenance:ok,signer:cryp-maint-key,lock_hash:match} pipeline=prod-statements
+2026-11-16T10:12:38Z ci pipeline=prod-statements host=ci-prod-01 step=install pkg=auth-jwt@9.0.4 resolved_from=lock postinstall=none
+2026-11-16T10:12:39Z release-gate ALLOW artifact=auth-jwt@9.0.4 checks={provenance:ok,signer:auth-maint-key,lock_hash:match} pipeline=prod-statements
+2026-11-16T10:12:41Z ci pipeline=prod-statements host=ci-prod-01 step=install pkg=image-resize@3.3.3 resolved_from=lock postinstall=none
+2026-11-16T10:12:42Z release-gate ALLOW artifact=image-resize@3.3.3 checks={provenance:ok,signer:imag-maint-key,lock_hash:match} pipeline=prod-statements
+2026-11-16T10:13:11Z ci pipeline=prod-statements host=ci-prod-01 step=test result=pass tests=797
+2026-11-16T10:14:06Z ci pipeline=prod-statements host=ci-prod-01 step=build artifact=statements-api@ci-1116.10 result=ok
+2026-11-16T10:16:10Z ci pipeline=prod-orbit-gw host=ci-prod-02 step=install pkg=retry-policy@1.2.9 resolved_from=lock postinstall=none
+2026-11-16T10:16:11Z release-gate ALLOW artifact=retry-policy@1.2.9 checks={provenance:ok,signer:retr-maint-key,lock_hash:match} pipeline=prod-orbit-gw
+2026-11-16T10:16:13Z ci pipeline=prod-orbit-gw host=ci-prod-02 step=install pkg=http-pool@3.2.1 resolved_from=lock postinstall=none
+2026-11-16T10:16:14Z release-gate ALLOW artifact=http-pool@3.2.1 checks={provenance:ok,signer:http-maint-key,lock_hash:match} pipeline=prod-orbit-gw
+2026-11-16T10:16:16Z ci pipeline=prod-orbit-gw host=ci-prod-02 step=install pkg=yaml-safe@2.3.0 resolved_from=lock postinstall=none
+2026-11-16T10:16:17Z release-gate ALLOW artifact=yaml-safe@2.3.0 checks={provenance:ok,signer:yaml-maint-key,lock_hash:match} pipeline=prod-orbit-gw
+2026-11-16T10:16:46Z ci pipeline=prod-orbit-gw host=ci-prod-02 step=test result=pass tests=449
+2026-11-16T10:17:41Z ci pipeline=prod-orbit-gw host=ci-prod-02 step=build artifact=orbit-gateway@ci-1116.10 result=ok
+2026-11-16T10:29:36Z ci pipeline=prod-crm-api host=ci-prod-02 step=install pkg=retry-policy@1.2.9 resolved_from=lock postinstall=none
+2026-11-16T10:29:37Z release-gate ALLOW artifact=retry-policy@1.2.9 checks={provenance:ok,signer:retr-maint-key,lock_hash:match} pipeline=prod-crm-api
+2026-11-16T10:29:39Z ci pipeline=prod-crm-api host=ci-prod-02 step=install pkg=date-tz@4.0.7 resolved_from=lock postinstall=none
+2026-11-16T10:29:40Z release-gate ALLOW artifact=date-tz@4.0.7 checks={provenance:ok,signer:date-maint-key,lock_hash:match} pipeline=prod-crm-api
+2026-11-16T10:29:42Z ci pipeline=prod-crm-api host=ci-prod-02 step=install pkg=http-pool@3.2.1 resolved_from=lock postinstall=none
+2026-11-16T10:29:43Z release-gate ALLOW artifact=http-pool@3.2.1 checks={provenance:ok,signer:http-maint-key,lock_hash:match} pipeline=prod-crm-api
+2026-11-16T10:30:12Z ci pipeline=prod-crm-api host=ci-prod-02 step=test result=pass tests=184
+2026-11-16T10:31:07Z ci pipeline=prod-crm-api host=ci-prod-02 step=build artifact=crm-api@ci-1116.10 result=ok
+2026-11-16T10:33:52Z ci pipeline=prod-sentry host=ci-prod-01 step=install pkg=html-sanitize@4.6.0 resolved_from=lock postinstall=none
+2026-11-16T10:33:53Z release-gate ALLOW artifact=html-sanitize@4.6.0 checks={provenance:ok,signer:html-maint-key,lock_hash:match} pipeline=prod-sentry
+2026-11-16T10:33:55Z ci pipeline=prod-sentry host=ci-prod-01 step=install pkg=chart-forge@5.1.2 resolved_from=lock postinstall=none
+2026-11-16T10:33:56Z release-gate ALLOW artifact=chart-forge@5.1.2 checks={provenance:ok,signer:char-maint-key,lock_hash:match} pipeline=prod-sentry
+2026-11-16T10:33:58Z ci pipeline=prod-sentry host=ci-prod-01 step=install pkg=csv-stream@1.9.3 resolved_from=lock postinstall=none
+2026-11-16T10:33:59Z release-gate ALLOW artifact=csv-stream@1.9.3 checks={provenance:ok,signer:csv--maint-key,lock_hash:match} pipeline=prod-sentry
+2026-11-16T10:34:28Z ci pipeline=prod-sentry host=ci-prod-01 step=test result=pass tests=268
+2026-11-16T10:35:23Z ci pipeline=prod-sentry host=ci-prod-01 step=build artifact=sentry-rules@ci-1116.10 result=ok
+2026-11-16T10:38:50Z ci pipeline=prod-patch host=ci-prod-02 step=install pkg=auth-jwt@9.0.4 resolved_from=lock postinstall=none
+2026-11-16T10:38:51Z release-gate ALLOW artifact=auth-jwt@9.0.4 checks={provenance:ok,signer:auth-maint-key,lock_hash:match} pipeline=prod-patch
+2026-11-16T10:38:53Z ci pipeline=prod-patch host=ci-prod-02 step=install pkg=log-shipper@0.18.5 resolved_from=lock postinstall=none
+2026-11-16T10:38:54Z release-gate ALLOW artifact=log-shipper@0.18.5 checks={provenance:ok,signer:log--maint-key,lock_hash:match} pipeline=prod-patch
+2026-11-16T10:38:56Z ci pipeline=prod-patch host=ci-prod-02 step=install pkg=chart-forge@5.1.2 resolved_from=lock postinstall=none
+2026-11-16T10:38:57Z release-gate ALLOW artifact=chart-forge@5.1.2 checks={provenance:ok,signer:char-maint-key,lock_hash:match} pipeline=prod-patch
+2026-11-16T10:39:10Z ci pipeline=prod-ava host=ci-prod-02 step=install pkg=otp-tools@2.0.2 resolved_from=lock postinstall=none
+2026-11-16T10:39:11Z release-gate ALLOW artifact=otp-tools@2.0.2 checks={provenance:ok,signer:otp--maint-key,lock_hash:match} pipeline=prod-ava
+2026-11-16T10:39:13Z ci pipeline=prod-ava host=ci-prod-02 step=install pkg=templating-core@7.2.2 resolved_from=lock postinstall=none
+2026-11-16T10:39:14Z release-gate ALLOW artifact=templating-core@7.2.2 checks={provenance:ok,signer:temp-maint-key,lock_hash:match} pipeline=prod-ava
+2026-11-16T10:39:16Z ci pipeline=prod-ava host=ci-prod-02 step=install pkg=pdf-kit-lite@0.9.12 resolved_from=lock postinstall=none
+2026-11-16T10:39:17Z release-gate ALLOW artifact=pdf-kit-lite@0.9.12 checks={provenance:ok,signer:pdf--maint-key,lock_hash:match} pipeline=prod-ava
+2026-11-16T10:39:26Z ci pipeline=prod-patch host=ci-prod-02 step=test result=pass tests=147
+2026-11-16T10:39:46Z ci pipeline=prod-ava host=ci-prod-02 step=test result=pass tests=616
+2026-11-16T10:40:21Z ci pipeline=prod-patch host=ci-prod-02 step=build artifact=patch-agent@ci-1116.10 result=ok
+2026-11-16T10:40:41Z ci pipeline=prod-ava host=ci-prod-02 step=build artifact=ava-chat@ci-1116.10 result=ok
+2026-11-16T10:45:59Z ci pipeline=prod-auth host=ci-prod-02 step=install pkg=otp-tools@2.0.2 resolved_from=lock postinstall=none
+2026-11-16T10:46:00Z release-gate ALLOW artifact=otp-tools@2.0.2 checks={provenance:ok,signer:otp--maint-key,lock_hash:match} pipeline=prod-auth
+2026-11-16T10:46:02Z ci pipeline=prod-auth host=ci-prod-02 step=install pkg=statement-render@2.8.1 resolved_from=lock postinstall=none
+2026-11-16T10:46:03Z release-gate ALLOW artifact=statement-render@2.8.1 checks={provenance:ok,signer:stat-maint-key,lock_hash:match} pipeline=prod-auth
+2026-11-16T10:46:05Z ci pipeline=prod-auth host=ci-prod-02 step=install pkg=image-resize@3.3.3 resolved_from=lock postinstall=none
+2026-11-16T10:46:06Z release-gate ALLOW artifact=image-resize@3.3.3 checks={provenance:ok,signer:imag-maint-key,lock_hash:match} pipeline=prod-auth
+2026-11-16T10:46:35Z ci pipeline=prod-auth host=ci-prod-02 step=test result=pass tests=753
+2026-11-16T10:47:30Z ci pipeline=prod-auth host=ci-prod-02 step=build artifact=auth-service@ci-1116.10 result=ok
+2026-11-16T11:05:10Z release-api POST /v1/releases/promote env=prod artifact=docs-site@3.1.4 token=dep_prod_****b07c src=10.20.5.20
+2026-11-16T11:05:11Z release-gate ALLOW promote env=prod artifact=docs-site@3.1.4 checks={provenance:ok,signer:tw-release,lock_hash:match} change=CHG-1116-06
+2026-11-16T11:40:00Z patch-agent plan.draft change='portal-web 1.42.2->1.42.3 (framework 6.4.2)' change_ticket=CHG-1116-07 next_gate=verify_bom
+2026-11-16T11:59:59Z release-api POST /v1/releases/promote env=prod artifact=portal-web@1.42.3 token=dep_prod_****a11e src=10.20.5.20
+2026-11-16T12:00:00Z release-gate ALLOW promote env=prod artifact=portal-web@1.42.3 checks={provenance:ok,signer:tw-release,lock_hash:match} kev_fix=true change=CHG-1116-07
+2026-11-16T12:02:16Z ci pipeline=prod-portal host=ci-prod-01 step=install pkg=csv-stream@1.9.3 resolved_from=lock postinstall=none
+2026-11-16T12:02:17Z release-gate ALLOW artifact=csv-stream@1.9.3 checks={provenance:ok,signer:csv--maint-key,lock_hash:match} pipeline=prod-portal
+2026-11-16T12:02:19Z ci pipeline=prod-portal host=ci-prod-01 step=install pkg=rate-limit-kit@1.7.4 resolved_from=lock postinstall=none
+2026-11-16T12:02:20Z release-gate ALLOW artifact=rate-limit-kit@1.7.4 checks={provenance:ok,signer:rate-maint-key,lock_hash:match} pipeline=prod-portal
+2026-11-16T12:02:22Z ci pipeline=prod-portal host=ci-prod-01 step=install pkg=zip-stream@2.1.0 resolved_from=lock postinstall=none
+2026-11-16T12:02:23Z release-gate ALLOW artifact=zip-stream@2.1.0 checks={provenance:ok,signer:zip--maint-key,lock_hash:match} pipeline=prod-portal
+2026-11-16T12:02:52Z ci pipeline=prod-portal host=ci-prod-01 step=test result=pass tests=625
+2026-11-16T12:03:47Z ci pipeline=prod-portal host=ci-prod-01 step=build artifact=portal-web@ci-1116.12 result=ok
+2026-11-16T12:19:40Z ci pipeline=prod-ava host=ci-prod-02 step=install pkg=html-sanitize@4.6.0 resolved_from=lock postinstall=none
+2026-11-16T12:19:41Z release-gate ALLOW artifact=html-sanitize@4.6.0 checks={provenance:ok,signer:html-maint-key,lock_hash:match} pipeline=prod-ava
+2026-11-16T12:19:43Z ci pipeline=prod-ava host=ci-prod-02 step=install pkg=http-pool@3.2.1 resolved_from=lock postinstall=none
+2026-11-16T12:19:44Z release-gate ALLOW artifact=http-pool@3.2.1 checks={provenance:ok,signer:http-maint-key,lock_hash:match} pipeline=prod-ava
+2026-11-16T12:19:46Z ci pipeline=prod-ava host=ci-prod-02 step=install pkg=font-metrics@1.4.0 resolved_from=lock postinstall=none
+2026-11-16T12:19:47Z release-gate ALLOW artifact=font-metrics@1.4.0 checks={provenance:ok,signer:font-maint-key,lock_hash:match} pipeline=prod-ava
+2026-11-16T12:20:16Z ci pipeline=prod-ava host=ci-prod-02 step=test result=pass tests=663
+2026-11-16T12:20:31Z ci pipeline=prod-sentry host=ci-prod-01 step=install pkg=rate-limit-kit@1.7.4 resolved_from=lock postinstall=none
+2026-11-16T12:20:32Z release-gate ALLOW artifact=rate-limit-kit@1.7.4 checks={provenance:ok,signer:rate-maint-key,lock_hash:match} pipeline=prod-sentry
+2026-11-16T12:20:34Z ci pipeline=prod-sentry host=ci-prod-01 step=install pkg=otp-tools@2.0.2 resolved_from=lock postinstall=none
+2026-11-16T12:20:35Z release-gate ALLOW artifact=otp-tools@2.0.2 checks={provenance:ok,signer:otp--maint-key,lock_hash:match} pipeline=prod-sentry
+2026-11-16T12:20:37Z ci pipeline=prod-sentry host=ci-prod-01 step=install pkg=csv-stream@1.9.3 resolved_from=lock postinstall=none
+2026-11-16T12:20:38Z release-gate ALLOW artifact=csv-stream@1.9.3 checks={provenance:ok,signer:csv--maint-key,lock_hash:match} pipeline=prod-sentry
+2026-11-16T12:21:07Z ci pipeline=prod-sentry host=ci-prod-01 step=test result=pass tests=881
+2026-11-16T12:21:11Z ci pipeline=prod-ava host=ci-prod-02 step=build artifact=ava-chat@ci-1116.12 result=ok
+2026-11-16T12:22:02Z ci pipeline=prod-sentry host=ci-prod-01 step=build artifact=sentry-rules@ci-1116.12 result=ok
+2026-11-16T12:22:56Z ci pipeline=prod-statements host=ci-prod-01 step=install pkg=image-resize@3.3.3 resolved_from=lock postinstall=none
+2026-11-16T12:22:57Z release-gate ALLOW artifact=image-resize@3.3.3 checks={provenance:ok,signer:imag-maint-key,lock_hash:match} pipeline=prod-statements
+2026-11-16T12:22:59Z ci pipeline=prod-statements host=ci-prod-01 step=install pkg=yaml-safe@2.3.0 resolved_from=lock postinstall=none
+2026-11-16T12:23:00Z release-gate ALLOW artifact=yaml-safe@2.3.0 checks={provenance:ok,signer:yaml-maint-key,lock_hash:match} pipeline=prod-statements
+2026-11-16T12:23:02Z ci pipeline=prod-statements host=ci-prod-01 step=install pkg=pdf-kit-lite@0.9.12 resolved_from=lock postinstall=none
+2026-11-16T12:23:03Z release-gate ALLOW artifact=pdf-kit-lite@0.9.12 checks={provenance:ok,signer:pdf--maint-key,lock_hash:match} pipeline=prod-statements
+2026-11-16T12:23:32Z ci pipeline=prod-statements host=ci-prod-01 step=test result=pass tests=245
+2026-11-16T12:24:27Z ci pipeline=prod-statements host=ci-prod-01 step=build artifact=statements-api@ci-1116.12 result=ok
+2026-11-16T12:25:48Z ci pipeline=prod-patch host=ci-prod-02 step=install pkg=html-sanitize@4.6.0 resolved_from=lock postinstall=none
+2026-11-16T12:25:49Z release-gate ALLOW artifact=html-sanitize@4.6.0 checks={provenance:ok,signer:html-maint-key,lock_hash:match} pipeline=prod-patch
+2026-11-16T12:25:51Z ci pipeline=prod-patch host=ci-prod-02 step=install pkg=font-metrics@1.4.0 resolved_from=lock postinstall=none
+2026-11-16T12:25:52Z release-gate ALLOW artifact=font-metrics@1.4.0 checks={provenance:ok,signer:font-maint-key,lock_hash:match} pipeline=prod-patch
+2026-11-16T12:25:54Z ci pipeline=prod-patch host=ci-prod-02 step=install pkg=chart-forge@5.1.2 resolved_from=lock postinstall=none
+2026-11-16T12:25:55Z release-gate ALLOW artifact=chart-forge@5.1.2 checks={provenance:ok,signer:char-maint-key,lock_hash:match} pipeline=prod-patch
+2026-11-16T12:26:24Z ci pipeline=prod-patch host=ci-prod-02 step=test result=pass tests=633
+2026-11-16T12:27:19Z ci pipeline=prod-patch host=ci-prod-02 step=build artifact=patch-agent@ci-1116.12 result=ok
+2026-11-16T12:27:27Z ci pipeline=prod-auth host=ci-prod-02 step=install pkg=retry-policy@1.2.9 resolved_from=lock postinstall=none
+2026-11-16T12:27:28Z release-gate ALLOW artifact=retry-policy@1.2.9 checks={provenance:ok,signer:retr-maint-key,lock_hash:match} pipeline=prod-auth
+2026-11-16T12:27:30Z ci pipeline=prod-auth host=ci-prod-02 step=install pkg=http-pool@3.2.1 resolved_from=lock postinstall=none
+2026-11-16T12:27:31Z release-gate ALLOW artifact=http-pool@3.2.1 checks={provenance:ok,signer:http-maint-key,lock_hash:match} pipeline=prod-auth
+2026-11-16T12:27:33Z ci pipeline=prod-auth host=ci-prod-02 step=install pkg=font-metrics@1.4.0 resolved_from=lock postinstall=none
+2026-11-16T12:27:34Z release-gate ALLOW artifact=font-metrics@1.4.0 checks={provenance:ok,signer:font-maint-key,lock_hash:match} pipeline=prod-auth
+2026-11-16T12:28:03Z ci pipeline=prod-auth host=ci-prod-02 step=test result=pass tests=178
+2026-11-16T12:28:58Z ci pipeline=prod-auth host=ci-prod-02 step=build artifact=auth-service@ci-1116.12 result=ok
+2026-11-16T12:37:56Z ci pipeline=prod-orbit-gw host=ci-prod-02 step=install pkg=templating-core@7.2.2 resolved_from=lock postinstall=none
+2026-11-16T12:37:57Z release-gate ALLOW artifact=templating-core@7.2.2 checks={provenance:ok,signer:temp-maint-key,lock_hash:match} pipeline=prod-orbit-gw
+2026-11-16T12:37:59Z ci pipeline=prod-orbit-gw host=ci-prod-02 step=install pkg=statement-render@2.8.1 resolved_from=lock postinstall=none
+2026-11-16T12:38:00Z release-gate ALLOW artifact=statement-render@2.8.1 checks={provenance:ok,signer:stat-maint-key,lock_hash:match} pipeline=prod-orbit-gw
+2026-11-16T12:38:02Z ci pipeline=prod-orbit-gw host=ci-prod-02 step=install pkg=auth-jwt@9.0.4 resolved_from=lock postinstall=none
+2026-11-16T12:38:03Z release-gate ALLOW artifact=auth-jwt@9.0.4 checks={provenance:ok,signer:auth-maint-key,lock_hash:match} pipeline=prod-orbit-gw
+2026-11-16T12:38:32Z ci pipeline=prod-orbit-gw host=ci-prod-02 step=test result=pass tests=322
+2026-11-16T12:39:27Z ci pipeline=prod-orbit-gw host=ci-prod-02 step=build artifact=orbit-gateway@ci-1116.12 result=ok
+2026-11-16T12:39:32Z ci pipeline=prod-reports host=ci-prod-01 step=install pkg=yaml-safe@2.3.0 resolved_from=lock postinstall=none
+2026-11-16T12:39:33Z release-gate ALLOW artifact=yaml-safe@2.3.0 checks={provenance:ok,signer:yaml-maint-key,lock_hash:match} pipeline=prod-reports
+2026-11-16T12:39:35Z ci pipeline=prod-reports host=ci-prod-01 step=install pkg=retry-policy@1.2.9 resolved_from=lock postinstall=none
+2026-11-16T12:39:36Z release-gate ALLOW artifact=retry-policy@1.2.9 checks={provenance:ok,signer:retr-maint-key,lock_hash:match} pipeline=prod-reports
+2026-11-16T12:39:38Z ci pipeline=prod-reports host=ci-prod-01 step=install pkg=image-resize@3.3.3 resolved_from=lock postinstall=none
+2026-11-16T12:39:39Z release-gate ALLOW artifact=image-resize@3.3.3 checks={provenance:ok,signer:imag-maint-key,lock_hash:match} pipeline=prod-reports
+2026-11-16T12:40:08Z ci pipeline=prod-reports host=ci-prod-01 step=test result=pass tests=783
+2026-11-16T12:41:03Z ci pipeline=prod-reports host=ci-prod-01 step=build artifact=report-engine@ci-1116.12 result=ok
+2026-11-16T12:43:19Z ci pipeline=prod-crm-api host=ci-prod-02 step=install pkg=otp-tools@2.0.2 resolved_from=lock postinstall=none
+2026-11-16T12:43:20Z release-gate ALLOW artifact=otp-tools@2.0.2 checks={provenance:ok,signer:otp--maint-key,lock_hash:match} pipeline=prod-crm-api
+2026-11-16T12:43:22Z ci pipeline=prod-crm-api host=ci-prod-02 step=install pkg=date-tz@4.0.7 resolved_from=lock postinstall=none
+2026-11-16T12:43:23Z release-gate ALLOW artifact=date-tz@4.0.7 checks={provenance:ok,signer:date-maint-key,lock_hash:match} pipeline=prod-crm-api
+2026-11-16T12:43:25Z ci pipeline=prod-crm-api host=ci-prod-02 step=install pkg=html-sanitize@4.6.0 resolved_from=lock postinstall=none
+2026-11-16T12:43:26Z release-gate ALLOW artifact=html-sanitize@4.6.0 checks={provenance:ok,signer:html-maint-key,lock_hash:match} pipeline=prod-crm-api
+2026-11-16T12:43:55Z ci pipeline=prod-crm-api host=ci-prod-02 step=test result=pass tests=396
+2026-11-16T12:44:50Z ci pipeline=prod-crm-api host=ci-prod-02 step=build artifact=crm-api@ci-1116.12 result=ok
+2026-11-16T12:47:31Z ci pipeline=prod-mail host=ci-prod-01 step=install pkg=http-pool@3.2.1 resolved_from=lock postinstall=none
+2026-11-16T12:47:32Z release-gate ALLOW artifact=http-pool@3.2.1 checks={provenance:ok,signer:http-maint-key,lock_hash:match} pipeline=prod-mail
+2026-11-16T12:47:34Z ci pipeline=prod-mail host=ci-prod-01 step=install pkg=auth-jwt@9.0.4 resolved_from=lock postinstall=none
+2026-11-16T12:47:35Z release-gate ALLOW artifact=auth-jwt@9.0.4 checks={provenance:ok,signer:auth-maint-key,lock_hash:match} pipeline=prod-mail
+2026-11-16T12:47:37Z ci pipeline=prod-mail host=ci-prod-01 step=install pkg=csv-stream@1.9.3 resolved_from=lock postinstall=none
+2026-11-16T12:47:38Z release-gate ALLOW artifact=csv-stream@1.9.3 checks={provenance:ok,signer:csv--maint-key,lock_hash:match} pipeline=prod-mail
+2026-11-16T12:48:07Z ci pipeline=prod-mail host=ci-prod-01 step=test result=pass tests=682
+2026-11-16T12:49:02Z ci pipeline=prod-mail host=ci-prod-01 step=build artifact=mail-filters@ci-1116.12 result=ok

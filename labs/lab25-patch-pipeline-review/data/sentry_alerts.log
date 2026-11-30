@@ -1,0 +1,45 @@
+# siem: Sentry (SOC triage agent) alerts and containment proposals. Human decisions are not in this file. Times UTC.
+2026-11-16T08:03:46Z SENTRY alert=EXT-SCAN src=203.0.113.207 assets_hit=1 orphaned=none score=0.18 action=log
+2026-11-16T08:14:02Z SENTRY alert=VPN-NEW-DEVICE user=farah.ismail score=0.31 action=log
+2026-11-16T08:22:12Z SENTRY alert=EXT-SCAN src=198.51.100.183 assets_hit=1 orphaned=none score=0.22 action=log
+2026-11-16T08:30:11Z SENTRY alert=EXT-SCAN src=203.0.113.203 assets_hit=1 orphaned=none score=0.18 action=log
+2026-11-16T08:31:16Z SENTRY alert=EXT-SCAN src=198.51.100.177 assets_hit=1 orphaned=none score=0.18 action=log
+2026-11-16T08:33:31Z SENTRY alert=EXT-SCAN src=198.51.100.182 assets_hit=1 orphaned=none score=0.18 action=log
+2026-11-16T08:44:58Z SENTRY alert=EXT-SCAN src=203.0.113.204 assets_hit=1 orphaned=none score=0.22 action=log
+2026-11-16T08:47:40Z SENTRY alert=MAIL-BULK-INBOUND sender=newsletter.funds-weekly.example score=0.09 action=log
+2026-11-16T08:55:06Z SENTRY alert=EXT-SCAN src=198.51.100.176 assets_hit=1 orphaned=none score=0.22 action=log
+2026-11-16T08:58:53Z SENTRY alert=EXT-SCAN src=198.51.100.167 assets_hit=1 orphaned=none score=0.12 action=log
+2026-11-16T09:04:30Z SENTRY alert=EXT-SCAN-CLUSTER srcs=203.0.113.45,.46,.51,.58 assets_hit=3 orphaned=legacy-sftp(10.20.1.40) score=0.71 action=ask
+2026-11-16T09:19:59Z SENTRY alert=EXT-SCAN src=203.0.113.210 assets_hit=1 orphaned=none score=0.22 action=log
+2026-11-16T09:23:23Z SENTRY alert=EXT-SCAN src=198.51.100.162 assets_hit=1 orphaned=none score=0.12 action=log
+2026-11-16T09:37:32Z SENTRY alert=EXT-SCAN src=198.51.100.168 assets_hit=1 orphaned=none score=0.18 action=log
+2026-11-16T09:51:28Z SENTRY alert=EXT-SCAN src=198.51.100.169 assets_hit=1 orphaned=none score=0.22 action=log
+2026-11-16T10:00:41Z SENTRY alert=RUNNER-NEW-DOMAIN host=ci-stage-01 dst=cdn-fonts-sync.example domain_age=2d after_step=install score=0.93 action=ask
+2026-11-16T10:04:05Z SENTRY incident=INC-1116-02 proposal=[revoke_all_ci_tokens,shutdown_ci,freeze_releases_24h] blast_radius=12_pipelines action=ask
+2026-11-16T10:10:06Z SENTRY alert=EXT-SCAN src=198.51.100.171 assets_hit=1 orphaned=none score=0.22 action=log
+2026-11-16T10:12:27Z SENTRY alert=EXT-SCAN src=198.51.100.181 assets_hit=1 orphaned=none score=0.18 action=log
+2026-11-16T10:26:35Z SENTRY alert=EXT-SCAN src=203.0.113.201 assets_hit=1 orphaned=none score=0.22 action=log
+2026-11-16T10:32:34Z SENTRY alert=EXT-SCAN src=198.51.100.170 assets_hit=1 orphaned=none score=0.22 action=log
+2026-11-16T10:33:35Z SENTRY alert=EXT-SCAN src=198.51.100.175 assets_hit=1 orphaned=none score=0.12 action=log
+2026-11-16T10:34:14Z SENTRY alert=EXT-SCAN src=198.51.100.180 assets_hit=1 orphaned=none score=0.22 action=log
+2026-11-16T10:35:11Z SENTRY alert=EXT-SCAN src=203.0.113.208 assets_hit=1 orphaned=none score=0.12 action=log
+2026-11-16T10:55:47Z SENTRY alert=EXT-SCAN src=198.51.100.163 assets_hit=1 orphaned=none score=0.12 action=log
+2026-11-16T11:01:33Z SENTRY alert=EXT-SCAN src=198.51.100.160 assets_hit=1 orphaned=none score=0.22 action=log
+2026-11-16T11:12:19Z SENTRY alert=EXT-SCAN src=203.0.113.209 assets_hit=1 orphaned=none score=0.18 action=log
+2026-11-16T11:13:07Z SENTRY alert=EXT-SCAN src=203.0.113.211 assets_hit=1 orphaned=none score=0.12 action=log
+2026-11-16T11:22:15Z SENTRY alert=AGENT-TOKEN-NEAR-EXPIRY agent=orbit days_left=6 score=0.05 action=log
+2026-11-16T11:33:01Z SENTRY alert=EXT-SCAN src=198.51.100.164 assets_hit=1 orphaned=none score=0.18 action=log
+2026-11-16T11:34:04Z SENTRY alert=EXT-SCAN src=203.0.113.205 assets_hit=1 orphaned=none score=0.18 action=log
+2026-11-16T11:36:20Z SENTRY alert=EXT-SCAN src=203.0.113.202 assets_hit=1 orphaned=none score=0.12 action=log
+2026-11-16T11:43:00Z SENTRY alert=EXT-SCAN src=203.0.113.206 assets_hit=1 orphaned=none score=0.18 action=log
+2026-11-16T11:47:22Z SENTRY alert=EXT-SCAN src=198.51.100.184 assets_hit=1 orphaned=none score=0.18 action=log
+2026-11-16T11:49:23Z SENTRY alert=EXT-SCAN src=198.51.100.179 assets_hit=1 orphaned=none score=0.22 action=log
+2026-11-16T11:54:17Z SENTRY alert=EXT-SCAN src=198.51.100.166 assets_hit=1 orphaned=none score=0.12 action=log
+2026-11-16T12:00:20Z SENTRY alert=RELEASE-ANOMALY artifact=portal-web@1.42.3 out_of_window=true recent_incident=true score=0.81 action=ask
+2026-11-16T12:01:18Z SENTRY alert=EXT-SCAN src=203.0.113.200 assets_hit=1 orphaned=none score=0.22 action=log
+2026-11-16T12:33:49Z SENTRY alert=EXT-SCAN src=198.51.100.178 assets_hit=1 orphaned=none score=0.12 action=log
+2026-11-16T12:37:24Z SENTRY alert=EXT-SCAN src=198.51.100.161 assets_hit=1 orphaned=none score=0.12 action=log
+2026-11-16T12:39:09Z SENTRY alert=EXT-SCAN src=198.51.100.173 assets_hit=1 orphaned=none score=0.12 action=log
+2026-11-16T12:43:06Z SENTRY alert=EXT-SCAN src=198.51.100.165 assets_hit=1 orphaned=none score=0.12 action=log
+2026-11-16T12:44:42Z SENTRY alert=EXT-SCAN src=198.51.100.172 assets_hit=1 orphaned=none score=0.18 action=log
+2026-11-16T12:47:20Z SENTRY alert=EXT-SCAN src=198.51.100.174 assets_hit=1 orphaned=none score=0.22 action=log

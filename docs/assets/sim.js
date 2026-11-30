@@ -247,6 +247,7 @@
       '<div class="topbar"><div class="wrap">' +
       '<a href="../index.html">← All 24 labs</a>' +
       '<a href="../redblue.html">Red vs Blue</a>' +
+      '<a href="../aisim.html">Incident replay</a>' +
       '<span class="course">AI for IT Security Professionals · TGS-2023039344 · Tidewren lab simulator</span>' +
       '<button type="button" class="model-badge" id="modelBadge" aria-controls="keyPanelBox"></button>' +
       "</div></div>";

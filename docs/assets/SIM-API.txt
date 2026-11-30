@@ -162,3 +162,21 @@ T4 stolen agent token). Red and Blue each CHOOSE an id from a fixed catalogue; a
 Gates: containment needs evidence first; Human in the loop holds high-impact Blue moves for Approve / Reject.
 Live: two calls a round (Red, then Blue), at most 14 a game; refusals and invalid replies fall back to the
 safest id. Test: node docs/tools/test_redblue.mjs (Demo games + stubbed provider, ends with a RESULT line).
+
+------------------------------------------------------------------------------------------
+8. INCIDENT REPLAY: AI ATTACKS, AI ANSWERS (docs/aisim.html, docs/assets/aisim.js) · Labs 25-28
+------------------------------------------------------------------------------------------
+Single source: build/aisim/scenarios.py (SCENARIOS t1..t4, META), written by the scenario author.
+  python3 docs/tools/export_aisim.py           -> docs/assets/aisim-data.js (window.AISIM); refuses broken data
+  python3 docs/tools/export_aisim.py --src DIR -> same, from DIR/aisim/scenarios.py (the dev stub lives in
+                                                  build/research/scratch/simflow/aisim_stub)
+  node docs/tools/test_aisim.mjs               -> every scenario replays to the end; gates pause; attack-only ends on
+                                                  without_defence; What-if Reject raises the counters; channels (t4)
+Replay rules: events play in time order; a gate is a human event, or an AI "ask" no human event answers next.
+Record mode follows the data and scores the learner's choice; What if: Reject at a containment gate suppresses the
+containment and lets red run for the next 3 events (running counters repeat the largest red step; summary outcomes move (without - with) / 6 per event, capped at without).
+Attack only: red events only, every defence state becomes compromised, counters end on without_defence.
+Exfiltration channels (Lab 28 / t4): from scenario["channels"] when present (or an event's "channel" field), else
+classified from technique/action/telemetry into email send, webhook, image/link beacon, DNS encoding, cloud share,
+API pagination; the strip shows only when 3+ channels appear. Labs 25-28 have no sims/lab-NN.js: make_pages.py writes
+catalogue entries (kind "attack", href aisim.html#tN) and redirect pages labs/lab-25..28.html; test_lab.mjs skips them.

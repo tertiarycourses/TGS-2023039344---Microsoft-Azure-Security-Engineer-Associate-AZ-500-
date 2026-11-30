@@ -1,0 +1,11 @@
+# siem: Sentry alerts and proposals (login-anomaly model included). Human decisions are not in this file. Times UTC.
+2026-11-02T00:05:12Z SENTRY alert=VPN-NEW-DEVICE user=rajesh.kumar score=0.28 action=log
+2026-11-02T00:18:40Z SENTRY alert=MAIL-SPF-SOFTFAIL sender=promo.unitrust.example score=0.11 action=log
+2026-11-02T00:42:30Z SENTRY model=login-anomaly window=12m fail_rate=0.97 baseline=0.06 srcs=48 cidrs=[198.51.100.0/24,203.0.113.0/24] users=190 jitter_cv=0.04 score=0.94
+2026-11-02T01:05:00Z SENTRY model=login-anomaly user=C-2207 device=new asn=MY-mobile pw=ok otp=ok score=0.72 band=grey action=read_only+review
+2026-11-02T01:22:05Z SENTRY alert=LOGIN-FAIL-SPIKE user=b***@inbox.example fails=4 score=0.33 action=log
+2026-11-02T02:04:10Z SENTRY incident=INC-1102-01 type=l7_flood proposal=[waf_mode=Prevention,session_gate=/statements/*] est_block=0.9 action=ask
+2026-11-02T02:12:00Z SENTRY incident=INC-1102-01 proposal=geo_block(country!=SG) est_block=0.97 clients_abroad_7d=192 action=ask
+2026-11-02T02:26:00Z SENTRY incident=INC-1102-01 linked=[l7_flood,stuffing,vishing:PCR-1102-01] hypothesis='flood as cover for payment fraud' confidence=0.80
+2026-11-02T02:31:00Z SENTRY alert=PAYMENT-OUT-OF-PATTERN request=PCR-1102-01 amount_sgd=186000 new_payee=true score=0.88 action=ask
+2026-11-02T02:50:44Z SENTRY alert=AGENT-TOKEN-NEAR-EXPIRY agent=ava days_left=9 score=0.05 action=log

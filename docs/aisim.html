@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI attacks, AI answers · incident replay · Tidewren lab simulator (TGS-2023039344)</title>
+<meta name="description" content="Watch an AI-driven attack on the fictional Tidewren Wealth Planners unfold event by event, and the AI defenders and humans who answer it. Four scenarios, one per topic of AI for IT Security Professionals (TGS-2023039344). Runs offline.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2321201C'/%3E%3Cpath d='M32 12l16 6v12c0 10-7 18-16 22-9-4-16-12-16-22V18z' fill='%23D97757'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="rb as">
+<a class="skip" href="#main">Skip to the replay</a>
+<div class="topbar"><div class="wrap">
+  <a href="index.html">← All 24 labs</a>
+  <a href="redblue.html">Red vs Blue</a>
+  <span class="course">AI for IT Security Professionals · TGS-2023039344 · AI attacks, AI answers</span>
+  <button type="button" class="model-badge" id="modelBadge" aria-controls="keyPanelBox"></button>
+</div></div>
+
+<main id="main" class="wrap">
+  <section class="lab-hero">
+    <div class="eyebrow">Incident replay · 4 scenarios, one per topic · event by event</div>
+    <h1>Watch an AI break in, minute by minute. Then watch the AI that answers it.</h1>
+    <p class="hook">Every event below carries the log line a SOC would see. Night Ledger's agent moves on the left, Tidewren's AI defenders on the right, and when containment needs a person, the replay stops and asks you.</p>
+    <p class="fiction">Tidewren Wealth Planners Pte Ltd, Night Ledger, the agents Ava, Orbit, Patch, Sentry and Penny, every host (*.example) and every IP (documentation ranges) are fictional. The real-world cards are the public cases that inspired each scenario; the replay itself happens only on this page.</p>
+  </section>
+
+  <section class="card" aria-labelledby="asPickH">
+    <h2 id="asPickH">Pick a scenario</h2>
+    <div class="rb-tabs" id="asTabs" role="tablist" aria-label="Scenarios"></div>
+  </section>
+
+  <section class="card as-scenario" aria-labelledby="asTitle">
+    <div class="eyebrow" id="asCodes"></div>
+    <h2 id="asTitle">Loading…</h2>
+    <p class="rb-pitch" id="asSub"></p>
+    <h3 class="as-h3">Where this happened for real</h3>
+    <div class="as-cases" id="asCases"></div>
+    <details class="as-archbox"><summary>How each side is built: the attacker's agent and Tidewren's defenders</summary><div id="asArch"></div></details>
+  </section>
+
+  <section class="card as-stage" aria-label="Replay">
+    <div class="as-bar">
+      <div class="as-clockbox"><span class="as-clockl">Simulation clock</span><b id="asClock">--:--</b><span id="asCount"></span></div>
+      <div class="row">
+        <button type="button" id="asPlay">Play</button>
+        <button type="button" class="ghost" id="asStep">Step</button>
+        <span class="as-speeds" role="group" aria-label="Speed">
+          <button type="button" class="ghost small as-speed" data-v="1" aria-pressed="true">1×</button>
+          <button type="button" class="ghost small as-speed" data-v="4" aria-pressed="false">4×</button>
+          <button type="button" class="ghost small as-speed" data-v="16" aria-pressed="false">16×</button>
+        </span>
+      </div>
+      <label class="as-scrub"><span class="sr-label">Scrub through the events</span><input type="range" id="asScrub" min="0" max="1" value="0" step="1"></label>
+      <div class="as-toggles">
+        <label class="rb-switch"><input type="checkbox" id="asAttackOnly"><span><b>Attack only</b><small>Replay Night Ledger with no defences</small></span></label>
+        <label class="rb-switch"><input type="checkbox" id="asWhatIf"><span><b>What if</b><small>Your Reject at a containment gate changes the replay</small></span></label>
+      </div>
+    </div>
+    <p class="status" id="asStatus" role="status" aria-live="polite"></p>
+
+    <div class="as-grid">
+      <div class="fv-panel as-mapbox"><h3>Live system map</h3><div id="asMap"></div>
+        <div class="fv-legend as-legend"><span class="st-probed">probed</span><span class="st-targeted">targeted</span><span class="st-compromised">compromised</span><span class="st-exfiltrating">exfiltrating</span><span class="st-detected">detected</span><span class="st-blocked">blocked</span><span class="st-contained">contained</span><span class="st-recovered">recovered</span></div></div>
+      <div class="fv-panel as-ctrbox"><h3>Running counters</h3><dl class="as-ctrs" id="asCounters"></dl>
+        <h3 style="margin-top:12px">AI analyst</h3>
+        <div class="as-analyst" id="asAnalyst" aria-live="polite"></div>
+        <label class="as-narr"><input type="checkbox" id="asNarrate"> Live narration for every event</label>
+        <button type="button" class="ghost small" id="asExplain">Explain this event (live)</button>
+        <p class="fv-fine" id="asLiveNote"></p>
+      </div>
+    </div>
+
+    <div class="fv-panel as-chanbox" id="asChanBox" hidden><h3>Exfiltration channels: where the data tries to leave</h3><div class="as-chans" id="asChans"></div>
+      <p class="fv-fine">Each channel lights as Night Ledger's agent tries it: amber attempted, pulsing plum data leaving, teal blocked, grey-teal stopped after a leak.</p></div>
+
+    <div class="as-panes">
+      <div class="lane attacker"><h3>Night Ledger's agent</h3><ol id="asRed"></ol><p class="empty">Press Play.</p></div>
+      <div class="lane defender"><h3>Tidewren's AI defenders and people</h3><ol id="asBlue"></ol><p class="empty">Press Play.</p></div>
+      <div class="as-term"><h3>Telemetry</h3><div class="as-tel" id="asTel" role="log" aria-label="Telemetry feed"></div></div>
+    </div>
+  </section>
+
+  <div class="as-modal" id="asGate" hidden role="dialog" aria-modal="true" aria-labelledby="asGateTitle">
+    <div class="as-modal-card">
+      <div class="eyebrow">Human gate</div>
+      <h2 id="asGateTitle"></h2>
+      <p class="as-gate-what" id="asGateWhat"></p>
+      <pre class="as-gate-tel" id="asGateTel"></pre>
+      <p class="fv-fine" id="asGateMode"></p>
+      <div class="row" id="asGateBtns"><button type="button" class="secondary" id="asYes">Approve</button><button type="button" class="ghost" id="asNo">Reject</button></div>
+      <p class="as-gate-note" id="asGateNote" hidden></p>
+      <button type="button" id="asGateGo" hidden>Continue the replay</button>
+    </div>
+  </div>
+
+  <section class="card rb-debrief" id="asDebrief" hidden aria-labelledby="asDebH">
+    <h2 id="asDebH">Debrief: without defence vs with defence</h2>
+    <div class="tables" id="asCompare"></div>
+    <p class="fv-fine" id="asFinalCtr"></p>
+    <div class="grid-2" style="margin-top:14px">
+      <div><h3>What the humans decided (the record)</h3><ul id="asHuman"></ul><h3>Your decisions</h3><ul id="asChoices"></ul></div>
+      <div><h3>Lessons</h3><ul id="asLessons"></ul></div>
+    </div>
+    <div class="row no-print" style="margin-top:14px">
+      <button type="button" class="secondary" id="asPng">Download debrief as PNG</button>
+      <button type="button" class="ghost" id="asJson">Download debrief as JSON</button>
+      <button type="button" class="ghost" onclick="window.print()">Print or save as PDF</button>
+    </div>
+    <p class="fv-fine">Take a screenshot of this debrief for your notes.</p>
+  </section>
+
+  <details class="card keypanel" id="keyPanelBox"><summary>AI model and API key (optional, for live narration)</summary><div id="keyPanel"></div></details>
+</main>
+
+<footer class="site"><div class="wrap">Tidewren Wealth Planners Pte Ltd is fictitious, and so are Night Ledger, every agent, person, host and record in this replay. The only network call this page makes is to the AI provider you pick, with your own key, for live narration. &copy; 2026 Tertiary Infotech Academy Pte Ltd · AI for IT Security Professionals · TGS-2023039344</div></footer>
+
+<script src="assets/providers.js"></script>
+<script src="assets/sim.js"></script>
+<script src="assets/aisim-data.js"></script>
+<script src="assets/aisim.js"></script>
+<script>AS.mount();</script>
+</body>
+</html>

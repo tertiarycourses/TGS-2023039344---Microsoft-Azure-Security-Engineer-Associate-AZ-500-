@@ -1,0 +1,10 @@
+# siem: Sentry and UEBA alerts and proposals, plus Sentry's evidence-locker record. Human decisions are not in this file. Times UTC.
+2026-11-20T02:41:00Z SENTRY alert=VPN-NEW-DEVICE user=farah.ismail score=0.29 action=log
+2026-11-20T06:12:50Z SENTRY alert=DLP-WARN-EXTERNAL from=siti.rahman to=audit@lumen-assurance.example approved_external=true score=0.21 action=log
+2026-11-20T18:13:09Z UEBA entity=svc-penny baseline_src=10.20.5.0/24 baseline_window=22:00-22:40Z now_src=203.0.113.140(AS64500) deviation=[src,asn,time,ua] score=0.96
+2026-11-20T18:14:10Z SENTRY incident=INC-1121-01 sev=High signals=[ueba:0.96,token_offhours,crm_paging] evidence=[idp.log sha256:4c1e..9a0b,crm-api.log sha256:d27f..11c3] proposal=[revoke,disable_secret,block_ip] action=ask(2 approvers) page=daniel.wong
+2026-11-20T18:22:30Z SENTRY incident=INC-1121-01 proposal=[disable_agents(ava,orbit,patch,sentry,penny),force_reset_all_staff] blast_radius='client chat, SOC triage, patching offline' action=ask
+2026-11-20T18:40:00Z LOCKER case=INC-1121-01 items=6 sha256=[4c1e..9a0b,d27f..11c3,9b02..e7f4,...] custody=sentry->daniel.wong timeline_utc=18:13:07-18:21:10 channels=6 other_agents_anomalies=0
+2026-11-20T19:00:30Z SENTRY alert=EGRESS-LARGE-PUT src=10.20.5.41 dst=backup.vault-cloud.example bytes=48211904 allowlisted=true score=0.35 action=log
+2026-11-20T19:30:00Z UEBA entity=svc-patch new_host=10.20.5.25 deviation=[host] score=0.78 action=ask
+2026-11-20T23:15:00Z SENTRY alert=AGENT-TOKEN-NEAR-EXPIRY agent=ava days_left=4 score=0.05 action=log

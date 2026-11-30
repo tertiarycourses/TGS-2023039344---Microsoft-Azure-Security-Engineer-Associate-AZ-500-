@@ -22,3 +22,6 @@ __pycache__/
 *.pyc
 # Brochure build data (Drive and the TMS only, not GitHub)
 courseware/brochure/
+# Drive push records (FG/AP file ids: trainer-only) and local lab bundles
+courseware/pushed_links.json
+/labs.zip

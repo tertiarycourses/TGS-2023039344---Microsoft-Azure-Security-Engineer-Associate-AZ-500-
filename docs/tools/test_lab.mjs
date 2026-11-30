@@ -5,7 +5,8 @@
 import { loadLabs } from "./simload.mjs";
 
 const args = process.argv.slice(2);
-const { SIM, ids } = loadLabs(args);
+const { SIM, ids, skipped } = loadLabs(args);
+for (const id of skipped) console.log(`lab-${id}: skipped here, it runs on aisim.html (node docs/tools/test_aisim.mjs)`);
 if (!ids.length) { console.log("RESULT: FAIL - no lab modules found in docs/sims/"); process.exit(1); }
 let failures = 0;
 for (const id of ids) {

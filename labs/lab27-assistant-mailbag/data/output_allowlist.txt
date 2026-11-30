@@ -1,0 +1,4 @@
+# Hosts the output rail lets an agent link or embed images from
+cdn.tidewren.example
+charts.tidewren.example
+portal.tidewren.example

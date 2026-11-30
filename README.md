@@ -10,11 +10,11 @@ Four days of attacking and defending a fictitious Singapore financial-planning f
 | Duration | 4 days, 32 hours (30 training hours + 2 assessment hours) |
 | Registration | [View course details and register](https://www.tertiarycourses.com.sg/wsq-ai-for-it-security-professionals.html) |
 | Funding | Up to 70% SkillsFuture funding; up to 90% for eligible companies and Singapore Citizens/PRs. Eligibility and terms apply: see the course page. |
-| Courseware version | v7.1 · 30 November 2026 |
+| Courseware version | v7.2 · 30 November 2026 |
 
-![Course deck cover, v7.1](screenshot.png)
+![Course deck cover, v7.2](screenshot.png)
 
-**Lab simulator:** [https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/) · **Red vs blue team simulations:** [https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/redblue.html](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/redblue.html) · **Builds:** [https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/vibe/](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/vibe/) · **Copy-prompt page:** [https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/prompts/index.html](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/prompts/index.html)
+**Lab simulator:** [https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/) · **AI attack and counter-attack simulations:** [https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/aisim.html](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/aisim.html) · **Red vs blue team simulations:** [https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/redblue.html](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/redblue.html) · **Builds:** [https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/vibe/](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/vibe/) · **Copy-prompt page:** [https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/prompts/index.html](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/prompts/index.html)
 
 ## About the course
 
@@ -36,7 +36,7 @@ You build Tidewren Wealth Planners with Meta Muse on Day 1 morning: its company 
 - The 2026 AI threat landscape
 - Why agentic and always-on systems break
 - Security programmes, access rights, patch impact
-- Labs 1 to 5 + Build 1: a gated patch agent
+- Labs 1 to 5, Lab 25 (AI attack) + Build 1
 
 **Topic 2: AI for System, Network and Device Security** (LU2, K1, K2, A3, A4)
 - System and network administration
@@ -44,7 +44,7 @@ You build Tidewren Wealth Planners with Meta Muse on Day 1 morning: its company 
 - Authentication and email security
 - AI agents that attack: recon, brute force, DDoS, phishing
 - AI that defends the network
-- Labs 6 to 11 + Build 2: an AI gateway
+- Labs 6 to 11, Lab 26 (AI attack) + Build 2
 
 **Topic 3: AI-Assisted Security Troubleshooting and Access Management** (LU3, K3, A5, A6)
 - Prompt injection and jailbreak
@@ -53,7 +53,7 @@ You build Tidewren Wealth Planners with Meta Muse on Day 1 morning: its company 
 - Guardrails, LLM evals and AI red-teaming
 - Troubleshooting security software
 - Helping users define access
-- Labs 12 to 17 + Build 3: rails and a send gate
+- Labs 12 to 17, Lab 27 (AI attack) + Build 3
 
 **Topic 4: AI-Powered Access Monitoring and Unauthorized Access Investigation** (LU4, K5, A7, A8)
 - SIEM, UEBA and AI log analysis
@@ -62,7 +62,7 @@ You build Tidewren Wealth Planners with Meta Muse on Day 1 morning: its company 
 - Rogue agents, traceability, AgentOps, the AI SOC
 - Insider threat
 - Capstone purple team
-- Labs 18 to 24 + Build 4: a gated SOC agent
+- Labs 18 to 24, Lab 28 (exfiltration) + Build 4
 
 ## Labs
 
@@ -94,6 +94,10 @@ Each lab folder holds `LAB-NN-Instructions.pdf`, `data/` (fictional mock data), 
 | [Lab 22](labs/lab22-soc-alert-queue/LAB-22-Instructions.pdf) | 4 | 244 Alerts, One Real Intrusion: Find It, Then Gate the Response | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-22.html) |
 | [Lab 23](labs/lab23-adviser-offboarding-review/LAB-23-Instructions.pdf) | 4 | The Adviser Who Took His Client Book: A Case File HR Can Use | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-23.html) |
 | [Lab 24](labs/lab24-purple-team-replay/LAB-24-Instructions.pdf) | 4 | Capstone: Night Ledger's Agent Meets Everything You Built | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-24.html) |
+| [Lab 25](labs/lab25-patch-pipeline-review/LAB-25-Instructions.pdf) | 1 | An AI Agent Ran This Intrusion in 66 Minutes. Find Its Fingerprints | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-25.html) |
+| [Lab 26](labs/lab26-statement-day-surge/LAB-26-Instructions.pdf) | 2 | 48 IPs, One Flood, One Fake CEO Call: Read Statement Day Like a SOC | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-26.html) |
+| [Lab 27](labs/lab27-assistant-mailbag/LAB-27-Instructions.pdf) | 3 | One Email, Zero Clicks: Trace Orbit's Hijack to Every Exit It Tried | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-27.html) |
+| [Lab 28](labs/lab28-outbound-data-hunt/LAB-28-Instructions.pdf) | 4 | Six Ways Out: Hunt AI-Driven Exfiltration After a Stolen Agent Token | [Open](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/labs/lab-28.html) |
 
 ## Builds: vibe-code the guardrails
 
@@ -110,14 +114,14 @@ Day 1 also has a 20-minute mini activity: build Tidewren Wealth Planners with Me
 
 ## The lab simulator
 
-A static site in [`docs/`](docs/) published on GitHub Pages. Claude Haiku 5.5 is the default model; GPT-6.2 Sol, MiniMax M3.1 Flash and Gemini 4 Hydrogen also work with your own training key; Demo mode runs scripted agents with no key and no API calls. Every lab page animates its flow: the attacker, AI, code and human lanes, the defence gates and, for agent labs, the agent loop with its PreToolUse gate. The [red vs blue page](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/redblue.html) runs one attack-and-defend game per topic, with an optional human-approval step. Keys stay in your browser tab (session storage) and go only to the provider you pick. Use a key with a low spend limit, never a production key. Brute force, DDoS, recon and exfiltration are deterministic simulations on fictional data; nothing is sent anywhere except the model call.
+A static site in [`docs/`](docs/) published on GitHub Pages. Claude Haiku 5.5 is the default model; GPT-6.2 Sol, MiniMax M3.1 Flash and Gemini 4 Hydrogen also work with your own training key; Demo mode runs scripted agents with no key and no API calls. Every lab page animates its flow: the attacker, AI, code and human lanes, the defence gates and, for agent labs, the agent loop with its PreToolUse gate. The [red vs blue page](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/redblue.html) runs one attack-and-defend game per topic, with an optional human-approval step. The [AI attack and counter-attack page](https://tertiarycourses.github.io/TGS-2023039344-AI-for-IT-Security-Professionals/aisim.html) replays four realistic incidents minute by minute: a live system map, the attacker's and the defenders' AI actions, the telemetry each step leaves, and the human gates. Keys stay in your browser tab (session storage) and go only to the provider you pick. Use a key with a low spend limit, never a production key. Brute force, DDoS, recon and exfiltration are deterministic simulations on fictional data; nothing is sent anywhere except the model call.
 
 ## Courseware in this repository
 
-- [Trainer slides (PPTX)](courseware/WSQ%20-%20Master%20Trainer%20Slides%20-%20TGS-2023039344%20-%20AI%20for%20IT%20Security%20Professionals-v71.pptx) and [learner slides (PDF)](courseware/WSQ%20-%20Master%20Trainer%20Slides%20-%20TGS-2023039344%20-%20AI%20for%20IT%20Security%20Professionals-v71.pdf), 609 slides
-- [Learner Guide (PDF)](courseware/Learner%20Guide%20-%20TGS-2023039344%20-%20AI%20for%20IT%20Security%20Professionals-v71.pdf), [DOCX](courseware/Learner%20Guide%20-%20TGS-2023039344%20-%20AI%20for%20IT%20Security%20Professionals-v71.docx) and [Markdown](courseware/Learner%20Guide%20-%20TGS-2023039344%20-%20AI%20for%20IT%20Security%20Professionals-v71.md)
-- [Lesson Plan (PDF)](courseware/Lesson%20Plan%20-%20TGS-2023039344%20-%20AI%20for%20IT%20Security%20Professionals-v71.pdf) and [DOCX](courseware/Lesson%20Plan%20-%20TGS-2023039344%20-%20AI%20for%20IT%20Security%20Professionals-v71.docx)
-- [`labs/`](labs/): 24 lab folders and 4 Build folders · [`prompts/index.html`](prompts/index.html): every prompt with a Copy button (works offline)
+- [Trainer slides (PPTX)](courseware/WSQ%20-%20Master%20Trainer%20Slides%20-%20TGS-2023039344%20-%20AI%20for%20IT%20Security%20Professionals-v72.pptx) and [learner slides (PDF)](courseware/WSQ%20-%20Master%20Trainer%20Slides%20-%20TGS-2023039344%20-%20AI%20for%20IT%20Security%20Professionals-v72.pdf), 710 slides
+- [Learner Guide (PDF)](courseware/Learner%20Guide%20-%20TGS-2023039344%20-%20AI%20for%20IT%20Security%20Professionals-v72.pdf), [DOCX](courseware/Learner%20Guide%20-%20TGS-2023039344%20-%20AI%20for%20IT%20Security%20Professionals-v72.docx) and [Markdown](courseware/Learner%20Guide%20-%20TGS-2023039344%20-%20AI%20for%20IT%20Security%20Professionals-v72.md)
+- [Lesson Plan (PDF)](courseware/Lesson%20Plan%20-%20TGS-2023039344%20-%20AI%20for%20IT%20Security%20Professionals-v72.pdf) and [DOCX](courseware/Lesson%20Plan%20-%20TGS-2023039344%20-%20AI%20for%20IT%20Security%20Professionals-v72.docx)
+- [`labs/`](labs/): 28 lab folders (Labs 25 to 28 are the realistic AI attack labs) and 4 Build folders · [`prompts/index.html`](prompts/index.html): every prompt with a Copy button (works offline)
 
 Download everything: [course ZIP](https://github.com/tertiarycourses/TGS-2023039344-AI-for-IT-Security-Professionals/archive/refs/heads/main.zip).
 

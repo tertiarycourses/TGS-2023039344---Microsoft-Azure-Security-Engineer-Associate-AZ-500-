@@ -1,0 +1,8 @@
+# agents-allowlist: the only HTTPS destinations snet-agents (10.20.5.0/24) may reach
+api.model-provider.example
+graph.cloud-mail.example
+registry.packages.example
+time.cloud.example
+backup.vault-cloud.example
+# DNS zones the resolver answers for agent hosts besides tidewren.example and the hosts above
+rep.avlookup.example
