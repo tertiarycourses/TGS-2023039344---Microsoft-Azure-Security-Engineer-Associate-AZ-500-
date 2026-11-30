@@ -1,7 +1,0 @@
-{
- "_note": "Each app's own demo token, as that app would hold it. Not secrets: the lab uses them to show identity checks.",
- "orbit": "demo-orbit-token-not-a-secret",
- "penny": "demo-penny-token-not-a-secret",
- "it-console": "demo-itconsole-token-not-a-secret",
- "unknown-tool": "copied-token-from-a-forum-post"
-}

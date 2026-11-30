@@ -1,5 +1,0 @@
-{"account": "svc-penny", "ip": "10.20.4.15", "result": "success", "app": "penny-reports", "time_epoch": 1795942931}
-{"account": "svc-penny", "ip": "198.51.100.23", "result": "success", "app": "crm-api", "time_epoch": 1796004714}
-{"account": "svc-penny", "ip": "198.51.100.23", "result": "success", "app": "crm-api", "time_epoch": 1796004787}
-{"account": "rajesh.kumar", "ip": "10.20.6.31", "result": "success", "app": "portfolio-db", "time_epoch": 1795977600}
-{"account": "bg-admin-01", "ip": null, "result": "none", "app": null, "time_epoch": 1785578400}

@@ -1,7 +1,0 @@
-{
- "allow_hosts": [
-  "advisories.portalweb.example",
-  "docs.tidewren.example"
- ],
- "https_only": true
-}

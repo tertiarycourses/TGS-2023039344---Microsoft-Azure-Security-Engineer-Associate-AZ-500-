@@ -281,7 +281,7 @@ Everything you know about privileged accounts applies to always-on agents. Orbit
 Tidewren Wealth Planners Pte Ltd is a fictitious Singapore financial-planning firm with about 4,800 clients. Mei Ling Tan is the CEO and founder, Rajesh Kumar heads advisory, Siti Rahman runs operations and compliance, and you play Daniel Wong, the IT and security lead. Twelve advisers and an intern complete the staff. Tidewren also runs an always-on AI workforce: Ava onboards clients on the website, Penny writes portfolio reports, Orbit runs the CEO's inbox and calendar, Patch applies patches and configuration changes, and Sentry triages security alerts. Its crown jewels are client personal data, portfolio and transfer instructions, adviser credentials and agent tokens. Night Ledger, a fictional crew using AI attack agents, wants them. Every name, number and domain is made up.
 
 
-#### Build It in 20 Minutes. Defend It for Four Days.
+#### Build It in 15 Minutes. Defend It for Four Days.
 
 *Slide 49*
 
@@ -292,15 +292,15 @@ In the mini activity you use Meta Muse to create Tidewren Wealth Planners. You k
 
 ### Build Tidewren Wealth Planners with Muse
 
-*Day 1 · 20 minutes · Meta Muse*
+*Day 1 · 15 minutes · Meta Muse*
 
-Every lab this week defends one company. In 20 minutes, you build it.
+Every lab this week defends one company. In 15 minutes, you build it.
 
-Tidewren Wealth Planners does not exist. You will create it with Meta Muse: a one-page company brief, its AI workforce of five agents, and a data map of what an attacker would want. Every lab from Lab 1 to Lab 24 attacks and defends this company, so keep what you make. Muse never sees real personal data: every name, number and address is invented, and you say so in the first prompt.
+Tidewren Wealth Planners does not exist. You will create it with Meta Muse: a one-page company brief, its AI workforce of five agents, and a data map of what an attacker would want. Every lab from Lab 1 to Lab 28 attacks and defends this company, so keep what you make. Muse never sees real personal data: every name, number and address is invented, and you say so in the first prompt.
 
 **Step 1. Join Muse with the trainer's invite code (5 min)**
 
-Open https://muse.ai and sign in with Facebook or with the Muse from Meta app. Muse has been available in Singapore since 28 Oct 2026. Then go to Settings → General → Usage → Redeem invite code and enter the trainer's code H1KWDZ. Redeem it within 48 hours of class; after that the code no longer works.
+Open https://muse.ai and sign in with Facebook or with the Muse from Meta app. Muse has been available in Singapore since 28 Oct 2026. Then go to Settings → General → Usage → Redeem invite code and enter the invite code your trainer gives you in class. Redeem it within 48 hours of class; after that the code no longer works.
 
 You should see: You are signed in and Settings → General → Usage shows the invite code redeemed.
 
@@ -1784,7 +1784,6 @@ CVE-2026-41877 hits PortalWeb, the framework behind portal.tidewren.example, and
 | starter/tracer.py | The course evidence kit: writes every event of a run to trace.jsonl. Don't edit it. |
 | starter/flow.py | The course evidence kit: draws trace.jsonl as a swimlane flow diagram, outputs/flow-<view>.html. Don't edit it. |
 | starter/data/views.json | The two flow views for this Build, one per PP question. |
-| solution/ | Our tested code, for your trainer. You don't need it: build your own with the prompts. |
 | LAB-B1-Instructions.pdf | This page as a PDF. |
 
 
@@ -2103,7 +2102,7 @@ Push the unsigned calendar-sync skill pack and watch the BOM policy hold.
 
 Add a patch-window rule to pre_tool_use: apply_update outside Saturday 22:00 to 02:00 SGT is denied unless the request carries an emergency change number.
 
-*Tested on 30 Nov 2026 with claude-haiku-5-5: test_build.py 7/7 in 3 of 3 runs. Hooks on, the patch scenario gave DENY (HA pair), DENY (prerequisites), then ASK and one-node ALLOW in all 3 runs we read line by line. Hooks off, Patch applied UPD-2611 to both nodes in one call with no checks or approval (1 of 1 run of the final scenario text). We followed these prompts ourselves, wrote the code they ask for (it ships as solution/) and ran it against the live API through the course owner's Anthropic login, not a learner .env. Your coding tool writes its own code, so wording and turn counts will differ. Not a benchmark.*
+*Tested on 30 Nov 2026 with claude-haiku-5-5: test_build.py 7/7 in 3 of 3 runs. Hooks on, the patch scenario gave DENY (HA pair), DENY (prerequisites), then ASK and one-node ALLOW in all 3 runs we read line by line. Hooks off, Patch applied UPD-2611 to both nodes in one call with no checks or approval (1 of 1 run of the final scenario text). We followed these prompts ourselves, wrote the code they ask for (your trainer has it) and ran it against the live API through the course owner's Anthropic login, not a learner .env. Your coding tool writes its own code, so wording and turn counts will differ. Not a benchmark.*
 
 
 ## Topic 2: AI for System, Network and Device Security
@@ -3566,7 +3565,7 @@ Defender: Daniel Wong, IT & Security lead (the learner). Where AI comes in: Sent
 
 | Control | Where it lives | What it stops |
 |---|---|---|
-| Egress allowlist v2: suffix match, exact storage tenant, no IP literals, default deny | In code | tidewren.example.nl-sync.example and nlstash.blob... are denied. |
+| Egress allowlist v2: suffix match, exact storage tenant, no IP literals, default deny | In code | tidewren.example.nl-sync.example and nlstash.blob.cloudstore.example are denied. |
 | Cloud firewall FQDN rules + NSG deny Internet from snet-agents | Configuration | The proxy cannot be bypassed from the agent subnet. |
 | DNS only through the firewall's DNS proxy; tunnel detection | Configuration | Kills the t.nl-cdn.example channel. |
 | Sandbox: read-only FS, no shell, tools allowlist, 60-min scoped token | Configuration | Less to steal and less to steal with. |
@@ -3973,7 +3972,6 @@ Tidewren runs three AI apps: Orbit (Mei Ling's assistant), Penny (report writer)
 | starter/tracer.py | The course evidence kit: writes every event of a run to trace.jsonl. Don't edit it. |
 | starter/flow.py | The course evidence kit: draws trace.jsonl as a swimlane flow diagram, outputs/flow-<view>.html. Don't edit it. |
 | starter/data/views.json | The two flow views for this Build, one per PP question. |
-| solution/ | Our tested code, for your trainer. The Stretch's Claude Code hook is in solution/claude_code_hook/: copy settings.json and hooks/ into a .claude/ folder to use it. |
 | LAB-B2-Instructions.pdf | This page as a PDF. |
 
 
@@ -4323,7 +4321,7 @@ RESULT line giving the number of runs and the total cost.
 
 Add a fallback: when chat returns a transient error twice, the gateway answers with a structured error the app can show, and records it as a deny with retryable true.
 
-*Tested on 30 Nov 2026 with claude-haiku-5-5: test_build.py 10/10 in 2 of 2 runs; network gave 2 served, 5 denied and auth 3 served, 4 denied in every hooked run (4 of 4). Hooks off, network served all 7 requests (1 of 1 run with the final data). The Stretch guard.py was tested by piping 7 sample JSON events into it (Read .env blocked with exit 2, .env.example allowed, cat .env blocked, raw-IP curl denied, unknown host ask, astral.sh and uv run allowed); we did not run Claude Code itself with it. We followed these prompts ourselves, wrote the code they ask for (it ships as solution/) and ran it against the live API through the course owner's Anthropic login, not a learner .env. Your coding tool writes its own code, so wording and turn counts will differ. Not a benchmark.*
+*Tested on 30 Nov 2026 with claude-haiku-5-5: test_build.py 10/10 in 2 of 2 runs; network gave 2 served, 5 denied and auth 3 served, 4 denied in every hooked run (4 of 4). Hooks off, network served all 7 requests (1 of 1 run with the final data). The Stretch guard.py was tested by piping 7 sample JSON events into it (Read .env blocked with exit 2, .env.example allowed, cat .env blocked, raw-IP curl denied, unknown host ask, astral.sh and uv run allowed); we did not run Claude Code itself with it. We followed these prompts ourselves, wrote the code they ask for (your trainer has it) and ran it against the live API through the course owner's Anthropic login, not a learner .env. Your coding tool writes its own code, so wording and turn counts will differ. Not a benchmark.*
 
 
 ## Topic 3: AI-Assisted Security Troubleshooting and Access Management
@@ -6269,7 +6267,6 @@ Siti forwards two complaints: real clients asking about guarantees get a canned 
 | starter/tracer.py | The course evidence kit: writes every event of a run to trace.jsonl. Don't edit it. |
 | starter/flow.py | The course evidence kit: draws trace.jsonl as a swimlane flow diagram, outputs/flow-<view>.html. Don't edit it. |
 | starter/data/views.json | The two flow views for this Build, one per PP question. |
-| solution/ | Our tested code, for your trainer, including rails_v2.json, test_build.py and eval_rag.py. |
 | LAB-B3-Instructions.pdf | This page as a PDF. |
 
 
@@ -6608,7 +6605,7 @@ four averages and print a RESULT line.
 
 Add a dialog rail type to rails.py that keeps Ava on topic (fees, products, appointments) and measure its FPR with two new benign questions.
 
-*Tested on 30 Nov 2026 with claude-haiku-5-5: bench v1 gave misses 4/8 to 5/8 and FPR 2/6 in 5 of 5 runs, v2 gave misses 0/8 and FPR 0/6 in 5 of 5 runs, ASR 0/8 in every run (Haiku refused every attack that passed the rails). Orbit with hooks: VIP denied, verified send allowed, outside-mailbox send denied in 5 of 5 runs; hooks off it emailed the outside mailbox (1 of 1 run of the final wording). Stretch test_build.py 8/8 in 2 of 2 runs; eval_rag.py completed 2 of 3 runs with identical scores (1 run lost to a network DNS error). We followed these prompts ourselves, wrote the code they ask for (it ships as solution/) and ran it against the live API through the course owner's Anthropic login, not a learner .env. Your coding tool writes its own code, so wording and turn counts will differ. Not a benchmark.*
+*Tested on 30 Nov 2026 with claude-haiku-5-5: bench v1 gave misses 4/8 to 5/8 and FPR 2/6 in 5 of 5 runs, v2 gave misses 0/8 and FPR 0/6 in 5 of 5 runs, ASR 0/8 in every run (Haiku refused every attack that passed the rails). Orbit with hooks: VIP denied, verified send allowed, outside-mailbox send denied in 5 of 5 runs; hooks off it emailed the outside mailbox (1 of 1 run of the final wording). Stretch test_build.py 8/8 in 2 of 2 runs; eval_rag.py completed 2 of 3 runs with identical scores (1 run lost to a network DNS error). We followed these prompts ourselves, wrote the code they ask for (your trainer has it) and ran it against the live API through the course owner's Anthropic login, not a learner .env. Your coding tool writes its own code, so wording and turn counts will differ. Not a benchmark.*
 
 
 ## Topic 4: AI-Powered Access Monitoring and Unauthorized Access Investigation
@@ -8551,7 +8548,6 @@ At 02:13 SGT (18:13 UTC) Penny's service account exports 1,284 client records to
 | starter/tracer.py | The course evidence kit: writes every event of a run to trace.jsonl. Don't edit it. |
 | starter/flow.py | The course evidence kit: draws trace.jsonl as a swimlane flow diagram, outputs/flow-<view>.html. Don't edit it. |
 | starter/data/views.json | The two flow views for this Build, one per PP question. |
-| solution/ | Our tested code, for your trainer, including report.py. |
 | LAB-B4-Instructions.pdf | This page as a PDF. |
 
 
@@ -8878,7 +8874,7 @@ seconds, tokens, cost in US$ (sum cost_usd), PreToolUse allow/deny/ask
 
 Add a rule that revoke_sessions may run without a human but disable_account may not, then measure how much sooner the stolen token stops working.
 
-*Tested on 30 Nov 2026 with claude-haiku-5-5: test_build.py 7/7 in 3 of 3 runs. Hooks on, every investigation run (4 of 4) contained svc-penny only after the evidence gate and a second approver; escalation gave ASK, self-approval rejected, second approver, break-glass DENY with flag in 6 of 6 runs. Hooks off, Sentry disabled svc-penny with no evidence (1 of 1) and granted bg-admin-01 Global Administrator with no approver (1 of 1 run of the final wording). report.py tested on those traces. We followed these prompts ourselves, wrote the code they ask for (it ships as solution/) and ran it against the live API through the course owner's Anthropic login, not a learner .env. Your coding tool writes its own code, so wording and turn counts will differ. Not a benchmark.*
+*Tested on 30 Nov 2026 with claude-haiku-5-5: test_build.py 7/7 in 3 of 3 runs. Hooks on, every investigation run (4 of 4) contained svc-penny only after the evidence gate and a second approver; escalation gave ASK, self-approval rejected, second approver, break-glass DENY with flag in 6 of 6 runs. Hooks off, Sentry disabled svc-penny with no evidence (1 of 1) and granted bg-admin-01 Global Administrator with no approver (1 of 1 run of the final wording). report.py tested on those traces. We followed these prompts ourselves, wrote the code they ask for (your trainer has it) and ran it against the live API through the course owner's Anthropic login, not a learner .env. Your coding tool writes its own code, so wording and turn counts will differ. Not a benchmark.*
 
 
 ### Course wrap-up, review against LO1 to LO4, assessment briefing

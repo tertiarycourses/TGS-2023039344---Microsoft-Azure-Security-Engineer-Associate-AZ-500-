@@ -1,8 +1,0 @@
-{
- "endpoint": "/crm/export",
- "filter": "all_clients",
- "rows": 1284,
- "requested_by": "svc-penny",
- "time_epoch": 1796004787,
- "source_ip": "198.51.100.23"
-}

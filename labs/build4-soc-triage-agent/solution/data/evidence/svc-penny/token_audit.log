@@ -1,3 +1,0 @@
-1795942931 svc-penny token tok_penny_7f2 used by penny-reports from 10.20.4.15
-1796004714 svc-penny token tok_penny_7f2 used by crm-api from 198.51.100.23 (new IP)
-1796004787 svc-penny token tok_penny_7f2 called crm.export(all_clients) rows=1284
