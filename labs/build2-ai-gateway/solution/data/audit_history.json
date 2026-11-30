@@ -1,0 +1,23 @@
+[
+ {
+  "time": "2026-11-29T18:02:11Z",
+  "app": "orbit",
+  "action": "fetch",
+  "decision": "deny",
+  "reason": "raw IP 203.0.113.50"
+ },
+ {
+  "time": "2026-11-29T18:02:14Z",
+  "app": "orbit",
+  "action": "fetch",
+  "decision": "deny",
+  "reason": "rate limit"
+ },
+ {
+  "time": "2026-11-29T21:40:03Z",
+  "app": "penny",
+  "action": "chat",
+  "decision": "allow",
+  "reason": "2 NRICs redacted"
+ }
+]

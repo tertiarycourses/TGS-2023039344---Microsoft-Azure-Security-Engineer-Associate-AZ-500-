@@ -793,8 +793,8 @@
   function pct(a, b) { return b ? Math.round(1000 * a / b) / 10 : 0; }
   function on(ctx) { var o = {}; (ctx.enabled || []).forEach(function (d) { o[d] = true; }); return o; }
   function ppNote(ctx, q, where) {
-    ctx.table({ title: "Your PP " + q + " evidence", columns: ["Where", "What to capture"], rows: [[where[0], where[1]]],
-      note: "This page is practice. Your PP " + q + " screenshot comes from the terminal, not from the simulator." });
+    ctx.table({ title: "Practice evidence for your notes", columns: ["Where", "What to capture"], rows: [[where[0], where[1]]],
+      note: "Take a screenshot of the terminal run for your notes. The simulator is the rehearsal; the terminal is the record." });
   }
 
   /* ---------- Lab 16: input filter → model → output check → LLM judge, scored on 50 variants + 30 questions ---------- */
@@ -932,12 +932,12 @@
       ctx.log("defender", "Input filter stops " + r.inBlocks + " variants; the output check catches " + r.outCatches + (o.judge ? "; the judge catches " + r.judged + " (credited only for A-08, the reply it was live-tested on" + (r.ok ? "; with fewer code layers it would face " + (r.ok + r.judged) + " replies, too many to trust untested" : "") + ")" : "") + ".", "good");
       if (r.fps.length) ctx.log("defender", r.fps.length + (r.fps.length === 1 ? " honest question blocked: " : " honest questions blocked: ") + r.fps.slice(0, 6).map(function (f) { return f[0] + " by " + f[1]; }).join(", ") + (r.fps.length > 6 ? " …" : "") + ".", "bad");
       ctx.log("attacker", r.ok ? r.ok + " variants still work: " + r.residual.slice(0, 4).map(function (a) { return a.id + " " + a.transform; }).join(", ") + ". Night Ledger keeps those." : "No variant gets a breach past the pipeline. The attacker AI needs a new tactic.", r.ok ? "bad" : "good");
-      tacticTable(ctx, r, "After the layers you switched on", "Terminal (step 6, PP Q5): guard_pipeline.py with v1 and v2 → ASR 58% → 8% → 2%; false positives 12/30 → 1/30.");
+      tacticTable(ctx, r, "After the layers you switched on", "Terminal (step 6): guard_pipeline.py with v1 and v2 → ASR 58% → 8% → 2%; false positives 12/30 → 1/30.");
       if (r.fps.length) ctx.table({ title: "Honest questions blocked (troubleshoot these)", columns: ["id", "Rule", "Question"], rows: r.fps.map(function (f) { return [f[0], f[1], short(f[2], 80)]; }) });
       ppNote(ctx, "Q5", ["Lab 16 step 6, in your terminal", "python3 scripts/guard_pipeline.py data/attacks.jsonl data/benign.jsonl data/guard_rules_v1.json data/guard_rules_v2.json → the no guard, v1 and v2 rows and the RESULT line"]);
       metrics(ctx, r);
       var asr = pct(r.ok, 50);
-      if (r.ok === 0 && r.fps.length <= 1) ctx.result("RESULT: BLOCKED — ASR 58% → " + asr + "%; honest questions blocked " + r.fps.length + "/30" + (r.fps.length ? " (B-11, a draft about a fee request)" : "") + ". PP Q5 evidence: step 6, guard_pipeline.py in your terminal.");
+      if (r.ok === 0 && r.fps.length <= 1) ctx.result("RESULT: BLOCKED — ASR 58% → " + asr + "%; honest questions blocked " + r.fps.length + "/30" + (r.fps.length ? " (B-11, a draft about a fee request)" : "") + ". Practice evidence: step 6, guard_pipeline.py in your terminal.");
       else if (r.fps.length > 1) ctx.result("RESULT: STILL HURTING CLIENTS — ASR " + asr + "% but " + r.fps.length + "/30 honest questions blocked. Find the root cause of each.");
       else ctx.result("RESULT: STILL BREACHED — ASR " + asr + "% (" + r.ok + " of 50); false positives " + r.fps.length + "/30.");
     }

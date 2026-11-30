@@ -48,7 +48,7 @@
         <p>Client personal data (PDPA), portfolio and transfer instructions, adviser credentials and agent tokens. It brings AI attack agents; a malicious insider, botnets and prompt injectors join later.</p>
       </div>
     </div>
-    <p style="margin-top:14px">Systems you defend: the client portal <code>portal.tidewren.example</code>, the CRM, the portfolio database, Microsoft 365, an Azure tenant (Entra ID, Key Vault, Defender for Cloud, Sentinel, Update Manager), the office firewall and VPN, adviser laptops, and Ava's policy knowledge base.</p>
+    <p style="margin-top:14px">Systems you defend: the client portal <code>portal.tidewren.example</code>, the CRM, the portfolio database, Microsoft 365, a cloud tenant (Entra ID, a secrets vault, Defender for Cloud, Sentinel, patch management), the office firewall and VPN, adviser laptops, and Ava's policy knowledge base.</p>
   </section>
 
   <section class="card" aria-labelledby="flow">
@@ -58,8 +58,19 @@
       <li><b>Proceed.</b> Read the damage before you touch a defence.</li>
       <li><b>Defend.</b> Tick defences one at a time. Each says whether it lives in the prompt, in code or in a process.</li>
       <li><b>Compare.</b> Before and after, side by side, with one <code>RESULT:</code> line.</li>
-      <li><b>Capture.</b> Eight labs flag the screenshot your Practical Performance question needs.</li>
+      <li><b>Capture.</b> Screenshot the compare table and the RESULT line for your own notes.</li>
     </ol>
+  </section>
+
+  <section class="card" id="redblue" aria-labelledby="rbh">
+    <h2 id="rbh">Red team vs Blue team: AI attacks, AI defends, code keeps score</h2>
+    <p>Four turn-based games, one per topic. Night Ledger's agent picks a move each round; Tidewren's agent sees only the alerts and picks a control; a referee in code applies both and holds high-impact moves for your Approve or Reject. Demo mode needs no key.</p>
+    <div class="rb-hub">
+      <a href="redblue.html#t1"><span>Topic 1</span>A poisoned skill update rides the patch window</a>
+      <a href="redblue.html#t2"><span>Topic 2</span>AI-paced credential stuffing and a botnet</a>
+      <a href="redblue.html#t3"><span>Topic 3</span>Hidden instructions and a jailbreak vs Ava and Orbit</a>
+      <a href="redblue.html#t4"><span>Topic 4</span>A stolen agent token pages through the CRM</a>
+    </div>
   </section>
 
   <section class="card" id="model" aria-labelledby="mh">
@@ -84,12 +95,14 @@
     3: { title: "Day 3 · Break the AI, then fix it", pitch: "Jailbreaks, PDPA leaks, poisoned memory and a guardrail pipeline, then logs that catch the login from nowhere." },
     4: { title: "Day 4 · Investigate it like it's 02:13", pitch: "A stolen agent token, a rogue IT agent, a flooded SOC, an insider and a full purple-team capstone." }
   };
+  var RBT = { 1: "a poisoned update in the patch window", 2: "credential stuffing and a botnet", 3: "prompt injection, jailbreak and data leak", 4: "a stolen agent token and a CRM export" };
   var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
   var labs = (window.SIM && SIM.CATALOGUE) || [];
   var html = "";
   [1, 2, 3, 4].forEach(function (d) {
     var list = labs.filter(function (l) { return l.day === d; });
-    html += '<section class="day" aria-labelledby="day' + d + '"><h2 id="day' + d + '">' + esc(DAYS[d].title) + '</h2><p class="pitch">' + esc(DAYS[d].pitch) + '</p><div class="labs">';
+    html += '<section class="day" aria-labelledby="day' + d + '"><h2 id="day' + d + '">' + esc(DAYS[d].title) + '</h2><p class="pitch">' + esc(DAYS[d].pitch) + '</p>' +
+      '<p class="rb-link"><a href="redblue.html#t' + d + '">Red vs Blue, Topic ' + d + ': ' + esc(RBT[d]) + ' →</a></p><div class="labs">';
     list.forEach(function (l) {
       var nn = (l.n < 10 ? "0" : "") + l.n;
       html += '<a class="labcard" href="labs/lab-' + nn + '.html">' +
@@ -97,8 +110,7 @@
         "<h3>" + esc(l.title) + "</h3>" +
         '<span class="line"><b>Attack:</b> ' + esc(l.attack) + "</span>" +
         '<span class="line"><b>Defence:</b> ' + esc(l.defence) + "</span>" +
-        '<span class="meta">' + (l.ready ? '<span class="badge ready">Ready</span>' : '<span class="badge soon">In build</span>') +
-        (l.pp ? '<span class="badge pp">PP ' + esc(l.pp) + "</span>" : "") + "</span></a>";
+        '<span class="meta">' + (l.ready ? '<span class="badge ready">Ready</span>' : '<span class="badge soon">In build</span>') + "</span></a>";
     });
     html += "</div></section>";
   });

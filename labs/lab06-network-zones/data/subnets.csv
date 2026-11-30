@@ -5,4 +5,4 @@ snet-data,10.20.3.0/24,data,sql-tw-crm private endpoint 10.20.3.4; sql-tw-portfo
 snet-mgmt,10.20.4.0/24,management,vm-tw-jump-01 10.20.4.10
 snet-agents,10.20.5.0/24,agents,vm-tw-orbit-gw 10.20.5.10; vm-tw-patch-ops 10.20.5.11
 snet-vpn-pool,10.20.10.0/24,users,adviser VPN clients 10.20.10.1-254
-AzureBastionSubnet,10.20.250.0/26,bastion,Azure Bastion bas-tw-hub 10.20.250.4
+snet-bastion,10.20.250.0/26,bastion,bastion service bas-tw-hub 10.20.250.4

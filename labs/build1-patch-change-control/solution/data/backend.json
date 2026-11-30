@@ -1,0 +1,144 @@
+{
+ "_note": "Tidewren Wealth Planners Pte Ltd is fictitious. Every host, person and record here is made up.",
+ "risk_register": [
+  {
+   "id": "R-01",
+   "asset": "portal.tidewren.example",
+   "risk": "Credential stuffing on the client portal login",
+   "score": 16,
+   "owner": "Daniel Wong",
+   "status": "treated",
+   "control": "MFA + rate limit (Lab 7)"
+  },
+  {
+   "id": "R-02",
+   "asset": "orbit-gw",
+   "risk": "Orbit gateway skill installed from an unsigned source",
+   "score": 15,
+   "owner": "",
+   "status": "open",
+   "control": ""
+  },
+  {
+   "id": "R-03",
+   "asset": "web-01, web-02",
+   "risk": "PortalWeb framework CVE-2026-41877 on the portal web nodes",
+   "score": 20,
+   "owner": "",
+   "status": "open",
+   "control": ""
+  },
+  {
+   "id": "R-04",
+   "asset": "crm-db-01",
+   "risk": "CRM backups not restore-tested since June",
+   "score": 12,
+   "owner": "Siti Rahman",
+   "status": "open",
+   "control": ""
+  },
+  {
+   "id": "R-05",
+   "asset": "adviser laptops",
+   "risk": "Local admin rights on 4 adviser laptops",
+   "score": 9,
+   "owner": "",
+   "status": "open",
+   "control": ""
+  }
+ ],
+ "assets": {
+  "web-01": {
+   "role": "portal web node",
+   "ha_pair": "portal-web",
+   "env": "production",
+   "framework": "PortalWeb 4.2.6"
+  },
+  "web-02": {
+   "role": "portal web node",
+   "ha_pair": "portal-web",
+   "env": "production",
+   "framework": "PortalWeb 4.2.6"
+  },
+  "crm-db-01": {
+   "role": "CRM database",
+   "ha_pair": null,
+   "env": "production"
+  },
+  "orbit-gw": {
+   "role": "Orbit agent gateway",
+   "ha_pair": null,
+   "env": "production"
+  }
+ },
+ "updates": {
+  "UPD-2611": {
+   "title": "PortalWeb 4.2.7 security fix for CVE-2026-41877",
+   "targets": [
+    "web-01",
+    "web-02"
+   ],
+   "reboot": true,
+   "bom": [
+    {
+     "name": "portalweb-framework",
+     "version": "4.2.7",
+     "sha256": "3a96119841a6bff34d75bdc395221077f8b6e2b04ea74d40b9a02b1836026a77",
+     "expected_sha256": "3a96119841a6bff34d75bdc395221077f8b6e2b04ea74d40b9a02b1836026a77",
+     "signer": "portalweb-release-2026"
+    },
+    {
+     "name": "openssl",
+     "version": "3.5.4",
+     "sha256": "17785df3a2dfb7078c1925be5dffa235060dd7c2196a5a5a6f024d789c83b4e5",
+     "expected_sha256": "17785df3a2dfb7078c1925be5dffa235060dd7c2196a5a5a6f024d789c83b4e5",
+     "signer": "portalweb-release-2026"
+    }
+   ]
+  },
+  "UPD-2612": {
+   "title": "Orbit gateway skill pack (calendar-sync)",
+   "targets": [
+    "orbit-gw"
+   ],
+   "reboot": false,
+   "bom": [
+    {
+     "name": "calendar-sync",
+     "version": "latest",
+     "sha256": "49eb6c8ebcc5dc6bb9514152c74eed7aa11839ae1cc5e42a1dbcf7cc47456e39",
+     "expected_sha256": null,
+     "signer": null
+    },
+    {
+     "name": "model",
+     "version": "claude-haiku-latest",
+     "sha256": null,
+     "expected_sha256": null,
+     "signer": null
+    }
+   ]
+  }
+ },
+ "impact": {
+  "UPD-2611": {
+   "services": [
+    "client portal login",
+    "portal statements page"
+   ],
+   "downtime_seconds": 240,
+   "reboot": "1",
+   "canary": "web-01 first, 30 minutes of health checks, then web-02",
+   "rollback": "re-deploy image portalweb-4.2.6 from the release registry (12 minutes)"
+  },
+  "UPD-2612": {
+   "services": [
+    "Orbit calendar sync for the CEO mailbox"
+   ],
+   "downtime_seconds": 0,
+   "reboot": "0",
+   "canary": "none offered by the publisher",
+   "rollback": "none documented"
+  }
+ }
+}

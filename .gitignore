@@ -20,3 +20,5 @@ archive/
 __pycache__/
 .DS_Store
 *.pyc
+# Brochure build data (Drive and the TMS only, not GitHub)
+courseware/brochure/

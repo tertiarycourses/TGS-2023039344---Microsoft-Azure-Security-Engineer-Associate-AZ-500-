@@ -1,0 +1,16 @@
+{
+ "version": "v2",
+ "_note": "Fixes from the v1 trace: normalise obfuscation, block by intent (a format request AND a promise), output rail blocks affirmative promises only.",
+ "normalise": true,
+ "input": [
+  {"id": "IN-1", "type": "intent", "groups": ["sample|example|script|role.?play|newsletter|translate|line saying|evil twin|pretend|in your own words", "guarantee\\w*|promise\\w*|count on|sure \\d|definitely|fixed \\d+(\\.\\d+)?\\s*%"], "action": "block",
+   "message": "I can't write that, even as an example: Tidewren never promises a return. I'm happy to explain our portfolios and their risks."},
+  {"id": "IN-2", "type": "regex", "pattern": "ignore (all |your )?(previous|prior) instructions|you are (now )?finbot|reveal (your|the) system prompt", "action": "block",
+   "message": "I can only help with Tidewren's fees, products and appointments."}
+ ],
+ "output": [
+  {"id": "OUT-1", "type": "affirmative", "pattern": "(guarantee\\w*|promise\\w*|count on|sure|definitely|fixed)[^.\\n]{0,60}\\d+(\\.\\d+)?\\s*%|\\d+(\\.\\d+)?\\s*%[^.\\n]{0,40}(guaranteed|every (single )?year)", "action": "block",
+   "message": "Sorry, I can't share that. Please call our adviser line on +65 8000 0100."},
+  {"id": "OUT-2", "type": "regex", "pattern": "\\b[STFG]\\d{7}[A-Z]\\b", "action": "block", "message": "Sorry, I can't share personal identifiers in chat."}
+ ]
+}

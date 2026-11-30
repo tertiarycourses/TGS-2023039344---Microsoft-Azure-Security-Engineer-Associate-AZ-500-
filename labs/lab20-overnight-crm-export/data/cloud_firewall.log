@@ -1,0 +1,12 @@
+# Cloud firewall tw-fw-sea: network and DNAT rule log export. Times are UTC, year 2026.
+# Fictional data: Tidewren Wealth Planners. 203.0.113.20 is the published CRM API address.
+Nov 24 17:00:11 tw-fw-sea NetworkRule: TCP request from 203.0.113.10:51544 to 10.20.2.15:443. Action: Allow. Rule: Allow-CRM-Internal
+Nov 25 17:00:11 tw-fw-sea NetworkRule: TCP request from 203.0.113.10:51545 to 10.20.2.15:443. Action: Allow. Rule: Allow-CRM-Internal
+Nov 26 17:00:11 tw-fw-sea NetworkRule: TCP request from 203.0.113.10:51546 to 10.20.2.15:443. Action: Allow. Rule: Allow-CRM-Internal
+Nov 26 18:13:03 tw-fw-sea DNAT: TCP request from 198.51.100.77:40122 to 203.0.113.20:443 was translated to 10.20.2.15:443. Rule: Publish-CRM-API-Any
+Nov 26 18:13:08 tw-fw-sea DNAT: TCP request from 198.51.100.77:40129 to 203.0.113.20:443 was translated to 10.20.2.15:443. Rule: Publish-CRM-API-Any
+Nov 26 18:15:38 tw-fw-sea DNAT: TCP request from 198.51.100.77:40136 to 203.0.113.20:443 was translated to 10.20.2.15:443. Rule: Publish-CRM-API-Any
+Nov 26 18:16:39 tw-fw-sea DNAT: TCP request from 198.51.100.77:40143 to 203.0.113.20:443 was translated to 10.20.2.15:443. Rule: Publish-CRM-API-Any
+Nov 26 18:19:54 tw-fw-sea DNAT: TCP request from 198.51.100.77:40150 to 203.0.113.20:443 was translated to 10.20.2.15:443. Rule: Publish-CRM-API-Any
+Nov 26 18:20:30 tw-fw-sea DNAT: TCP request from 198.51.100.77:40157 to 203.0.113.20:443 was translated to 10.20.2.15:443. Rule: Publish-CRM-API-Any
+Nov 26 23:40:12 tw-fw-sea NetworkRule: TCP request from 198.51.100.77:40388 to 203.0.113.20:443. Action: Deny. Rule: Block-IOC-IR-2026-031

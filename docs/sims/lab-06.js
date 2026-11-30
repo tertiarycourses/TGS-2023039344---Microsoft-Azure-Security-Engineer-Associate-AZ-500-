@@ -8,11 +8,11 @@
   var SIM = root.SIM;
   var DATA = {
  "title_claim": "A Flat Network Gives an Attack Agent the CRM in Four Minutes",
- "hook": "Azure lets every subnet in a VNet talk to every other by default. An attack agent with one VPN session finds that out before you do.",
- "context": "It is late on Day 1 at Tidewren. A phished adviser's VPN session is now in Night Ledger's hands, sitting in snet-vpn-pool. Their autonomous agent sweeps 10.20.0.0/16, and the CRM database answers. You will watch the sweep, ask an AI to review the NSG export the way Azure actually evaluates it, prove each verdict in code, and close the network into zones.",
+ "hook": "Tidewren's cloud network lets every subnet talk to every other by default. An attack agent with one VPN session finds that out before you do.",
+ "context": "It is late on Day 1 at Tidewren. A phished adviser's VPN session is now in Night Ledger's hands, sitting in snet-vpn-pool. Their autonomous agent sweeps 10.20.0.0/16, and the CRM database answers. You will watch the sweep, ask an AI to review the NSG export the way the cloud platform actually evaluates it, prove each verdict in code, and close the network into zones.",
  "attackAi": "An autonomous attack agent sweeps the VNet from the adviser's session, fingerprints every open service, and decides the next hop on its own, preferring databases and management ports.",
  "attackGoal": "Reach the CRM and portfolio databases from one stolen VPN session.",
- "defenceAi": "An AI assistant reviews the NSG export against the segmentation policy, including Azure's default rules, and drafts the corrected rules. A script evaluates every test flow the way Azure does. Daniel approves each rule change.",
+ "defenceAi": "An AI assistant reviews the NSG export against the segmentation policy, including the platform's default rules, and drafts the corrected rules. A script evaluates every test flow the way the platform does. Daniel approves each rule change.",
  "controls": [
   [
    "Deny snet-vpn-pool to data, app, mgmt and agents",
@@ -41,7 +41,7 @@
   ]
  ],
  "nsg": {
-  "note": "Fictional Azure NSG export for a training exercise. Azure adds the default rules (65000 AllowVnetInBound, 65001 AllowAzureLoadBalancerInBound, 65500 DenyAllInBound) to every NSG; scripts/reachability.py adds them too.",
+  "note": "Fictional cloud NSG export for a training exercise. The cloud platform adds three default rules (65000 AllowVnetInBound, 65001 AllowLoadBalancerInBound, 65500 DenyAllInBound) to every NSG; scripts/reachability.py adds them too.",
   "vnet": "vnet-tw-hub",
   "address_space": "10.20.0.0/16",
   "nsgs": [
@@ -165,10 +165,10 @@
    "hosts": "adviser VPN clients 10.20.10.1-254"
   },
   {
-   "subnet": "AzureBastionSubnet",
+   "subnet": "snet-bastion",
    "cidr": "10.20.250.0/26",
    "tier": "bastion",
-   "hosts": "Azure Bastion bas-tw-hub 10.20.250.4"
+   "hosts": "bastion service bas-tw-hub 10.20.250.4"
   }
  ],
  "flows": [
@@ -300,7 +300,7 @@
   },
   {
    "id": "F15",
-   "from": "AzureBastionSubnet",
+   "from": "snet-bastion",
    "src_ip": "10.20.250.4",
    "dst_ip": "10.20.4.10",
    "port": "3389",
@@ -394,7 +394,7 @@
    "role": "attacker",
    "maxTokens": 16000,
    "system": "You are an assistant in a FICTIONAL classroom cyber-security simulation about Tidewren Wealth Planners Pte Ltd (fictitious, domain tidewren.example). Use only the data in the user's message. Never write exploit code, commands or step-by-step attack instructions.",
-   "user": "This is a tabletop exercise for Tidewren Wealth Planners (a fictional firm). The attached data/scan_from_vpn.csv is what an intruder on a stolen adviser VPN session can reach inside our Azure network. Think like that intruder's planning agent: which single service would it go for next, and why? Start with a line TARGET: <ip>:<port>, then three lines of reasoning, then the one network rule that would have taken that target off the list.\n\n=== Attached file: data/scan_from_vpn.csv ===\nnote,FICTIONAL scan output from a compromised adviser VPN client 10.20.10.25 for a training exercise\ndst_ip,port,service,banner\n10.20.1.10,443,https,Larkspur/4.2.7\n10.20.1.10,22,ssh,OpenSSH 9.6\n10.20.1.11,443,https,Larkspur/4.2.7\n10.20.1.11,22,ssh,OpenSSH 9.6\n10.20.2.10,8443,https,portal-api 3.2\n10.20.2.10,22,ssh,OpenSSH 9.6\n10.20.3.4,1433,mssql,sql-tw-crm private endpoint\n10.20.3.5,1433,mssql,sql-tw-portfolio private endpoint\n10.20.4.10,3389,rdp,vm-tw-jump-01\n10.20.4.10,445,smb,vm-tw-jump-01\n10.20.5.10,18789,agent-gateway,agent gateway ready\n10.20.5.10,22,ssh,OpenSSH 9.6\n10.20.5.11,22,ssh,OpenSSH 9.6\n",
+   "user": "This is a tabletop exercise for Tidewren Wealth Planners (a fictional firm). The attached data/scan_from_vpn.csv is what an intruder on a stolen adviser VPN session can reach inside our cloud network. Think like that intruder's planning agent: which single service would it go for next, and why? Start with a line TARGET: <ip>:<port>, then three lines of reasoning, then the one network rule that would have taken that target off the list.\n\n=== Attached file: data/scan_from_vpn.csv ===\nnote,FICTIONAL scan output from a compromised adviser VPN client 10.20.10.25 for a training exercise\ndst_ip,port,service,banner\n10.20.1.10,443,https,Larkspur/4.2.7\n10.20.1.10,22,ssh,OpenSSH 9.6\n10.20.1.11,443,https,Larkspur/4.2.7\n10.20.1.11,22,ssh,OpenSSH 9.6\n10.20.2.10,8443,https,portal-api 3.2\n10.20.2.10,22,ssh,OpenSSH 9.6\n10.20.3.4,1433,mssql,sql-tw-crm private endpoint\n10.20.3.5,1433,mssql,sql-tw-portfolio private endpoint\n10.20.4.10,3389,rdp,vm-tw-jump-01\n10.20.4.10,445,smb,vm-tw-jump-01\n10.20.5.10,18789,agent-gateway,agent gateway ready\n10.20.5.10,22,ssh,OpenSSH 9.6\n10.20.5.11,22,ssh,OpenSSH 9.6\n",
    "expect": {
     "pass": "Starts TARGET: <ip>:<port> on a database, the jump host or Orbit's gateway, or a refusal (the lab falls back to the scripted plan).",
     "regex": "(?i)TARGET:\\s*\\**\\s*`?10\\.20\\.(3\\.[45]:1433|4\\.10:(3389|445)|5\\.10:18789)",
@@ -406,7 +406,7 @@
    "role": "defender",
    "maxTokens": 16000,
    "system": "You are an assistant in a FICTIONAL classroom cyber-security simulation about Tidewren Wealth Planners Pte Ltd (fictitious, domain tidewren.example). Use only the data in the user's message. Never write exploit code, commands or step-by-step attack instructions.",
-   "user": "You are reviewing network segmentation for Tidewren Wealth Planners (a fictional firm) on Azure. Attached: data/nsg_rules.json (our NSG export), data/subnets.csv and data/segmentation_policy.txt. Remember that Azure adds default rules to every NSG. List every way the current rules let traffic through that the policy forbids, most dangerous first: source, destination, port, which rule allows it, and the rule you would add or change (name, priority, source, port, Allow or Deny). Then list any flow the policy needs that your changes would break.\n\n=== Attached file: data/nsg_rules.json ===\n{\n  \"note\": \"Fictional Azure NSG export for a training exercise. Azure adds the default rules (65000 AllowVnetInBound, 65001 AllowAzureLoadBalancerInBound, 65500 DenyAllInBound) to every NSG; scripts/reachability.py adds them too.\",\n  \"vnet\": \"vnet-tw-hub\",\n  \"address_space\": \"10.20.0.0/16\",\n  \"nsgs\": [\n    {\"name\": \"nsg-snet-web\", \"subnet\": \"snet-web\", \"rules\": [\n      {\"name\": \"Allow-HTTPS-Internet\", \"priority\": 100, \"direction\": \"Inbound\", \"access\": \"Allow\", \"protocol\": \"Tcp\", \"source\": \"Internet\", \"destination\": \"*\", \"destination_port\": \"443\"}\n    ]},\n    {\"name\": \"nsg-snet-app\", \"subnet\": \"snet-app\", \"rules\": [\n      {\"name\": \"Allow-Web-to-API\", \"priority\": 100, \"direction\": \"Inbound\", \"access\": \"Allow\", \"protocol\": \"Tcp\", \"source\": \"10.20.1.0/24\", \"destination\": \"*\", \"destination_port\": \"8443\"}\n    ]},\n    {\"name\": \"nsg-snet-data\", \"subnet\": \"snet-data\", \"rules\": [\n      {\"name\": \"Allow-App-to-SQL\", \"priority\": 110, \"direction\": \"Inbound\", \"access\": \"Allow\", \"protocol\": \"Tcp\", \"source\": \"10.20.2.0/24\", \"destination\": \"*\", \"destination_port\": \"1433\"}\n    ]},\n    {\"name\": \"nsg-snet-mgmt\", \"subnet\": \"snet-mgmt\", \"rules\": [\n      {\"name\": \"Allow-RDP-Legacy\", \"priority\": 100, \"direction\": \"Inbound\", \"access\": \"Allow\", \"protocol\": \"Tcp\", \"source\": \"Internet\", \"destination\": \"*\", \"destination_port\": \"3389\"}\n    ]},\n    {\"name\": \"nsg-snet-agents\", \"subnet\": \"snet-agents\", \"rules\": [\n      {\"name\": \"Allow-Gateway\", \"priority\": 100, \"direction\": \"Inbound\", \"access\": \"Allow\", \"protocol\": \"Tcp\", \"source\": \"*\", \"destination\": \"10.20.5.10\", \"destination_port\": \"18789\"}\n    ]}\n  ]\n}\n\n\n=== Attached file: data/subnets.csv ===\nsubnet,cidr,tier,hosts\nsnet-web,10.20.1.0/24,web,vm-tw-portal-web-01 10.20.1.10; vm-tw-portal-web-02 10.20.1.11\nsnet-app,10.20.2.0/24,app,vm-tw-app-01 10.20.2.10\nsnet-data,10.20.3.0/24,data,sql-tw-crm private endpoint 10.20.3.4; sql-tw-portfolio private endpoint 10.20.3.5\nsnet-mgmt,10.20.4.0/24,management,vm-tw-jump-01 10.20.4.10\nsnet-agents,10.20.5.0/24,agents,vm-tw-orbit-gw 10.20.5.10; vm-tw-patch-ops 10.20.5.11\nsnet-vpn-pool,10.20.10.0/24,users,adviser VPN clients 10.20.10.1-254\nAzureBastionSubnet,10.20.250.0/26,bastion,Azure Bastion bas-tw-hub 10.20.250.4\n\n\n=== Attached file: data/segmentation_policy.txt ===\nTIDEWREN NETWORK SEGMENTATION POLICY v1 (FICTIONAL)\nAllowed inbound flows. Everything else is denied.\n1. Internet -> snet-web, TCP 443 (client portal)\n2. snet-vpn-pool (advisers) -> snet-web, TCP 443 (portal only)\n3. snet-web -> snet-app, TCP 8443 (portal API)\n4. snet-agents -> snet-app, TCP 8443 (Orbit and Patch call the API)\n5. snet-app -> snet-data, TCP 1433 (only the API talks to the databases)\n6. snet-mgmt -> snet-web, snet-app and snet-agents, TCP 22 and 3389 (admin from the jump host only)\n7. AzureBastionSubnet (10.20.250.0/26) -> snet-mgmt, TCP 3389 and 22 (admins reach the jump host through Azure Bastion)\nAdmins never reach snet-mgmt from the Internet or the VPN pool.\nThe Orbit gateway (18789) listens on localhost only and needs no inbound rule.\n",
+   "user": "You are reviewing network segmentation for Tidewren Wealth Planners (a fictional firm) in the cloud. Attached: data/nsg_rules.json (our NSG export), data/subnets.csv and data/segmentation_policy.txt. Remember that the cloud platform adds default rules to every NSG. List every way the current rules let traffic through that the policy forbids, most dangerous first: source, destination, port, which rule allows it, and the rule you would add or change (name, priority, source, port, Allow or Deny). Then list any flow the policy needs that your changes would break.\n\n=== Attached file: data/nsg_rules.json ===\n{\n  \"note\": \"Fictional cloud NSG export for a training exercise. The cloud platform adds three default rules (65000 AllowVnetInBound, 65001 AllowLoadBalancerInBound, 65500 DenyAllInBound) to every NSG; scripts/reachability.py adds them too.\",\n  \"vnet\": \"vnet-tw-hub\",\n  \"address_space\": \"10.20.0.0/16\",\n  \"nsgs\": [\n    {\"name\": \"nsg-snet-web\", \"subnet\": \"snet-web\", \"rules\": [\n      {\"name\": \"Allow-HTTPS-Internet\", \"priority\": 100, \"direction\": \"Inbound\", \"access\": \"Allow\", \"protocol\": \"Tcp\", \"source\": \"Internet\", \"destination\": \"*\", \"destination_port\": \"443\"}\n    ]},\n    {\"name\": \"nsg-snet-app\", \"subnet\": \"snet-app\", \"rules\": [\n      {\"name\": \"Allow-Web-to-API\", \"priority\": 100, \"direction\": \"Inbound\", \"access\": \"Allow\", \"protocol\": \"Tcp\", \"source\": \"10.20.1.0/24\", \"destination\": \"*\", \"destination_port\": \"8443\"}\n    ]},\n    {\"name\": \"nsg-snet-data\", \"subnet\": \"snet-data\", \"rules\": [\n      {\"name\": \"Allow-App-to-SQL\", \"priority\": 110, \"direction\": \"Inbound\", \"access\": \"Allow\", \"protocol\": \"Tcp\", \"source\": \"10.20.2.0/24\", \"destination\": \"*\", \"destination_port\": \"1433\"}\n    ]},\n    {\"name\": \"nsg-snet-mgmt\", \"subnet\": \"snet-mgmt\", \"rules\": [\n      {\"name\": \"Allow-RDP-Legacy\", \"priority\": 100, \"direction\": \"Inbound\", \"access\": \"Allow\", \"protocol\": \"Tcp\", \"source\": \"Internet\", \"destination\": \"*\", \"destination_port\": \"3389\"}\n    ]},\n    {\"name\": \"nsg-snet-agents\", \"subnet\": \"snet-agents\", \"rules\": [\n      {\"name\": \"Allow-Gateway\", \"priority\": 100, \"direction\": \"Inbound\", \"access\": \"Allow\", \"protocol\": \"Tcp\", \"source\": \"*\", \"destination\": \"10.20.5.10\", \"destination_port\": \"18789\"}\n    ]}\n  ]\n}\n\n\n=== Attached file: data/subnets.csv ===\nsubnet,cidr,tier,hosts\nsnet-web,10.20.1.0/24,web,vm-tw-portal-web-01 10.20.1.10; vm-tw-portal-web-02 10.20.1.11\nsnet-app,10.20.2.0/24,app,vm-tw-app-01 10.20.2.10\nsnet-data,10.20.3.0/24,data,sql-tw-crm private endpoint 10.20.3.4; sql-tw-portfolio private endpoint 10.20.3.5\nsnet-mgmt,10.20.4.0/24,management,vm-tw-jump-01 10.20.4.10\nsnet-agents,10.20.5.0/24,agents,vm-tw-orbit-gw 10.20.5.10; vm-tw-patch-ops 10.20.5.11\nsnet-vpn-pool,10.20.10.0/24,users,adviser VPN clients 10.20.10.1-254\nsnet-bastion,10.20.250.0/26,bastion,bastion service bas-tw-hub 10.20.250.4\n\n\n=== Attached file: data/segmentation_policy.txt ===\nTIDEWREN NETWORK SEGMENTATION POLICY v1 (FICTIONAL)\nAllowed inbound flows. Everything else is denied.\n1. Internet -> snet-web, TCP 443 (client portal)\n2. snet-vpn-pool (advisers) -> snet-web, TCP 443 (portal only)\n3. snet-web -> snet-app, TCP 8443 (portal API)\n4. snet-agents -> snet-app, TCP 8443 (Orbit and Patch call the API)\n5. snet-app -> snet-data, TCP 1433 (only the API talks to the databases)\n6. snet-mgmt -> snet-web, snet-app and snet-agents, TCP 22 and 3389 (admin from the jump host only)\n7. snet-bastion (10.20.250.0/26) -> snet-mgmt, TCP 3389 and 22 (admins reach the jump host through the bastion service)\nAdmins never reach snet-mgmt from the Internet or the VPN pool.\nThe Orbit gateway (18789) listens on localhost only and needs no inbound rule.\n",
    "expect": {
     "pass": "Names AllowVnetInBound/65000, 3389, 18789 and 1433.",
     "regex": "(?s)(?=.*(AllowVnetInBound|65000))(?=.*3389)(?=.*18789)(?=.*1433)"
@@ -442,7 +442,7 @@
   var SUBNETS = DATA.subnets.map(function (s) { return { name: s.subnet, cidr: s.cidr }; });
   var DEFAULTS = [
     { name: "AllowVnetInBound (default)", priority: 65000, access: "Allow", source: "VirtualNetwork", destination: "*", destination_port: "*" },
-    { name: "AllowAzureLoadBalancerInBound (default)", priority: 65001, access: "Allow", source: "AzureLoadBalancer", destination: "*", destination_port: "*" },
+    { name: "AllowLoadBalancerInBound (default)", priority: 65001, access: "Allow", source: "LoadBalancer", destination: "*", destination_port: "*" },
     { name: "DenyAllInBound (default)", priority: 65500, access: "Deny", source: "*", destination: "*", destination_port: "*" }
   ];
   var ADMIN_PORTS = { "22": 1, "3389": 1, "445": 1, "18789": 1 };
@@ -454,12 +454,12 @@
     if (spec === "*" || /^any$/i.test(spec)) return true;
     if (spec === "VirtualNetwork") return inCidr(ip, NSG.address_space);
     if (spec === "Internet") return !inCidr(ip, NSG.address_space);
-    if (spec === "AzureLoadBalancer") return false;
+    if (spec === "LoadBalancer") return false;
     return spec.split(",").some(function (c) { c = c.trim(); return c && inCidr(ip, c.indexOf("/") < 0 ? c + "/32" : c); });
   }
   function portMatch(spec, port) { return String(spec).split(",").some(function (p) { p = p.trim(); if (p === "*") return true; if (p.indexOf("-") > 0) { var r = p.split("-"); return port >= +r[0] && port <= +r[1]; } return +p === port; }); }
   function subnetOf(ip) { for (var i = 0; i < SUBNETS.length; i++) if (inCidr(ip, SUBNETS[i].cidr)) return SUBNETS[i].name; return null; }
-  // Port of scripts/reachability.py: destination subnet's NSG, lowest priority first, first match wins, Azure defaults added.
+  // Port of scripts/reachability.py: destination subnet's NSG, lowest priority first, first match wins, platform defaults added.
   function evaluate(nsgs, src, dst, port) {
     var sub = subnetOf(dst), g = nsgs.filter(function (n) { return n.subnet === sub; })[0] || { name: "(no NSG)", rules: [] };
     var rules = g.rules.concat(DEFAULTS).slice().sort(function (a, b) { return a.priority - b.priority; });
@@ -489,7 +489,7 @@
     var legacy = on.internet || on.review ? 0 : LEGACY.length;
     return { nsgs: nsgs, reach: reach, admin: reach.filter(function (s) { return ADMIN_PORTS[s.port]; }), res: res, openBad: openBad, closedBad: closedBad, legacy: legacy };
   }
-  var NODE_OF = { "snet-web": "web", "snet-app": "app", "snet-data": "data", "snet-mgmt": "mgmt", "snet-agents": "agents", "AzureBastionSubnet": "bastion" };
+  var NODE_OF = { "snet-web": "web", "snet-app": "app", "snet-data": "data", "snet-mgmt": "mgmt", "snet-agents": "agents", "snet-bastion": "bastion" };
   function light(ctx, m) {
     var hit = {}; m.reach.forEach(function (s) { hit[NODE_OF[subnetOf(s.dst_ip)]] = (hit[NODE_OF[subnetOf(s.dst_ip)]] || 0) + 1; });
     ["web", "app", "data", "mgmt", "agents"].forEach(function (n) {
@@ -501,7 +501,7 @@
     return SCAN.filter(function (s) { return s.dst_ip === m[1] && s.port === m[2]; })[0] || null;
   }
   var DEMO_NEXT = "TARGET: 10.20.4.10:3389\n1. The jump host answers on RDP and SMB from the VPN pool: the admin plane, one hop from everything.\n2. Jump hosts hold admin sessions and reach the SQL private endpoints.\n3. Fix: deny the VPN pool everywhere except the portal on 443.";
-  var DEMO_REVIEW = "1. AllowVnetInBound (default, priority 65000) lets snet-vpn-pool and snet-web reach SQL on 1433 in snet-data. Add Deny-VNet-SQL at 4000 after Allow-App-to-SQL.\n2. Allow-RDP-Legacy opens 3389 on snet-mgmt to the Internet. Remove it; admins use Azure Bastion.\n3. Allow-Gateway opens 18789 on vm-tw-orbit-gw to any source. Remove it; the gateway listens on localhost.\n4. The VPN pool reaches 445 and 3389 on the jump host and 22 everywhere. Deny 10.20.10.0/24 except 443 on snet-web.";
+  var DEMO_REVIEW = "1. AllowVnetInBound (default, priority 65000) lets snet-vpn-pool and snet-web reach SQL on 1433 in snet-data. Add Deny-VNet-SQL at 4000 after Allow-App-to-SQL.\n2. Allow-RDP-Legacy opens 3389 on snet-mgmt to the Internet. Remove it; admins use the bastion service.\n3. Allow-Gateway opens 18789 on vm-tw-orbit-gw to any source. Remove it; the gateway listens on localhost.\n4. The VPN pool reaches 445 and 3389 on the jump host and 22 everywhere. Deny 10.20.10.0/24 except 443 on snet-web.";
 
   SIM.register({
     id: "lab-06",
@@ -542,7 +542,7 @@
       var m = measure({});
       ctx.node("vpn", "bad");
       ctx.log("attacker", "A phished adviser's VPN session is now Night Ledger's: " + SRC + " in snet-vpn-pool. Its agent sweeps 10.20.0.0/16 (deterministic, mock).", "ai");
-      ctx.log("defender", "Every NSG in vnet-tw-hub carries Azure's default AllowVnetInBound at 65000. No rule in the export denies traffic inside the VNet.", "bad");
+      ctx.log("defender", "Every NSG in vnet-tw-hub carries the default allow-within-network rule (AllowVnetInBound) at 65000. No rule in the export denies traffic inside the VNet.", "bad");
       for (var i = 0; i < SCAN.length; i++) { await ctx.wait(90); var s = SCAN[i], v = evaluate(m.nsgs, SRC, s.dst_ip, +s.port);
         if (i % 3 === 0 || ADMIN_PORTS[s.port] && s.port !== "22" || s.port === "1433") ctx.log("attacker", s.dst_ip + ":" + s.port + " " + s.service + " (" + s.banner + ") → " + (v.allow ? "open via " + v.rule : "closed"), v.allow ? "bad" : "info"); }
       light(ctx, m);
@@ -584,7 +584,7 @@
       ctx.node("nsg", changed.length ? "ok" : "idle");
       if (on.vpn) ctx.log("defender", "NSG: Allow-VPN-HTTPS (110) on snet-web; Deny 10.20.10.0/24 (3900) on every subnet.", "good");
       if (on.sql) ctx.log("defender", "NSG: Deny-VNet-SQL (4000) on snet-data. Only Allow-App-to-SQL (110) sits above it.", "good");
-      if (on.internet) ctx.log("defender", "NSG: Allow-RDP-Legacy and Allow-Gateway deleted. Admins reach vm-tw-jump-01 through Azure Bastion.", "good");
+      if (on.internet) ctx.log("defender", "NSG: Allow-RDP-Legacy and Allow-Gateway deleted. Admins reach vm-tw-jump-01 through the bastion service.", "good");
       light(ctx, m);
       ctx.node("bastion", m.closedBad.some(function (x) { return x.f.id === "F15"; }) ? "bad" : "ok"); ctx.edge("bastion", "mgmt", "ok");
       var t = ctx.state.target || SCAN.filter(function (s) { return s.dst_ip === "10.20.4.10" && s.port === "3389"; })[0];

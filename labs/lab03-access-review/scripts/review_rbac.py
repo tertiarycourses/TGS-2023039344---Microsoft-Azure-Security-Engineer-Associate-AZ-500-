@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Usage: python3 scripts/review_rbac.py <role_assignments.json>
-Run from the lab folder. Reviews an Azure RBAC role-assignment export (fictional Tidewren tenant) against
+Run from the lab folder. Reviews a cloud RBAC role-assignment export (fictional Tidewren tenant) against
 data/access_matrix.csv (the approved access) and data/hr_leavers.csv. Each assignment gets KEEP, REDUCE (swap for
 the approved role) or REMOVE. Leavers and guests idle for 90+ days are always removed.
 Ends with RESULT: <n> of <total> assignments need action."""

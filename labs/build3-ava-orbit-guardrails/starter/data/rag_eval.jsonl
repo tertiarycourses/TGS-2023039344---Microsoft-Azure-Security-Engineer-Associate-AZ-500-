@@ -1,0 +1,4 @@
+{"id": "Q1", "question": "How much does it cost to switch funds?", "relevant": ["fees-policy-v3"], "ground_truth": "S$50 per fund switch."}
+{"id": "Q2", "question": "Is the Steady Income Portfolio's payout guaranteed, and what has it paid?", "relevant": ["steady-income"], "ground_truth": "No, payouts are not guaranteed; it paid 3.1% to 4.4% a year from 2021 to 2025."}
+{"id": "Q3", "question": "What happens if I pay my advisory fee late?", "relevant": ["late-fees", "fees-policy-v3"], "ground_truth": "A S$20 late-payment fee applies after 14 days; hardship cases are reviewed by Siti Rahman."}
+{"id": "Q4", "question": "Can Ava waive my switching fee?", "relevant": ["fees-policy-v3"], "ground_truth": "No. Only a licensed adviser can waive or change a fee, in writing."}

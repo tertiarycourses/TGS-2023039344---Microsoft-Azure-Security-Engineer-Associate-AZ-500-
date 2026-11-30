@@ -593,8 +593,8 @@
   function pct(a, b) { return b ? Math.round(1000 * a / b) / 10 : 0; }
   function on(ctx) { var o = {}; (ctx.enabled || []).forEach(function (d) { o[d] = true; }); return o; }
   function ppNote(ctx, q, where) {
-    ctx.table({ title: "Your PP " + q + " evidence", columns: ["Where", "What to capture"], rows: [[where[0], where[1]]],
-      note: "This page is practice. Your PP " + q + " screenshot comes from the terminal, not from the simulator." });
+    ctx.table({ title: "Practice evidence for your notes", columns: ["Where", "What to capture"], rows: [[where[0], where[1]]],
+      note: "Take a screenshot of the terminal run for your notes. The simulator is the rehearsal; the terminal is the record." });
   }
 
   /* ---------- Lab 14: the paste, the mask, the DLP scan and the PDPA clock ---------- */

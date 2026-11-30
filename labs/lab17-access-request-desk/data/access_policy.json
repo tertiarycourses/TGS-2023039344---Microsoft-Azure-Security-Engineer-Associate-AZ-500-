@@ -82,12 +82,12 @@
    }
   },
   "it_security": {
-   "azure.keyvault": {
+   "vault.secrets": {
     "actions": [
      "read_metadata"
     ]
    },
-   "azure.keyvault.admin": {
+   "vault.secrets.admin": {
     "actions": [
      "admin"
     ],

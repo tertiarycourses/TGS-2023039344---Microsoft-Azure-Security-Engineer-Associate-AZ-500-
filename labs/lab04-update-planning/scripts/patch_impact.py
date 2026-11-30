@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Usage: python3 scripts/patch_impact.py <update_backlog.csv>
-Run from the lab folder. Reads an Azure Update Manager-style backlog (fictional Tidewren machines) with
+Run from the lab folder. Reads a patch-management backlog (fictional Tidewren machines) with
 data/service_map.json and data/maintenance_windows.csv. Ranks updates (CVSS + 3 if known exploited + 2 if the
 machine serves an internet-facing service), flags known-exploited internet-facing fixes whose next window is more
 than 72 hours away (emergency change), flags services whose every node restarts in the same window (HA conflict),

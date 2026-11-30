@@ -5,8 +5,15 @@
   "use strict";
   var SIM = root.SIM = root.SIM || {};
   var HAS_DOM = typeof document !== "undefined" && !SIM.headlessOnly;
-  SIM.ENGINE_VERSION = "1.0.0";
+  SIM.ENGINE_VERSION = "1.1.0";
   SIM.labs = SIM.labs || {};
+
+  /* ---------- event bus (browser views emit; docs/assets/flowviz.js listens) ----------
+     mount {lab} · phase:start {phase, enabled} · log {phase, entry} · node {phase, id, state}
+     result {phase, text, kind} · phase:end {phase, rec}. Headless runs never emit. */
+  var BUS = SIM._bus = SIM._bus || {};
+  SIM.on = function (evt, fn) { (BUS[evt] = BUS[evt] || []).push(fn); };
+  SIM.emit = function (evt, data) { (BUS[evt] || []).forEach(function (fn) { try { fn(data || {}); } catch (e) { if (root.console) console.error("[SIM] listener " + evt, e); } }); };
 
   var LANES = { attacker: 1, defender: 1 };
   var LANE_ALIAS = { tidewren: "defender", harbour: "defender", company: "defender" };
@@ -110,7 +117,7 @@
   function makeCtx(lab, phase, enabled, view, session, rec) {
     var seq = 0;
     var ctx = {
-      lab: lab, phase: phase, enabled: enabled.slice(), state: session.state, demo: !isLive(),
+      lab: lab, phase: phase, enabled: enabled.slice(), state: session.state, demo: rec.demoOnly || !isLive(),
       has: function (id) { return enabled.indexOf(id) >= 0; },
       log: function (lane, text, kind) {
         lane = LANES[lane] ? lane : (LANE_ALIAS[lane] || "defender");
@@ -152,7 +159,7 @@
     var info = modelInfo();
     var o = { demo: opts.demo, json: json };
     function note(r) { rec.llm.push({ prompt: opts.prompt || null, demo: r.demo, refusal: r.refusal, model: r.model, cached: !!r.cached, error: r.error || null }); return r; }
-    if (!isLive()) {
+    if (rec.demoOnly || !isLive()) {
       if (opts.label) ctx.log(lane, opts.label + " · Demo (scripted reply)", "ai");
       return Promise.resolve(note(scripted(ctx, o)));
     }
@@ -184,7 +191,7 @@
     var view = opts.view || nullView();
     var session = opts.session || newSession();
     var enabled = phase === "attack" ? [] : (opts.enabled || []);
-    var rec = { phase: phase, enabled: enabled.slice(), logs: [], metrics: {}, metricMeta: {}, metricOrder: [], results: [], tables: [],
+    var rec = { phase: phase, enabled: enabled.slice(), demoOnly: !!opts.demoOnly, logs: [], metrics: {}, metricMeta: {}, metricOrder: [], results: [], tables: [],
                 nodes: {}, llm: [], paused: null, model: modelInfo(), error: null, at: new Date().toISOString() };
     var ctx = makeCtx(lab, phase, enabled, view, session, rec);
     var fn = phase === "attack" ? lab.attack : lab.defend;
@@ -200,14 +207,16 @@
   };
 
   /* Headless helper for tests: attack, then each defence set in turn. */
-  SIM.headless = function (lab, defenceSets) {
+  /* opts.demoOnly: scripted replies even when a live key is set (used by the visual-flow gate analysis). */
+  SIM.headless = function (lab, defenceSets, opts) {
     if (typeof lab === "string") lab = SIM.labs[lab];
+    var demoOnly = !!(opts && opts.demoOnly);
     var session = newSession(), out = { attack: null, defends: [] };
     var sets = defenceSets || [lab.defences.map(function (d) { return d.id; })];
-    return SIM.runPhase(lab, "attack", { session: session }).then(function (a) {
+    return SIM.runPhase(lab, "attack", { session: session, demoOnly: demoOnly }).then(function (a) {
       out.attack = a;
       return sets.reduce(function (pr, set) {
-        return pr.then(function () { return SIM.runPhase(lab, "defend", { session: session, enabled: set }).then(function (d) { out.defends.push(d); }); });
+        return pr.then(function () { return SIM.runPhase(lab, "defend", { session: session, enabled: set, demoOnly: demoOnly }).then(function (d) { out.defends.push(d); }); });
       }, Promise.resolve());
     }).then(function () { return out; });
   };
@@ -237,6 +246,7 @@
     return '<a class="skip" href="#main">Skip to the lab</a>' +
       '<div class="topbar"><div class="wrap">' +
       '<a href="../index.html">← All 24 labs</a>' +
+      '<a href="../redblue.html">Red vs Blue</a>' +
       '<span class="course">AI for IT Security Professionals · TGS-2023039344 · Tidewren lab simulator</span>' +
       '<button type="button" class="model-badge" id="modelBadge" aria-controls="keyPanelBox"></button>' +
       "</div></div>";
@@ -334,8 +344,10 @@
         li.innerHTML = '<span class="seq">' + pad2(e.n) + "</span>";
         li.appendChild(document.createTextNode(e.text));
         ol.appendChild(li);
+        SIM.emit("log", { phase: phase, entry: e });
       },
       node: function (id, state) {
+        SIM.emit("node", { phase: phase, id: id, state: state });
         document.querySelectorAll('[data-node="' + id.replace(/"/g, "") + '"]').forEach(function (g) {
           g.setAttribute("class", g.getAttribute("class").replace(/\bs-\w+/, "s-" + state));
         });
@@ -347,7 +359,7 @@
       },
       metric: function () {},
       table: function (spec) { var box = $("tables" + p); if (box) box.insertAdjacentHTML("beforeend", tableHTML(spec)); },
-      result: function (text, kind) { var box = $("result" + p); if (box) box.appendChild(h("div", { class: "result " + kind, text: text })); },
+      result: function (text, kind) { var box = $("result" + p); if (box) box.appendChild(h("div", { class: "result " + kind, text: text })); SIM.emit("result", { phase: phase, text: text, kind: kind }); },
       pause: function (spec) { return showPause(spec); },
       wait: function (ms) { return new Promise(function (ok) { setTimeout(ok, REDUCED ? Math.min(ms, 60) : ms); }); }
     };
@@ -395,7 +407,7 @@
     app.innerHTML = topbar() +
       '<main id="main" class="wrap">' +
       '<section class="lab-hero">' +
-      '<div class="eyebrow">Lab ' + num + " · Day " + lab.day + " · " + esc(lab.lu) + " · " + esc(lab.codes) + (lab.ppShot ? ' · <span class="badge pp">PP ' + esc(lab.ppShot.question) + "</span>" : "") + "</div>" +
+      '<div class="eyebrow">Lab ' + num + " · Day " + lab.day + " · " + esc(lab.lu) + " · " + esc(lab.codes) + (lab.ppShot ? ' · <span class="badge pp">Practice evidence</span>' : "") + "</div>" +
       "<h1>" + esc(lab.title) + "</h1>" +
       '<p class="hook">' + esc(lab.hook) + "</p>" +
       '<p class="fiction">Tidewren Wealth Planners and ' + esc(lab.attacker.name) + " are fictional. Every name, host and record on this page is mock data, and the attack runs only against it.</p>" +
@@ -406,6 +418,7 @@
       '<div class="panel defender"><h3>' + esc(lab.defender.name) + "</h3><dl><dt>Where AI helps the defence</dt><dd>" + esc(lab.defender.aiUse) + "</dd>" +
       (lab.defender.goal ? "<dt>Goal</dt><dd>" + esc(lab.defender.goal) + "</dd>" : "") + "</dl></div>" +
       "</div></section>" +
+      '<section class="card flowcard" id="flowCard" aria-labelledby="flowH"></section>' +
       '<section class="card diagram" id="diagramCard"><h2>' + esc((lab.diagram && lab.diagram.title) || "The pattern under test") + "</h2>" +
       buildDiagram(lab.diagram) +
       '<div class="legend"><span class="l-idle">not reached</span><span class="l-active">in play</span><span class="l-ok">held / working</span><span class="l-bad">failed / exposed</span></div></section>' +
@@ -437,6 +450,7 @@
     $("allOff").addEventListener("click", function () { document.querySelectorAll("#defences input").forEach(function (i) { i.checked = false; }); });
     $("resetLab").addEventListener("click", resetLab);
     $("printLab").addEventListener("click", function () { root.print(); });
+    SIM.emit("mount", { lab: lab });
   }
 
   function busy(p, on, msg) {
@@ -451,14 +465,17 @@
     var lab = S.lab;
     clearPhase(lab, "1"); resetDiagram();
     var dc = $("diagramCard"); var hero = $("phase1"); if (dc && hero && dc.nextSibling !== hero) hero.parentNode.insertBefore(dc, hero);
+    var fc = $("flowCard"); if (fc && hero) hero.parentNode.insertBefore(fc, hero);
     $("pause").hidden = true; $("phase2").hidden = true; $("compare").hidden = true; $("ppshot").hidden = true;
     S.session = Object.assign(newSession(), { cache: S.session.cache });
     busy("1", true, runningMsg());
+    SIM.emit("phase:start", { phase: "attack", enabled: [] });
     var view = domView("attack");
     var pausedByLab = false;
     var origPause = view.pause;
-    view.pause = function (spec) { pausedByLab = true; busy("1", false, "Attack finished. Read the outcome, then press Proceed."); return origPause(spec); };
+    view.pause = function (spec) { pausedByLab = true; SIM.emit("phase:end", { phase: "attack", paused: true }); busy("1", false, "Attack finished. Read the outcome, then press Proceed."); return origPause(spec); };
     SIM.runPhase(lab, "attack", { view: view, session: S.session }).then(function (rec) {
+      SIM.emit("phase:end", { phase: "attack", rec: rec });
       if (!pausedByLab) {
         busy("1", false, "Attack finished. Read the outcome, then press Proceed.");
         showPause({ title: "The attack is over. Your move.", outcome: rec.results[rec.results.length - 1] || "", next: "Switch on defences one at a time and run the same attack again." });
@@ -471,7 +488,8 @@
   function proceed() {
     $("proceed").disabled = true;
     $("phase2").hidden = false;
-    var slot = $("diagramSlot"), dc = $("diagramCard");
+    var slot = $("diagramSlot"), dc = $("diagramCard"), fc = $("flowCard");
+    if (slot && fc) slot.appendChild(fc);
     if (slot && dc) slot.appendChild(dc);
     if (pauseResolve) { var r = pauseResolve; pauseResolve = null; r(); }
     var h2 = $("h2p"); if (h2) { h2.focus(); h2.scrollIntoView({ behavior: REDUCED ? "auto" : "smooth", block: "start" }); }
@@ -483,7 +501,9 @@
     var enabled = Array.prototype.map.call(document.querySelectorAll("#defences input:checked"), function (i) { return i.value; });
     clearPhase(lab, "2"); resetDiagram();
     busy("2", true, runningMsg());
+    SIM.emit("phase:start", { phase: "defend", enabled: enabled });
     SIM.runPhase(lab, "defend", { view: domView("defend"), session: S.session, enabled: enabled }).then(function (rec) {
+      SIM.emit("phase:end", { phase: "defend", rec: rec });
       busy("2", false, rec.error ? "The lab hit an error: " + rec.error : "Run " + S.session.defends.length + " finished. Change the defences and run again, or read the compare table.");
       renderCompare();
       renderPP();
@@ -535,7 +555,7 @@
   function renderPP() {
     var pp = S.lab.ppShot, box = $("ppshot");
     if (!pp) { box.hidden = true; return; }
-    box.innerHTML = '<span class="cam" aria-hidden="true">▣</span><b>Screenshot point for PP ' + esc(pp.question) + ".</b> " + esc(pp.what);
+    box.innerHTML = '<span class="cam" aria-hidden="true">▣</span><b>Take a screenshot for your notes.</b> ' + esc(pp.what);
     box.hidden = false;
     $("compare").classList.add("pp-frame");
   }

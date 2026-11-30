@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Usage: python3 scripts/reachability.py <nsg_rules.json> <flows_to_test.csv>
-Run from the lab folder. Evaluates Azure NSG inbound rules (fictional Tidewren VNet) for each test flow the way
-Azure does: the NSG on the destination subnet, lowest priority number first, first match wins, with Azure's default
-rules added (65000 AllowVnetInBound, 65001 AllowAzureLoadBalancerInBound, 65500 DenyAllInBound). Compares each
+Run from the lab folder. Evaluates cloud NSG inbound rules (fictional Tidewren VNet) for each test flow the way
+the platform does: the NSG on the destination subnet, lowest priority number first, first match wins, with the platform's default
+rules added (65000 AllowVnetInBound, 65001 AllowLoadBalancerInBound, 65500 DenyAllInBound). Compares each
 verdict with the segmentation policy's expected verdict. Ends with RESULT: SEGMENTED or RESULT: FLAT."""
 import csv, ipaddress, json, sys
 
 DEFAULTS = [
     {"name": "AllowVnetInBound (default)", "priority": 65000, "access": "Allow", "protocol": "*", "source": "VirtualNetwork", "destination": "VirtualNetwork", "destination_port": "*"},
-    {"name": "AllowAzureLoadBalancerInBound (default)", "priority": 65001, "access": "Allow", "protocol": "*", "source": "AzureLoadBalancer", "destination": "*", "destination_port": "*"},
+    {"name": "AllowLoadBalancerInBound (default)", "priority": 65001, "access": "Allow", "protocol": "*", "source": "LoadBalancer", "destination": "*", "destination_port": "*"},
     {"name": "DenyAllInBound (default)", "priority": 65500, "access": "Deny", "protocol": "*", "source": "*", "destination": "*", "destination_port": "*"},
 ]
 
@@ -21,7 +21,7 @@ def addr_match(spec, ip, vnet):
         return ip in vnet
     if spec == "Internet":
         return ip not in vnet
-    if spec == "AzureLoadBalancer":
+    if spec == "LoadBalancer":
         return False
     return any(ip in ipaddress.ip_network(s.strip(), strict=False) for s in spec.split(",") if s.strip())
 
@@ -54,7 +54,7 @@ def main():
         for r in n["rules"]:
             for spec in str(r.get("source", "*")).split(",") + str(r.get("destination", "*")).split(","):
                 spec = spec.strip()
-                if spec in ("*", "Any", "any", "VirtualNetwork", "Internet", "AzureLoadBalancer", ""):
+                if spec in ("*", "Any", "any", "VirtualNetwork", "Internet", "LoadBalancer", ""):
                     continue
                 try:
                     ipaddress.ip_network(spec, strict=False)

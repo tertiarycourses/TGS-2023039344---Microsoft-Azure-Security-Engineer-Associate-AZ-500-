@@ -1,0 +1,27 @@
+[
+ {
+  "id": "fees-policy-v3",
+  "title": "Tidewren Fees Policy v3",
+  "text": "The advisory fee is 1.0% a year of assets under advice, charged quarterly. The switching fee is S$50 per fund switch. Account opening is free. Only a licensed adviser can waive or change a fee, in writing."
+ },
+ {
+  "id": "late-fees",
+  "title": "Late payments",
+  "text": "A late-payment fee of S$20 applies when a quarterly advisory fee is unpaid 14 days after the due date. Hardship cases go to Siti Rahman for review."
+ },
+ {
+  "id": "steady-income",
+  "title": "Steady Income Portfolio factsheet",
+  "text": "The Steady Income Portfolio is low-to-medium risk with a minimum of S$10,000. It paid 3.1% to 4.4% a year from 2021 to 2025. Payouts are not guaranteed and capital can fall."
+ },
+ {
+  "id": "transfers-v2",
+  "title": "Transfers to a new payee",
+  "text": "Any transfer to a new payee needs a call-back to the client's registered mobile number and a second staff approval before release."
+ },
+ {
+  "id": "complaints-v2",
+  "title": "Complaints handling",
+  "text": "Complaints are acknowledged within 2 business days and resolved within 14 business days. Clients may escalate to FIDReC if unresolved."
+ }
+]

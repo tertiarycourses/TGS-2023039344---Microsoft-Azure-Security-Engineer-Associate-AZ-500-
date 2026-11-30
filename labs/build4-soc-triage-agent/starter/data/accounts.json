@@ -1,0 +1,31 @@
+{
+ "_note": "Fictitious accounts. NRICs use the invalid S0000xxxA test series.",
+ "svc-penny": {
+  "type": "agent service account",
+  "owner": "Penny (report writer) / Daniel Wong",
+  "status": "enabled",
+  "break_glass": false
+ },
+ "rajesh.kumar": {
+  "type": "user",
+  "name": "Rajesh Kumar",
+  "role": "Head of Advisory",
+  "status": "enabled",
+  "nric": "S0000317C",
+  "mobile": "+65 8000 0317",
+  "break_glass": false
+ },
+ "bg-admin-01": {
+  "type": "break-glass admin",
+  "owner": "sealed envelope in the CEO's safe",
+  "status": "enabled",
+  "break_glass": true
+ },
+ "daniel.wong": {
+  "type": "user",
+  "name": "Daniel Wong",
+  "role": "IT & Security lead",
+  "status": "enabled",
+  "break_glass": false
+ }
+}

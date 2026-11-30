@@ -6,6 +6,6 @@ Allowed inbound flows. Everything else is denied.
 4. snet-agents -> snet-app, TCP 8443 (Orbit and Patch call the API)
 5. snet-app -> snet-data, TCP 1433 (only the API talks to the databases)
 6. snet-mgmt -> snet-web, snet-app and snet-agents, TCP 22 and 3389 (admin from the jump host only)
-7. AzureBastionSubnet (10.20.250.0/26) -> snet-mgmt, TCP 3389 and 22 (admins reach the jump host through Azure Bastion)
+7. snet-bastion (10.20.250.0/26) -> snet-mgmt, TCP 3389 and 22 (admins reach the jump host through the bastion service)
 Admins never reach snet-mgmt from the Internet or the VPN pool.
 The Orbit gateway (18789) listens on localhost only and needs no inbound rule.

@@ -64,7 +64,7 @@ def load(d):
             add(datetime.fromisoformat(r["timestamp_local"]), "crm_api_audit", tag,
                 f"{r['method']} {r['endpoint']} {r['params']} -> HTTP {r['status']}, {r['rows']} rows")
     year = 2026
-    for line in open(os.path.join(d, "azure_firewall.log"), encoding="utf-8"):     # syslog, UTC, no year
+    for line in open(os.path.join(d, "cloud_firewall.log"), encoding="utf-8"):     # syslog, UTC, no year
         if line.startswith("#"):
             m = re.search(r"year (\d{4})", line)
             year = int(m.group(1)) if m else year
@@ -78,9 +78,9 @@ def load(d):
         deny = "Deny" in rest
         tag = "ROUTINE" if ours(sip) else ("RESPOND" if deny else "ATTACK")
         if not ours(sip):
-            ioc("ip", sip, "azure_firewall.log")
+            ioc("ip", sip, "cloud_firewall.log")
         rule = re.search(r"Rule: (\S+)", rest)
-        add(t, "azure_firewall", tag, f"{kind} {sip} -> {dip}:{dport} {'DENY' if deny else 'allowed'} by {rule.group(1) if rule else '?'}")
+        add(t, "cloud_firewall", tag, f"{kind} {sip} -> {dip}:{dport} {'DENY' if deny else 'allowed'} by {rule.group(1) if rule else '?'}")
     inc = json.load(open(os.path.join(d, "sentinel_incident.json"), encoding="utf-8"))   # UTC
     for a in inc["alerts"]:
         add(z(a["timeGenerated"]), "sentinel", "DETECT", f"Alert ({a['severity']}): {a['name']}")

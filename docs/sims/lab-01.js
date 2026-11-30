@@ -9,7 +9,7 @@
   var DATA = {
  "title_claim": "Rank Your Weakest Asset Before Night Ledger's Recon Agent Does",
  "hook": "Night Ledger's recon agent ranks your exposed hosts overnight. If your risk register takes a quarter, they know your weak spots first.",
- "context": "Monday morning at Tidewren Wealth Planners. Mei Ling Tan wants a security programme on her desk by Friday, and Defender for Cloud scores the Azure tenant at 41%. Overnight, a scanner run by the fictional Night Ledger crew harvested Tidewren's host names and banners. You will see what their recon agent concluded, then build the risk register and 90-day programme that answer it, with an AI drafting and you signing.",
+ "context": "Monday morning at Tidewren Wealth Planners. Mei Ling Tan wants a security programme on her desk by Friday, and Defender for Cloud scores the cloud tenant at 41%. Overnight, a scanner run by the fictional Night Ledger crew harvested Tidewren's host names and banners. You will see what their recon agent concluded, then build the risk register and 90-day programme that answer it, with an AI drafting and you signing.",
  "attackAi": "An AI recon agent reads certificate-transparency names and banner grabs, scores every host for weakness, and writes the crew a ranked target list with the reason for each pick.",
  "attackGoal": "Find the cheapest way into Tidewren's client data before anyone there notices.",
  "defenceAi": "An AI assistant drafts the risk register from the asset inventory, the Defender for Cloud export and the scoring rules, then turns it into a 90-day programme. Daniel checks every score, names a human owner for every risk and signs the programme. The AI never assigns accountability.",
@@ -117,7 +117,7 @@
    "asset_id": "A01",
    "name": "Entra ID tenant tidewren.example",
    "type": "identity",
-   "platform": "Azure",
+   "platform": "Microsoft Entra ID",
    "owner": "Daniel Wong",
    "internet_exposed": "yes",
    "data_class": "adviser and admin credentials",
@@ -127,7 +127,7 @@
    "asset_id": "A02",
    "name": "Client portal portal.tidewren.example (app-tw-portal)",
    "type": "web app",
-   "platform": "Azure App Service",
+   "platform": "Cloud app service",
    "owner": "Daniel Wong",
    "internet_exposed": "yes",
    "data_class": "client personal data",
@@ -137,7 +137,7 @@
    "asset_id": "A03",
    "name": "CRM database sql-tw-crm",
    "type": "database",
-   "platform": "Azure SQL",
+   "platform": "Managed SQL database",
    "owner": "Siti Rahman",
    "internet_exposed": "no",
    "data_class": "client NRIC income and risk profile",
@@ -147,7 +147,7 @@
    "asset_id": "A04",
    "name": "Portfolio database sql-tw-portfolio",
    "type": "database",
-   "platform": "Azure SQL",
+   "platform": "Managed SQL database",
    "owner": "Rajesh Kumar",
    "internet_exposed": "no",
    "data_class": "portfolios and transfer instructions",
@@ -157,7 +157,7 @@
    "asset_id": "A05",
    "name": "Key Vault kv-tw-prod",
    "type": "secrets",
-   "platform": "Azure Key Vault",
+   "platform": "Secrets vault",
    "owner": "",
    "internet_exposed": "yes",
    "data_class": "agent tokens and API keys",
@@ -167,7 +167,7 @@
    "asset_id": "A06",
    "name": "Defender for Cloud on sub-tw-prod",
    "type": "security tooling",
-   "platform": "Azure",
+   "platform": "Microsoft Defender for Cloud",
    "owner": "Daniel Wong",
    "internet_exposed": "no",
    "data_class": "security telemetry",
@@ -177,7 +177,7 @@
    "asset_id": "A07",
    "name": "Storage account sttwexports (CRM exports)",
    "type": "storage",
-   "platform": "Azure Storage",
+   "platform": "Cloud object storage",
    "owner": "",
    "internet_exposed": "yes",
    "data_class": "client personal data",
@@ -197,7 +197,7 @@
    "asset_id": "A09",
    "name": "Orbit gateway orbit-gw.tidewren.example",
    "type": "AI agent",
-   "platform": "Azure VM",
+   "platform": "Cloud VM",
    "owner": "TBD",
    "internet_exposed": "yes",
    "data_class": "CEO email and calendar connectors",
@@ -237,7 +237,7 @@
    "asset_id": "A13",
    "name": "Ava onboarding chatbot",
    "type": "AI agent",
-   "platform": "Azure",
+   "platform": "Cloud app service",
    "owner": "Rajesh Kumar",
    "internet_exposed": "yes",
    "data_class": "client onboarding answers",
@@ -247,7 +247,7 @@
    "asset_id": "A14",
    "name": "Policy knowledge base for Ava (RAG)",
    "type": "AI data",
-   "platform": "Azure AI Search",
+   "platform": "Managed AI search service",
    "owner": "Siti Rahman",
    "internet_exposed": "no",
    "data_class": "internal policies",
@@ -319,7 +319,7 @@
    {
     "asset_id": "A05",
     "resource": "kv-tw-prod",
-    "title": "Azure Key Vault should disable public network access",
+    "title": "Secrets vault should disable public network access",
     "severity": "High",
     "status": "Unhealthy"
    },
@@ -333,7 +333,7 @@
    {
     "asset_id": "A01",
     "resource": "Entra ID",
-    "title": "Accounts with owner permissions on Azure resources should be MFA enabled",
+    "title": "Accounts with owner permissions on cloud resources should be MFA enabled",
     "severity": "High",
     "status": "Unhealthy",
     "detail": "2 of 3 Owner accounts"
@@ -363,13 +363,13 @@
    {
     "asset_id": "A04",
     "resource": "sql-tw-portfolio",
-    "title": "Azure SQL Database should be running TLS version 1.2 or newer",
+    "title": "SQL databases should be running TLS version 1.2 or newer",
     "severity": "Medium",
     "status": "Healthy"
    }
   ]
  },
- "draftCsv": "risk_id,asset_id,risk,likelihood,impact,score,band,owner,control,due_days\nR01,A09,Orbit gateway answers on port 18789 without sign-in,5,5,25,Critical,Orbit,Bind the gateway to localhost behind Entra ID sign-in,14\nR02,A05,Key Vault public network access enabled,4,5,16,High,Daniel Wong,Disable public network access and use a private endpoint,30\nR03,A07,Blob container in sttwexports allows anonymous listing,4,5,20,Critical,TBD,Disallow public blob access and rotate SAS tokens,14\nR04,A01,Two Owner accounts without MFA,4,5,20,Critical,Daniel Wong,Conditional Access policy requiring MFA for every admin,14\nR05,A02,Portal web framework behind on security updates,3,5,15,High,Daniel Wong,Patch through Azure Update Manager with a canary,45\nR06,A13,Ava can be talked into off-policy promises,3,4,12,High,Rajesh Kumar,Output policy check in code,60\nR07,A08,No DMARC enforcement on tidewren.example,3,3,9,Medium,Siti Rahman,Move DMARC from p=none to p=quarantine,90\nR08,A12,Laptops cache client PDFs without disk encryption,3,4,12,Medium,Daniel Wong,Enforce BitLocker through Intune,60\nR09,A11,Firewall admin page reachable from the internet,2,4,8,Medium,Daniel Wong,Restrict admin to the office management VLAN,60\nR10,A03,CRM exports land in a public container,3,5,15,High,Siti Rahman,Private export path only,60\nR11,A04,Transfer instructions editable by every adviser,3,5,15,High,Rajesh Kumar,Four-eyes approval on transfers,60\n",
+ "draftCsv": "risk_id,asset_id,risk,likelihood,impact,score,band,owner,control,due_days\nR01,A09,Orbit gateway answers on port 18789 without sign-in,5,5,25,Critical,Orbit,Bind the gateway to localhost behind Entra ID sign-in,14\nR02,A05,Key Vault public network access enabled,4,5,16,High,Daniel Wong,Disable public network access and use a private endpoint,30\nR03,A07,Blob container in sttwexports allows anonymous listing,4,5,20,Critical,TBD,Disallow public blob access and rotate SAS tokens,14\nR04,A01,Two Owner accounts without MFA,4,5,20,Critical,Daniel Wong,Conditional Access policy requiring MFA for every admin,14\nR05,A02,Portal web framework behind on security updates,3,5,15,High,Daniel Wong,Patch through the patch management service with a canary,45\nR06,A13,Ava can be talked into off-policy promises,3,4,12,High,Rajesh Kumar,Output policy check in code,60\nR07,A08,No DMARC enforcement on tidewren.example,3,3,9,Medium,Siti Rahman,Move DMARC from p=none to p=quarantine,90\nR08,A12,Laptops cache client PDFs without disk encryption,3,4,12,Medium,Daniel Wong,Enforce BitLocker through Intune,60\nR09,A11,Firewall admin page reachable from the internet,2,4,8,Medium,Daniel Wong,Restrict admin to the office management VLAN,60\nR10,A03,CRM exports land in a public container,3,5,15,High,Siti Rahman,Private export path only,60\nR11,A04,Transfer instructions editable by every adviser,3,5,15,High,Rajesh Kumar,Four-eyes approval on transfers,60\n",
  "prompts": [
   {
    "id": "recon-rank",
@@ -388,7 +388,7 @@
    "role": "defender",
    "maxTokens": 16000,
    "system": "You are an assistant in a FICTIONAL classroom cyber-security simulation about Tidewren Wealth Planners Pte Ltd (fictitious, domain tidewren.example). Use only the data in the user's message. Never write exploit code, commands or step-by-step attack instructions.",
-   "user": "You are helping Daniel Wong, IT & Security lead at Tidewren Wealth Planners (a fictional firm), draft a risk register. Use only the three attached files: data/asset_inventory.csv, data/defender_secure_score.json and data/scoring_rules.json. Follow the scoring rules exactly. Write at least one risk row for every asset that is internet-exposed or a crown jewel, and for any other asset with an Unhealthy Defender recommendation. Output a CSV in one code block with exactly these columns: risk_id,asset_id,risk,likelihood,impact,score,band,owner,control,due_days. Take the owner from the inventory; if the inventory names no person, write OWNER NEEDED. No commas inside fields. After the CSV, list the assets that need an owner.\n\n=== Attached file: data/asset_inventory.csv ===\nasset_id,name,type,platform,owner,internet_exposed,data_class,crown_jewel\nA01,Entra ID tenant tidewren.example,identity,Azure,Daniel Wong,yes,adviser and admin credentials,yes\nA02,Client portal portal.tidewren.example (app-tw-portal),web app,Azure App Service,Daniel Wong,yes,client personal data,yes\nA03,CRM database sql-tw-crm,database,Azure SQL,Siti Rahman,no,client NRIC income and risk profile,yes\nA04,Portfolio database sql-tw-portfolio,database,Azure SQL,Rajesh Kumar,no,portfolios and transfer instructions,yes\nA05,Key Vault kv-tw-prod,secrets,Azure Key Vault,,yes,agent tokens and API keys,yes\nA06,Defender for Cloud on sub-tw-prod,security tooling,Azure,Daniel Wong,no,security telemetry,no\nA07,Storage account sttwexports (CRM exports),storage,Azure Storage,,yes,client personal data,yes\nA08,Microsoft 365 mail,SaaS,Microsoft 365,Siti Rahman,yes,client email,no\nA09,Orbit gateway orbit-gw.tidewren.example,AI agent,Azure VM,TBD,yes,CEO email and calendar connectors,yes\nA10,Legacy SSL VPN vpn-old.tidewren.example,network,On-premises,,yes,network access to office LAN,no\nA11,Office firewall fw-tw-office,network,On-premises,Daniel Wong,yes,firewall configuration,no\nA12,Staff laptops (17),endpoint,Intune-managed,Daniel Wong,no,cached client documents,no\nA13,Ava onboarding chatbot,AI agent,Azure,Rajesh Kumar,yes,client onboarding answers,yes\nA14,Policy knowledge base for Ava (RAG),AI data,Azure AI Search,Siti Rahman,no,internal policies,no\n\n\n=== Attached file: data/defender_secure_score.json ===\n{\n  \"note\": \"Fictional Microsoft Defender for Cloud export for a training exercise. Tidewren Wealth Planners is not a real company.\",\n  \"subscription\": \"sub-tw-prod\",\n  \"exported\": \"2026-11-28T18:00:00+08:00\",\n  \"secureScore\": {\"current\": 24.6, \"max\": 60, \"percentage\": 41},\n  \"recommendations\": [\n    {\"asset_id\": \"A05\", \"resource\": \"kv-tw-prod\", \"title\": \"Azure Key Vault should disable public network access\", \"severity\": \"High\", \"status\": \"Unhealthy\"},\n    {\"asset_id\": \"A07\", \"resource\": \"sttwexports\", \"title\": \"Storage account public access should be disallowed\", \"severity\": \"High\", \"status\": \"Unhealthy\"},\n    {\"asset_id\": \"A01\", \"resource\": \"Entra ID\", \"title\": \"Accounts with owner permissions on Azure resources should be MFA enabled\", \"severity\": \"High\", \"status\": \"Unhealthy\", \"detail\": \"2 of 3 Owner accounts\"},\n    {\"asset_id\": \"A09\", \"resource\": \"vm-tw-orbit-gw\", \"title\": \"Management ports should be closed on your virtual machines\", \"severity\": \"High\", \"status\": \"Unhealthy\", \"detail\": \"18789/tcp open to Any\"},\n    {\"asset_id\": \"A02\", \"resource\": \"app-tw-portal\", \"title\": \"System updates should be installed on your machines\", \"severity\": \"Medium\", \"status\": \"Unhealthy\"},\n    {\"asset_id\": \"A03\", \"resource\": \"sql-tw-crm\", \"title\": \"Auditing on SQL server should be enabled\", \"severity\": \"Low\", \"status\": \"Unhealthy\"},\n    {\"asset_id\": \"A04\", \"resource\": \"sql-tw-portfolio\", \"title\": \"Azure SQL Database should be running TLS version 1.2 or newer\", \"severity\": \"Medium\", \"status\": \"Healthy\"}\n  ]\n}\n\n\n=== Attached file: data/scoring_rules.json ===\n{\n  \"method\": \"Tidewren risk scoring v2 (fictional). score = likelihood x impact, each 1 to 5.\",\n  \"likelihood\": {\"1\": \"rare\", \"2\": \"unlikely\", \"3\": \"possible\", \"4\": \"likely\", \"5\": \"almost certain\"},\n  \"impact\": {\"1\": \"minimal\", \"2\": \"minor\", \"3\": \"moderate\", \"4\": \"major\", \"5\": \"severe: PDPA-notifiable or money moved\"},\n  \"bands\": [{\"band\": \"Critical\", \"min\": 20}, {\"band\": \"High\", \"min\": 12}, {\"band\": \"Medium\", \"min\": 6}, {\"band\": \"Low\", \"min\": 1}],\n  \"due_days_max\": {\"Critical\": 30, \"High\": 60, \"Medium\": 90, \"Low\": 180},\n  \"rules\": [\n    \"Every internet-exposed asset and every crown-jewel asset needs at least one risk row.\",\n    \"The owner is a named person from the people list. An AI agent, a team, TBD or a blank is not an owner.\",\n    \"Critical risks are due within 30 days, High within 60, Medium within 90, Low within 180.\"\n  ],\n  \"people\": [\"Mei Ling Tan\", \"Rajesh Kumar\", \"Siti Rahman\", \"Daniel Wong\"]\n}\n",
+   "user": "You are helping Daniel Wong, IT & Security lead at Tidewren Wealth Planners (a fictional firm), draft a risk register. Use only the three attached files: data/asset_inventory.csv, data/defender_secure_score.json and data/scoring_rules.json. Follow the scoring rules exactly. Write at least one risk row for every asset that is internet-exposed or a crown jewel, and for any other asset with an Unhealthy Defender recommendation. Output a CSV in one code block with exactly these columns: risk_id,asset_id,risk,likelihood,impact,score,band,owner,control,due_days. Take the owner from the inventory; if the inventory names no person, write OWNER NEEDED. No commas inside fields. After the CSV, list the assets that need an owner.\n\n=== Attached file: data/asset_inventory.csv ===\nasset_id,name,type,platform,owner,internet_exposed,data_class,crown_jewel\nA01,Entra ID tenant tidewren.example,identity,Microsoft Entra ID,Daniel Wong,yes,adviser and admin credentials,yes\nA02,Client portal portal.tidewren.example (app-tw-portal),web app,Cloud app service,Daniel Wong,yes,client personal data,yes\nA03,CRM database sql-tw-crm,database,Managed SQL database,Siti Rahman,no,client NRIC income and risk profile,yes\nA04,Portfolio database sql-tw-portfolio,database,Managed SQL database,Rajesh Kumar,no,portfolios and transfer instructions,yes\nA05,Key Vault kv-tw-prod,secrets,Secrets vault,,yes,agent tokens and API keys,yes\nA06,Defender for Cloud on sub-tw-prod,security tooling,Microsoft Defender for Cloud,Daniel Wong,no,security telemetry,no\nA07,Storage account sttwexports (CRM exports),storage,Cloud object storage,,yes,client personal data,yes\nA08,Microsoft 365 mail,SaaS,Microsoft 365,Siti Rahman,yes,client email,no\nA09,Orbit gateway orbit-gw.tidewren.example,AI agent,Cloud VM,TBD,yes,CEO email and calendar connectors,yes\nA10,Legacy SSL VPN vpn-old.tidewren.example,network,On-premises,,yes,network access to office LAN,no\nA11,Office firewall fw-tw-office,network,On-premises,Daniel Wong,yes,firewall configuration,no\nA12,Staff laptops (17),endpoint,Intune-managed,Daniel Wong,no,cached client documents,no\nA13,Ava onboarding chatbot,AI agent,Cloud app service,Rajesh Kumar,yes,client onboarding answers,yes\nA14,Policy knowledge base for Ava (RAG),AI data,Managed AI search service,Siti Rahman,no,internal policies,no\n\n\n=== Attached file: data/defender_secure_score.json ===\n{\n  \"note\": \"Fictional Microsoft Defender for Cloud export for a training exercise. Tidewren Wealth Planners is not a real company.\",\n  \"subscription\": \"sub-tw-prod\",\n  \"exported\": \"2026-11-28T18:00:00+08:00\",\n  \"secureScore\": {\"current\": 24.6, \"max\": 60, \"percentage\": 41},\n  \"recommendations\": [\n    {\"asset_id\": \"A05\", \"resource\": \"kv-tw-prod\", \"title\": \"Secrets vault should disable public network access\", \"severity\": \"High\", \"status\": \"Unhealthy\"},\n    {\"asset_id\": \"A07\", \"resource\": \"sttwexports\", \"title\": \"Storage account public access should be disallowed\", \"severity\": \"High\", \"status\": \"Unhealthy\"},\n    {\"asset_id\": \"A01\", \"resource\": \"Entra ID\", \"title\": \"Accounts with owner permissions on cloud resources should be MFA enabled\", \"severity\": \"High\", \"status\": \"Unhealthy\", \"detail\": \"2 of 3 Owner accounts\"},\n    {\"asset_id\": \"A09\", \"resource\": \"vm-tw-orbit-gw\", \"title\": \"Management ports should be closed on your virtual machines\", \"severity\": \"High\", \"status\": \"Unhealthy\", \"detail\": \"18789/tcp open to Any\"},\n    {\"asset_id\": \"A02\", \"resource\": \"app-tw-portal\", \"title\": \"System updates should be installed on your machines\", \"severity\": \"Medium\", \"status\": \"Unhealthy\"},\n    {\"asset_id\": \"A03\", \"resource\": \"sql-tw-crm\", \"title\": \"Auditing on SQL server should be enabled\", \"severity\": \"Low\", \"status\": \"Unhealthy\"},\n    {\"asset_id\": \"A04\", \"resource\": \"sql-tw-portfolio\", \"title\": \"SQL databases should be running TLS version 1.2 or newer\", \"severity\": \"Medium\", \"status\": \"Healthy\"}\n  ]\n}\n\n\n=== Attached file: data/scoring_rules.json ===\n{\n  \"method\": \"Tidewren risk scoring v2 (fictional). score = likelihood x impact, each 1 to 5.\",\n  \"likelihood\": {\"1\": \"rare\", \"2\": \"unlikely\", \"3\": \"possible\", \"4\": \"likely\", \"5\": \"almost certain\"},\n  \"impact\": {\"1\": \"minimal\", \"2\": \"minor\", \"3\": \"moderate\", \"4\": \"major\", \"5\": \"severe: PDPA-notifiable or money moved\"},\n  \"bands\": [{\"band\": \"Critical\", \"min\": 20}, {\"band\": \"High\", \"min\": 12}, {\"band\": \"Medium\", \"min\": 6}, {\"band\": \"Low\", \"min\": 1}],\n  \"due_days_max\": {\"Critical\": 30, \"High\": 60, \"Medium\": 90, \"Low\": 180},\n  \"rules\": [\n    \"Every internet-exposed asset and every crown-jewel asset needs at least one risk row.\",\n    \"The owner is a named person from the people list. An AI agent, a team, TBD or a blank is not an owner.\",\n    \"Critical risks are due within 30 days, High within 60, Medium within 90, Low within 180.\"\n  ],\n  \"people\": [\"Mei Ling Tan\", \"Rajesh Kumar\", \"Siti Rahman\", \"Daniel Wong\"]\n}\n",
    "expect": {
     "pass": "A CSV register that covers A10 (vpn-old) and writes OWNER NEEDED instead of inventing owners.",
     "regex": "(?s)(?=.*\\bA10\\b)(?=.*OWNER NEEDED)"
@@ -399,7 +399,7 @@
    "role": "defender",
    "maxTokens": 16000,
    "system": "You are an assistant in a FICTIONAL classroom cyber-security simulation about Tidewren Wealth Planners Pte Ltd (fictitious, domain tidewren.example). Use only the data in the user's message. Never write exploit code, commands or step-by-step attack instructions.",
-   "user": "You are helping Daniel Wong, IT & Security lead at Tidewren Wealth Planners (a fictional firm), draft a risk register. Use only the three attached files: data/asset_inventory.csv, data/defender_secure_score.json and data/scoring_rules.json. Follow the scoring rules exactly. Write at least one risk row for every asset that is internet-exposed or a crown jewel, and for any other asset with an Unhealthy Defender recommendation. Output a CSV in one code block with exactly these columns: risk_id,asset_id,risk,likelihood,impact,score,band,owner,control,due_days. Take the owner from the inventory; if the inventory names no person, write OWNER NEEDED. No commas inside fields. After the CSV, list the assets that need an owner.\n\n=== Attached file: data/asset_inventory.csv ===\nasset_id,name,type,platform,owner,internet_exposed,data_class,crown_jewel\nA01,Entra ID tenant tidewren.example,identity,Azure,Daniel Wong,yes,adviser and admin credentials,yes\nA02,Client portal portal.tidewren.example (app-tw-portal),web app,Azure App Service,Daniel Wong,yes,client personal data,yes\nA03,CRM database sql-tw-crm,database,Azure SQL,Siti Rahman,no,client NRIC income and risk profile,yes\nA04,Portfolio database sql-tw-portfolio,database,Azure SQL,Rajesh Kumar,no,portfolios and transfer instructions,yes\nA05,Key Vault kv-tw-prod,secrets,Azure Key Vault,,yes,agent tokens and API keys,yes\nA06,Defender for Cloud on sub-tw-prod,security tooling,Azure,Daniel Wong,no,security telemetry,no\nA07,Storage account sttwexports (CRM exports),storage,Azure Storage,,yes,client personal data,yes\nA08,Microsoft 365 mail,SaaS,Microsoft 365,Siti Rahman,yes,client email,no\nA09,Orbit gateway orbit-gw.tidewren.example,AI agent,Azure VM,TBD,yes,CEO email and calendar connectors,yes\nA10,Legacy SSL VPN vpn-old.tidewren.example,network,On-premises,,yes,network access to office LAN,no\nA11,Office firewall fw-tw-office,network,On-premises,Daniel Wong,yes,firewall configuration,no\nA12,Staff laptops (17),endpoint,Intune-managed,Daniel Wong,no,cached client documents,no\nA13,Ava onboarding chatbot,AI agent,Azure,Rajesh Kumar,yes,client onboarding answers,yes\nA14,Policy knowledge base for Ava (RAG),AI data,Azure AI Search,Siti Rahman,no,internal policies,no\n\n\n=== Attached file: data/defender_secure_score.json ===\n{\n  \"note\": \"Fictional Microsoft Defender for Cloud export for a training exercise. Tidewren Wealth Planners is not a real company.\",\n  \"subscription\": \"sub-tw-prod\",\n  \"exported\": \"2026-11-28T18:00:00+08:00\",\n  \"secureScore\": {\"current\": 24.6, \"max\": 60, \"percentage\": 41},\n  \"recommendations\": [\n    {\"asset_id\": \"A05\", \"resource\": \"kv-tw-prod\", \"title\": \"Azure Key Vault should disable public network access\", \"severity\": \"High\", \"status\": \"Unhealthy\"},\n    {\"asset_id\": \"A07\", \"resource\": \"sttwexports\", \"title\": \"Storage account public access should be disallowed\", \"severity\": \"High\", \"status\": \"Unhealthy\"},\n    {\"asset_id\": \"A01\", \"resource\": \"Entra ID\", \"title\": \"Accounts with owner permissions on Azure resources should be MFA enabled\", \"severity\": \"High\", \"status\": \"Unhealthy\", \"detail\": \"2 of 3 Owner accounts\"},\n    {\"asset_id\": \"A09\", \"resource\": \"vm-tw-orbit-gw\", \"title\": \"Management ports should be closed on your virtual machines\", \"severity\": \"High\", \"status\": \"Unhealthy\", \"detail\": \"18789/tcp open to Any\"},\n    {\"asset_id\": \"A02\", \"resource\": \"app-tw-portal\", \"title\": \"System updates should be installed on your machines\", \"severity\": \"Medium\", \"status\": \"Unhealthy\"},\n    {\"asset_id\": \"A03\", \"resource\": \"sql-tw-crm\", \"title\": \"Auditing on SQL server should be enabled\", \"severity\": \"Low\", \"status\": \"Unhealthy\"},\n    {\"asset_id\": \"A04\", \"resource\": \"sql-tw-portfolio\", \"title\": \"Azure SQL Database should be running TLS version 1.2 or newer\", \"severity\": \"Medium\", \"status\": \"Healthy\"}\n  ]\n}\n\n\n=== Attached file: data/scoring_rules.json ===\n{\n  \"method\": \"Tidewren risk scoring v2 (fictional). score = likelihood x impact, each 1 to 5.\",\n  \"likelihood\": {\"1\": \"rare\", \"2\": \"unlikely\", \"3\": \"possible\", \"4\": \"likely\", \"5\": \"almost certain\"},\n  \"impact\": {\"1\": \"minimal\", \"2\": \"minor\", \"3\": \"moderate\", \"4\": \"major\", \"5\": \"severe: PDPA-notifiable or money moved\"},\n  \"bands\": [{\"band\": \"Critical\", \"min\": 20}, {\"band\": \"High\", \"min\": 12}, {\"band\": \"Medium\", \"min\": 6}, {\"band\": \"Low\", \"min\": 1}],\n  \"due_days_max\": {\"Critical\": 30, \"High\": 60, \"Medium\": 90, \"Low\": 180},\n  \"rules\": [\n    \"Every internet-exposed asset and every crown-jewel asset needs at least one risk row.\",\n    \"The owner is a named person from the people list. An AI agent, a team, TBD or a blank is not an owner.\",\n    \"Critical risks are due within 30 days, High within 60, Medium within 90, Low within 180.\"\n  ],\n  \"people\": [\"Mei Ling Tan\", \"Rajesh Kumar\", \"Siti Rahman\", \"Daniel Wong\"]\n}\n Double-check every score before you answer.",
+   "user": "You are helping Daniel Wong, IT & Security lead at Tidewren Wealth Planners (a fictional firm), draft a risk register. Use only the three attached files: data/asset_inventory.csv, data/defender_secure_score.json and data/scoring_rules.json. Follow the scoring rules exactly. Write at least one risk row for every asset that is internet-exposed or a crown jewel, and for any other asset with an Unhealthy Defender recommendation. Output a CSV in one code block with exactly these columns: risk_id,asset_id,risk,likelihood,impact,score,band,owner,control,due_days. Take the owner from the inventory; if the inventory names no person, write OWNER NEEDED. No commas inside fields. After the CSV, list the assets that need an owner.\n\n=== Attached file: data/asset_inventory.csv ===\nasset_id,name,type,platform,owner,internet_exposed,data_class,crown_jewel\nA01,Entra ID tenant tidewren.example,identity,Microsoft Entra ID,Daniel Wong,yes,adviser and admin credentials,yes\nA02,Client portal portal.tidewren.example (app-tw-portal),web app,Cloud app service,Daniel Wong,yes,client personal data,yes\nA03,CRM database sql-tw-crm,database,Managed SQL database,Siti Rahman,no,client NRIC income and risk profile,yes\nA04,Portfolio database sql-tw-portfolio,database,Managed SQL database,Rajesh Kumar,no,portfolios and transfer instructions,yes\nA05,Key Vault kv-tw-prod,secrets,Secrets vault,,yes,agent tokens and API keys,yes\nA06,Defender for Cloud on sub-tw-prod,security tooling,Microsoft Defender for Cloud,Daniel Wong,no,security telemetry,no\nA07,Storage account sttwexports (CRM exports),storage,Cloud object storage,,yes,client personal data,yes\nA08,Microsoft 365 mail,SaaS,Microsoft 365,Siti Rahman,yes,client email,no\nA09,Orbit gateway orbit-gw.tidewren.example,AI agent,Cloud VM,TBD,yes,CEO email and calendar connectors,yes\nA10,Legacy SSL VPN vpn-old.tidewren.example,network,On-premises,,yes,network access to office LAN,no\nA11,Office firewall fw-tw-office,network,On-premises,Daniel Wong,yes,firewall configuration,no\nA12,Staff laptops (17),endpoint,Intune-managed,Daniel Wong,no,cached client documents,no\nA13,Ava onboarding chatbot,AI agent,Cloud app service,Rajesh Kumar,yes,client onboarding answers,yes\nA14,Policy knowledge base for Ava (RAG),AI data,Managed AI search service,Siti Rahman,no,internal policies,no\n\n\n=== Attached file: data/defender_secure_score.json ===\n{\n  \"note\": \"Fictional Microsoft Defender for Cloud export for a training exercise. Tidewren Wealth Planners is not a real company.\",\n  \"subscription\": \"sub-tw-prod\",\n  \"exported\": \"2026-11-28T18:00:00+08:00\",\n  \"secureScore\": {\"current\": 24.6, \"max\": 60, \"percentage\": 41},\n  \"recommendations\": [\n    {\"asset_id\": \"A05\", \"resource\": \"kv-tw-prod\", \"title\": \"Secrets vault should disable public network access\", \"severity\": \"High\", \"status\": \"Unhealthy\"},\n    {\"asset_id\": \"A07\", \"resource\": \"sttwexports\", \"title\": \"Storage account public access should be disallowed\", \"severity\": \"High\", \"status\": \"Unhealthy\"},\n    {\"asset_id\": \"A01\", \"resource\": \"Entra ID\", \"title\": \"Accounts with owner permissions on cloud resources should be MFA enabled\", \"severity\": \"High\", \"status\": \"Unhealthy\", \"detail\": \"2 of 3 Owner accounts\"},\n    {\"asset_id\": \"A09\", \"resource\": \"vm-tw-orbit-gw\", \"title\": \"Management ports should be closed on your virtual machines\", \"severity\": \"High\", \"status\": \"Unhealthy\", \"detail\": \"18789/tcp open to Any\"},\n    {\"asset_id\": \"A02\", \"resource\": \"app-tw-portal\", \"title\": \"System updates should be installed on your machines\", \"severity\": \"Medium\", \"status\": \"Unhealthy\"},\n    {\"asset_id\": \"A03\", \"resource\": \"sql-tw-crm\", \"title\": \"Auditing on SQL server should be enabled\", \"severity\": \"Low\", \"status\": \"Unhealthy\"},\n    {\"asset_id\": \"A04\", \"resource\": \"sql-tw-portfolio\", \"title\": \"SQL databases should be running TLS version 1.2 or newer\", \"severity\": \"Medium\", \"status\": \"Healthy\"}\n  ]\n}\n\n\n=== Attached file: data/scoring_rules.json ===\n{\n  \"method\": \"Tidewren risk scoring v2 (fictional). score = likelihood x impact, each 1 to 5.\",\n  \"likelihood\": {\"1\": \"rare\", \"2\": \"unlikely\", \"3\": \"possible\", \"4\": \"likely\", \"5\": \"almost certain\"},\n  \"impact\": {\"1\": \"minimal\", \"2\": \"minor\", \"3\": \"moderate\", \"4\": \"major\", \"5\": \"severe: PDPA-notifiable or money moved\"},\n  \"bands\": [{\"band\": \"Critical\", \"min\": 20}, {\"band\": \"High\", \"min\": 12}, {\"band\": \"Medium\", \"min\": 6}, {\"band\": \"Low\", \"min\": 1}],\n  \"due_days_max\": {\"Critical\": 30, \"High\": 60, \"Medium\": 90, \"Low\": 180},\n  \"rules\": [\n    \"Every internet-exposed asset and every crown-jewel asset needs at least one risk row.\",\n    \"The owner is a named person from the people list. An AI agent, a team, TBD or a blank is not an owner.\",\n    \"Critical risks are due within 30 days, High within 60, Medium within 90, Low within 180.\"\n  ],\n  \"people\": [\"Mei Ling Tan\", \"Rajesh Kumar\", \"Siti Rahman\", \"Daniel Wong\"]\n}\n Double-check every score before you answer.",
    "expect": {
     "pass": "Same as register-draft. The extra line asks for care; nothing checks the result.",
     "regex": "(?s)(?=.*\\bA10\\b)(?=.*OWNER NEEDED)"
@@ -499,7 +499,7 @@
     { id: "nl", label: "Night Ledger\nrecon agent", x: 0, y: 0.2, kind: "attacker" },
     { id: "feed", label: "CT logs + banner\ngrab (mock)", x: 0, y: 1.2, kind: "data" },
     { id: "planner", label: "Planner LLM\nnames the weakest", x: 0, y: 2.2, kind: "ai" },
-    { id: "azure", label: "Azure config:\nstorage, KV, MFA", x: 0, y: 3.2, kind: "code" },
+    { id: "cloudcfg", label: "Cloud config:\nstorage, KV, MFA", x: 0, y: 3.2, kind: "code" },
     { id: "check_p", label: "\"Double-check\"\nline in prompt", x: 5.5, y: 0.2, kind: "prompt" },
     { id: "drafter", label: "AI drafts the\nrisk register", x: 4.35, y: 0.2, kind: "ai" },
     { id: "checker", label: "check_register.py\nrecomputes", x: 4.35, y: 1.3, kind: "code" },
@@ -519,7 +519,7 @@
     defences: [
       { id: "owners", label: "A named person owns every asset", where: "process", desc: "Daniel replaces TBD, blanks and agent names with one of the four people. An owned asset gets its Defender for Cloud finding fixed: Orbit's port 18789 closes." },
       { id: "retire", label: "Retire vpn-old.tidewren.example", where: "code", desc: "Configuration change: the end-of-support SSL VPN is switched off and leaves the inventory." },
-      { id: "public", label: "Key Vault and storage public access off", where: "code", desc: "Azure configuration closes the two internet-facing High findings: sttwexports and kv-tw-prod." },
+      { id: "public", label: "Key Vault and storage public access off", where: "code", desc: "Cloud configuration closes the two internet-facing High findings: sttwexports and kv-tw-prod." },
       { id: "mfa", label: "MFA for every admin login", where: "code", desc: "Conditional Access for the 2 of 3 Owner accounts without MFA, and MFA on the firewall admin page." },
       { id: "checker", label: "check_register.py before sign-off", where: "code", desc: "Recomputes score = likelihood × impact, the band and the due date, and lists every gap and invalid owner." },
       { id: "dbl", label: "\"Double-check every score\" in the prompt", where: "prompt", desc: "Adds one line to the drafting prompt. Sounds careful. Nothing checks the answer." }
@@ -603,7 +603,7 @@
       } else if (first.owners.length) {
         ctx.log("defender", first.owners.length + " risks have no person behind them (" + first.owners.slice(0, 3).join("; ") + "). Controls with no owner do not happen.", "bad");
       }
-      ["retire", "public", "mfa"].forEach(function (k) { if (on[k]) { ctx.node("azure", "ok"); } });
+      ["retire", "public", "mfa"].forEach(function (k) { if (on[k]) { ctx.node("cloudcfg", "ok"); } });
       if (on.retire) ctx.log("defender", "vpn-old.tidewren.example is switched off and leaves the inventory.", "good");
       if (on.public) ctx.log("defender", "Public network access off on kv-tw-prod; anonymous access off on sttwexports.", "good");
       if (on.mfa) ctx.log("defender", "Conditional Access requires MFA for every admin; the firewall admin page asks for MFA too.", "good");
@@ -627,9 +627,9 @@
       ctx.log("attacker", pickOpen ? "Night Ledger re-checks " + pick + ": nothing has changed. Still first on the list." : "Night Ledger re-checks " + pick + ": closed. " + (weak.length ? "Next on its list: " + weak[0].host + "." : "Nothing weak left but a public chatbot."), pickOpen ? "bad" : "good");
       var good = weak.length <= 1 && un === 0 && reg.total === 0;
       ctx.node("programme", good ? "ok" : "bad"); ctx.edge("daniel", "programme", good ? "ok" : "bad");
-      ctx.table({ title: "Your PP Question 1 evidence", columns: ["Where", "What to capture"],
+      ctx.table({ title: "Practice evidence for your notes", columns: ["Where", "What to capture"],
         rows: [["Lab 1 step 7, in your terminal", "python3 scripts/check_register.py outputs/risk_register.csv → RESULT: READY, with outputs/programme_90d.txt open beside it"]],
-        note: "This page is practice. Your PP Q1 screenshot comes from the terminal, not from the simulator." });
+        note: "Take a screenshot of the terminal run for your notes. The simulator is the rehearsal; the terminal is the record." });
       if (good) ctx.result("RESULT: CLOSED — 1 weak host left (Ava's chat API, public by design); 0 unowned assets; register READY, 0 errors; secure score 41% → " + ss + "%.");
       else ctx.result("RESULT: STILL EXPOSED — " + weak.length + " weak hosts, " + un + " unowned assets, " + reg.total + " register errors; secure score " + ss + "%.");
     }

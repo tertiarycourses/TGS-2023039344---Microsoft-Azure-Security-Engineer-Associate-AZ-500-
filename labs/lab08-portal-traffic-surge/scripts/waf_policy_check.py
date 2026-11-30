@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Usage: python3 scripts/waf_policy_check.py data/azure_waf_policy.json data/azure_ddos_network.json
+"""Usage: python3 scripts/waf_policy_check.py data/waf_policy.json data/ddos_network.json
 Checks Tidewren's (fictional) edge WAF policy and network DDoS settings against the statement-day baseline.
-Works on the live export, on Sentry's draft (data/azure_waf_policy_ai_draft.json) or on your own file in outputs/.
+Works on the live export, on Sentry's draft (data/waf_policy_ai_draft.json) or on your own file in outputs/.
 Standard library only. Ends with RESULT."""
 import json, sys
 

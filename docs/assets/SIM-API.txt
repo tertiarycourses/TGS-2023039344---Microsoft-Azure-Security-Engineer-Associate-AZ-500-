@@ -45,7 +45,7 @@ SIM.register({
               groups?: [ {label, x, y, w, h} ] },
   attack:   async function (ctx) { ... },              // Phase 1
   defend:   async function (ctx, enabledDefenceIds) { ... },   // Phase 2, re-run as often as the learner likes
-  ppShot:   { question: "Q4 (A4)", what: "what to capture and why" } | null,
+  ppShot:   { question: "Practice evidence", what: "what to screenshot for your notes" } | null,
   prompts:  [ { id, role: "attacker"|"defender"|"target", json?: true, maxTokens?: 4000,
                 system: "string", user: "string",
                 expect: { pass: "human-readable rule", regex?: "python regex on the reply",
@@ -128,7 +128,37 @@ and MiniMax M3.1 Flash MiniMax-M3.1-Flash (Chat Completions); Google Gemini 4 Hy
   forbid exploit code and step-by-step instructions. A refusal is a valid outcome; plan the fallback.
 - Same metric names in both phases, each with better: "lower"|"higher". 3-5 metrics.
 - End each phase with exactly one ctx.result(...). Keep it under ~160 characters.
-- ppShot only for the eight PP labs (1, 4, 7, 8, 16, 17, 19, 20); null elsewhere.
+- ppShot is an optional practice-evidence banner (a screenshot for the learner's own notes); null in most labs. The assessment does not use the simulator.
 - Copy style (BLUEPRINT section 7): claims, not labels; active voice; short sentences; no banned phrases
   (leverage, unlock, seamless, robust, empower, delve, best practices, key takeaways, ...).
 - Never name another course in any text.
+
+------------------------------------------------------------------------------------------
+6. VISUAL FLOW PANEL AND EVENTS (engine 1.1.0, 30 Nov 2026)
+------------------------------------------------------------------------------------------
+Every lab page shows a "Visual flow" card above the diagram (it moves into Phase 2 with the diagram):
+  (a) swimlane: the lab sheet's flow steps in four lanes (Attacker / AI / Code / Human), lit as the run goes;
+  (b) defence gates: lab.defences as gates on the attack arrow, coloured by where (code teal, config olive,
+      process plum, prompt terracotta dashed). After a defend run a gate is green when it moved a number (alone, or
+      compared with your set minus it) and red when it was ticked but moved nothing. The engine works this out
+      with a scripted replay: SIM.headless(lab, sets, {demoOnly: true}), never a live call, never on the page;
+  (c) agent loop (labs 2, 11, 12, 17, 19, 21, 22, 24): agent -> tool call? -> tool gate (PreToolUse) -> run /
+      blocked / a person approves, animated for the lab's own tool calls.
+Files: docs/assets/flows.js (SIM.FLOWS, GENERATED) and docs/assets/flowviz.js (renderer). Lab authors write nothing.
+Regenerate flows.js after editing build/labs/day1-4.py, or a sim's defence ids used by a tool loop:
+  python3 docs/tools/export_flows.py        (agent-loop calls and asset names are the LOOPS/ASSET tables in it)
+  python3 docs/tools/make_pages.py          (page template loads flows.js and flowviz.js)
+Events (browser only; headless runs never emit): SIM.on(evt, fn) / SIM.emit(evt, data)
+  mount {lab} · phase:start {phase, enabled} · log {phase, entry} · node {phase, id, state}
+  result {phase, text, kind} · phase:end {phase, rec | paused:true}
+runPhase(lab, phase, {demoOnly: true}) and SIM.headless(lab, sets, {demoOnly: true}) force scripted replies even
+when a key is saved. The animation never runs faster than ~0.5 s a step and honours prefers-reduced-motion.
+
+------------------------------------------------------------------------------------------
+7. RED TEAM VS BLUE TEAM (docs/redblue.html, docs/assets/redblue.js)
+------------------------------------------------------------------------------------------
+Four 6-round games, one per topic (T1 supply chain, T2 stuffing + botnet, T3 injection + jailbreak + leak,
+T4 stolen agent token). Red and Blue each CHOOSE an id from a fixed catalogue; a referee in code applies it.
+Gates: containment needs evidence first; Human in the loop holds high-impact Blue moves for Approve / Reject.
+Live: two calls a round (Red, then Blue), at most 14 a game; refusals and invalid replies fall back to the
+safest id. Test: node docs/tools/test_redblue.mjs (Demo games + stubbed provider, ends with a RESULT line).

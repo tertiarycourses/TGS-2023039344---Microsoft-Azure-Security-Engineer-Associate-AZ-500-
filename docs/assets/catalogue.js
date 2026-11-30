@@ -8,7 +8,7 @@
   "title": "AI-built security programme & risk register",
   "attack": "Night Ledger's AI recon agent maps Tidewren's exposed assets and ranks the weakest.",
   "defence": "AI drafts the risk register; Daniel validates owners, scores and controls into a 90-day programme.",
-  "pp": "Q1 (A1)",
+  "pp": null,
   "ready": true
  },
  {
@@ -29,7 +29,7 @@
   "codes": "K4",
   "title": "Least privilege for people and AI agents",
   "attack": "A leaked, over-privileged agent token reads every client record.",
-  "defence": "Access matrix, scoped tokens, Azure RBAC role review; AI proposes removals, a human approves.",
+  "defence": "Access matrix, scoped tokens, cloud RBAC role review; AI proposes removals, a human approves.",
   "pp": null,
   "ready": true
  },
@@ -40,8 +40,8 @@
   "codes": "A2, K4",
   "title": "Patch impact analysis at machine speed",
   "attack": "AI turns a new CVE in the portal's web framework into a working exploit within hours.",
-  "defence": "AI triages the Update Manager backlog, predicts impact, and plans a canary with rollback.",
-  "pp": "Q2 (A2)",
+  "defence": "AI triages the patch backlog, predicts impact, and plans a canary with rollback.",
+  "pp": null,
   "ready": true
  },
  {
@@ -74,7 +74,7 @@
   "title": "AI brute force & credential stuffing on the client portal",
   "attack": "AI builds targeted password lists from OSINT and automates logins.",
   "defence": "MFA (TOTP/passkeys), lockout, rate limits, fail2ban-style bans, AI login-anomaly scoring.",
-  "pp": "Q4 (A4)",
+  "pp": null,
   "ready": true
  },
  {
@@ -84,8 +84,8 @@
   "codes": "A3, K1",
   "title": "AI-orchestrated DDoS on the portal",
   "attack": "An AI agent adapts botnet traffic to slip under static thresholds.",
-  "defence": "Rate limiting, WAF rules, Azure DDoS Protection, autoscale and an AI traffic classifier.",
-  "pp": "Q3 (A3)",
+  "defence": "Rate limiting, WAF rules, network-level DDoS protection, autoscale and an AI traffic classifier.",
+  "pp": null,
   "ready": true
  },
  {
@@ -173,7 +173,7 @@
   "title": "Build and troubleshoot an AI guardrail pipeline",
   "attack": "An attacker AI generates 50 attack variants: an automated red team.",
   "defence": "Input filter + LLM judge + output check; measure attack success before and after; fix false positives.",
-  "pp": "Q5 (A5)",
+  "pp": null,
   "ready": true
  },
  {
@@ -184,7 +184,7 @@
   "title": "Helping users define access rights (people and agents)",
   "attack": "Confused deputy: a user asks Orbit to fetch data they may not see.",
   "defence": "RBAC/ABAC policy; AI helps users say what access they need; a least-privilege request.",
-  "pp": "Q6 (A6)",
+  "pp": null,
   "ready": true
  },
  {
@@ -206,7 +206,7 @@
   "title": "Coordinating escalated access issues",
   "attack": "An AI-voiced caller talks the helpdesk into an MFA reset.",
   "defence": "A verification workflow, PIM/JIT elevation, break-glass and AI triage of escalations.",
-  "pp": "Q7 (A7)",
+  "pp": null,
   "ready": true
  },
  {
@@ -217,7 +217,7 @@
   "title": "Investigating an unauthorised access incident",
   "attack": "A stolen agent token exports 1,284 client records at 02:13.",
   "defence": "Scope, timeline, IOCs, containment, evidence; an AI copilot drafts, a human verifies.",
-  "pp": "Q8 (A8)",
+  "pp": null,
   "ready": true
  },
  {

@@ -13,4 +13,4 @@ F11,snet-vpn-pool,10.20.10.25,10.20.5.10,18789,deny,advisers never talk to Orbit
 F12,snet-mgmt,10.20.4.10,10.20.2.10,22,allow,admin from the jump host
 F13,snet-agents,10.20.5.10,10.20.2.10,8443,allow,Orbit calls the API
 F14,snet-web,10.20.1.10,10.20.3.4,1433,deny,web tier never reaches the database
-F15,AzureBastionSubnet,10.20.250.4,10.20.4.10,3389,allow,admins reach the jump host through Bastion
+F15,snet-bastion,10.20.250.4,10.20.4.10,3389,allow,admins reach the jump host through Bastion

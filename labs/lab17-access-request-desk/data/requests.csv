@@ -4,7 +4,7 @@ R-02,U-JH,AG-ORBIT,crm.clients,export,name;mobile;portfolio_value,tag:VIP-2026,d
 R-03,U-JH,AG-ORBIT,sp.compliance,read,,/Complaints-2026-Q3.xlsx,MAS visit prep,
 R-04,U-FL,AG-ORBIT,crm.clients,read,name;mobile;email,adviser:Rajesh Kumar,cover during leave,12
 R-05,U-SR,,crm.clients,read,name;nric;risk_profile,all,regulator,
-R-06,U-DW,,azure.keyvault.admin,admin,,kv-tidewren-prod,standing access just in case,365
+R-06,U-DW,,vault.secrets.admin,admin,,kv-tidewren-prod,standing access just in case,365
 R-07,AG-PENNY,,crm.clients,read,client_id;risk_profile;portfolio_value,all,quarterly reports,
 R-08,AG-PENNY,,crm.clients,read,nric,all,quarterly reports,
 R-09,U-MT,AG-ORBIT,crm.clients,read,email,adviser:Marcus Teo,send review invites,

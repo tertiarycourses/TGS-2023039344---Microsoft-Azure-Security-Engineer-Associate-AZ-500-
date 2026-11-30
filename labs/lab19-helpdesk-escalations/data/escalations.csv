@@ -1,7 +1,7 @@
 ticket,opened_sgt,type,requester,account,privileged,verified_by,manager_approval,security_approval,via_pim,duration_h,two_person,soc_alerted,review_within_h,status,notes
 T-1901,2026-11-26 09:40,mfa_reset,Marcus Teo,marcus.teo,no,callback_hr,yes,,,1,,,,done,lost phone
 T-1907,2026-11-30 10:15,mfa_reset,caller as Rajesh Kumar,rajesh.kumar,yes,caller_details,no,no,,8,,,,done,staff ID + NRIC + DOB matched; TAP sent to caller's number
-T-1908,2026-11-27 14:02,role_elevation,Daniel Wong,Global Administrator,yes,,yes,,no,720,,,,done,standing admin for the Azure migration
+T-1908,2026-11-27 14:02,role_elevation,Daniel Wong,Global Administrator,yes,,yes,,no,720,,,,done,standing admin for the cloud migration
 T-1910,2026-11-28 11:30,role_elevation,Daniel Wong,Key Vault Administrator,yes,,,yes,yes,2,,,,done,rotate portal TLS cert
 T-1912,2026-11-28 03:10,break_glass,Daniel Wong + Siti Rahman,bg-admin-01,yes,,,,,1,yes,yes,18,done,Entra sign-in outage; password rotated
 T-1913,2026-11-29 22:47,break_glass,unknown,bg-admin-02,yes,,,,,3,no,no,,done,found in sign-in log on Monday

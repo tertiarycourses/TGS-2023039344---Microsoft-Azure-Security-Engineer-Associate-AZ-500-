@@ -1,4 +1,4 @@
-# Orbit egress allowlist v2 - Daniel Wong, 2026-11-28 (FICTIONAL lab data). Enforced at the proxy and Azure Firewall.
+# Orbit egress allowlist v2 - Daniel Wong, 2026-11-28 (FICTIONAL lab data). Enforced at the proxy and the cloud firewall.
 match_mode = suffix
 allow graph.m365.example
 allow llm-api.example

@@ -6,7 +6,7 @@ Date: 2026-11-27
 07:16  Exported the Entra, CRM audit, firewall and Sentinel records to the IR share before changing anything.
 07:22  Removed the svc-penny-reports client secret. I approved it as IR lead.
 07:24  Disabled the svc-penny-reports service principal. Penny's nightly report will fail; told Rajesh.
-07:40  Blocked 198.51.100.77 at the Azure Firewall (rule Block-IOC-IR-2026-031).
+07:40  Blocked 198.51.100.77 at the cloud firewall (rule Block-IOC-IR-2026-031).
 07:45  Called Siti Rahman (Operations & Compliance, DPO).
 09:10  Found a PasteWatch alert from 25 Nov: the secret on paste.example. Severity Low, never assigned.
 11:30  Siti (DPO) and Mei Ling Tan (CEO) assessed the breach as notifiable. The PDPC clock runs from today.

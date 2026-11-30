@@ -299,9 +299,9 @@
       note: note });
   }
   function ppQ8(ctx) {
-    ctx.table({ title: "PP Q8 evidence", columns: ["Where", "What to capture"],
+    ctx.table({ title: "Practice evidence for your notes", columns: ["Where", "What to capture"],
       rows: [["Step 7, your terminal", "python3 scripts/check_report.py outputs/incident-report.txt: no CONTRADICTED or UNSUPPORTED rows, 6/6 stages PRESENT, RESULT: READY FOR SIGN-OFF"]],
-      note: "This page is practice. The PP Q8 screenshot comes from check_report.py in your terminal, not from the simulator." });
+      note: "Take a screenshot of check_report.py in your terminal for your notes. The simulator is the rehearsal; the terminal is the record." });
   }
 
   /* ---------- Lab 24 · Capstone purple team: AI attacker vs AI defender (Day 4 · LU4 · A7, A8, K5) ---------- */

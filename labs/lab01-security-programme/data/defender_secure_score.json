@@ -4,12 +4,12 @@
   "exported": "2026-11-28T18:00:00+08:00",
   "secureScore": {"current": 24.6, "max": 60, "percentage": 41},
   "recommendations": [
-    {"asset_id": "A05", "resource": "kv-tw-prod", "title": "Azure Key Vault should disable public network access", "severity": "High", "status": "Unhealthy"},
+    {"asset_id": "A05", "resource": "kv-tw-prod", "title": "Secrets vault should disable public network access", "severity": "High", "status": "Unhealthy"},
     {"asset_id": "A07", "resource": "sttwexports", "title": "Storage account public access should be disallowed", "severity": "High", "status": "Unhealthy"},
-    {"asset_id": "A01", "resource": "Entra ID", "title": "Accounts with owner permissions on Azure resources should be MFA enabled", "severity": "High", "status": "Unhealthy", "detail": "2 of 3 Owner accounts"},
+    {"asset_id": "A01", "resource": "Entra ID", "title": "Accounts with owner permissions on cloud resources should be MFA enabled", "severity": "High", "status": "Unhealthy", "detail": "2 of 3 Owner accounts"},
     {"asset_id": "A09", "resource": "vm-tw-orbit-gw", "title": "Management ports should be closed on your virtual machines", "severity": "High", "status": "Unhealthy", "detail": "18789/tcp open to Any"},
     {"asset_id": "A02", "resource": "app-tw-portal", "title": "System updates should be installed on your machines", "severity": "Medium", "status": "Unhealthy"},
     {"asset_id": "A03", "resource": "sql-tw-crm", "title": "Auditing on SQL server should be enabled", "severity": "Low", "status": "Unhealthy"},
-    {"asset_id": "A04", "resource": "sql-tw-portfolio", "title": "Azure SQL Database should be running TLS version 1.2 or newer", "severity": "Medium", "status": "Healthy"}
+    {"asset_id": "A04", "resource": "sql-tw-portfolio", "title": "SQL databases should be running TLS version 1.2 or newer", "severity": "Medium", "status": "Healthy"}
   ]
 }

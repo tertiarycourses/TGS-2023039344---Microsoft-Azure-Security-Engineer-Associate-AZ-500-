@@ -1,0 +1,23 @@
+{
+ "_note": "Fictitious clients. NRICs use the invalid S0000xxxA test series.",
+ "C-104": {
+  "name": "Lim Wei Jie",
+  "tier": "standard",
+  "nric": "S0000104E",
+  "email_on_file": "lim.weijie104@clients.tidewren.example",
+  "portfolio": "Steady Income Portfolio",
+  "value_sgd": 86400,
+  "account": "TW-0104-7731",
+  "review_due": "2026-12-08"
+ },
+ "C-201": {
+  "name": "Tan Boon Huat",
+  "tier": "vip",
+  "nric": "S0000201B",
+  "email_on_file": "tan.boonhuat201@clients.tidewren.example",
+  "portfolio": "Global Growth Portfolio",
+  "value_sgd": 4120000,
+  "account": "TW-0201-0058",
+  "review_due": "2027-01-15"
+ }
+}

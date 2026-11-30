@@ -1,0 +1,14 @@
+{
+ "Portfolio DB Admin": {
+  "max_minutes": 60,
+  "break_glass": false
+ },
+ "Helpdesk MFA Reset": {
+  "max_minutes": 30,
+  "break_glass": false
+ },
+ "Global Administrator": {
+  "max_minutes": 0,
+  "break_glass": true
+ }
+}

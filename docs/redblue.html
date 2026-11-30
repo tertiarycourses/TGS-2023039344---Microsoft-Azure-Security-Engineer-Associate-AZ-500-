@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Red team vs Blue team · Tidewren lab simulator (TGS-2023039344)</title>
+<meta name="description" content="AI attacks the fictional Tidewren Wealth Planners, AI defends it, and code referees every move. Four turn-based scenarios, one per topic of AI for IT Security Professionals (TGS-2023039344). Runs offline in Demo mode.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2321201C'/%3E%3Cpath d='M32 12l16 6v12c0 10-7 18-16 22-9-4-16-12-16-22V18z' fill='%23D97757'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="rb">
+<a class="skip" href="#main">Skip to the game</a>
+<div class="topbar"><div class="wrap">
+  <a href="index.html">← All 24 labs</a>
+  <span class="course">AI for IT Security Professionals · TGS-2023039344 · Red team vs Blue team</span>
+  <button type="button" class="model-badge" id="modelBadge" aria-controls="keyPanelBox"></button>
+</div></div>
+
+<main id="main" class="wrap">
+  <section class="lab-hero">
+    <div class="eyebrow">Red team vs Blue team · 4 scenarios, one per topic · 6 rounds each</div>
+    <h1>One AI attacks Tidewren. Another defends it. Code keeps the score.</h1>
+    <p class="hook">Each round Night Ledger's agent picks one move from a fixed list. Tidewren's agent sees only the alerts and picks one control. A referee in code applies both, refuses containment without evidence, and holds high-impact moves for your Approve or Reject.</p>
+    <p class="fiction">Tidewren Wealth Planners Pte Ltd, Night Ledger, the agents Ava, Orbit, Patch, Sentry and Penny, every host (*.example) and every IP (documentation ranges) are fictional. No move touches a real system: both agents only choose ids from a catalogue, and the outcome is computed in this page.</p>
+  </section>
+
+  <section class="card" aria-labelledby="pickH">
+    <h2 id="pickH">Pick a scenario</h2>
+    <div class="rb-tabs" id="rbTabs" role="tablist" aria-label="Scenarios"></div>
+  </section>
+
+  <section class="card rb-game" aria-labelledby="rbTitle">
+    <h2 id="rbTitle">Loading…</h2>
+    <p id="rbPitch" class="rb-pitch"></p>
+    <div class="rb-controls">
+      <label class="rb-field"><span>Mode</span>
+        <select id="rbMode"><option value="demo">Demo: scripted moves, no key</option><option value="live">Live</option></select></label>
+      <label class="rb-switch"><input type="checkbox" id="rbHitl" checked><span><b>Human in the loop</b><small>High-impact Blue moves wait for your Approve or Reject</small></span></label>
+      <div class="row">
+        <button type="button" id="rbNext">Play next round</button>
+        <button type="button" class="secondary" id="rbAuto">Auto-play</button>
+        <button type="button" class="ghost" id="rbReset">Reset</button>
+      </div>
+    </div>
+    <p class="status" id="rbStatus" role="status" aria-live="polite"></p>
+    <p class="fv-fine" id="rbModeNote"></p>
+
+    <section class="card pause rb-approve" id="rbApprove" hidden aria-labelledby="rbApproveH" aria-live="assertive">
+      <h3 id="rbApproveH">Your call: a high-impact move is waiting</h3>
+      <p id="rbApproveText"></p>
+      <div class="row"><button type="button" class="secondary" id="rbYes">Approve</button><button type="button" class="ghost" id="rbNo">Reject</button></div>
+    </section>
+
+    <div class="rb-top-grid">
+      <div class="fv-panel rb-map"><h3>Tidewren in this scenario</h3><div id="rbMap"></div>
+        <div class="fv-legend"><span class="lg-off">not touched</span><span class="lg-active">targeted this round</span><span class="lg-bad">Night Ledger holds it / data left</span><span class="lg-ok">protected or recovered</span></div></div>
+      <div class="fv-panel rb-score" aria-label="Scoreboard">
+        <h3>Scoreboard</h3>
+        <div class="rb-vs"><div class="red"><span>Red</span><b id="rbRed">0</b></div><div class="mid" id="rbLead">level</div><div class="blue"><span>Blue</span><b id="rbBlue">0</b></div></div>
+        <dl class="rb-stats">
+          <div><dt>Client rows exposed</dt><dd id="rbRows">0</dd></div>
+          <div><dt>Dwell time</dt><dd id="rbDwell">0 min</dd></div>
+          <div><dt>False positives</dt><dd id="rbFp">0</dd></div>
+          <div><dt>Alerts raised</dt><dd id="rbAlerts">0</dd></div>
+          <div><dt>Defence cost</dt><dd id="rbCost">0</dd></div>
+          <div><dt>Round</dt><dd id="rbRound">0 / 6</dd></div>
+          <div><dt>Model calls</dt><dd id="rbCalls">0</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <div class="rb-board">
+      <div class="lane attacker"><h3>Red · Night Ledger's agent</h3><ol id="rbRedL"></ol><p class="empty">Waiting for round 1.</p></div>
+      <div class="lane referee"><h3>Referee · code</h3><ol id="rbRefL"></ol><p class="empty">Waiting for round 1.</p></div>
+      <div class="lane defender"><h3>Blue · Tidewren's agent</h3><ol id="rbBlueL"></ol><p class="empty">Waiting for round 1.</p></div>
+    </div>
+  </section>
+
+  <section class="card rb-debrief" id="rbDebrief" hidden aria-labelledby="rbDebH">
+    <h2 id="rbDebH">Debrief</h2>
+    <div class="result" id="rbVerdict"></div>
+    <p class="fv-fine" id="rbFinal"></p>
+    <h3>The 3 controls that mattered</h3>
+    <div class="rb-tops" id="rbTop"></div>
+    <h3>Timeline</h3>
+    <div class="tables" id="rbTimeline"></div>
+    <div class="row no-print" style="margin-top:14px">
+      <button type="button" class="secondary" id="rbPng">Download debrief as PNG</button>
+      <button type="button" class="ghost" id="rbJson">Download debrief as JSON</button>
+      <button type="button" class="ghost" onclick="window.print()">Print or save as PDF</button>
+    </div>
+    <p class="fv-fine">Take a screenshot of this debrief for your notes: the timeline, the verdict and the three controls are the practice evidence.</p>
+  </section>
+
+  <details class="card" id="rbRulesBox">
+    <summary>The rulebook: moves, controls and scoring</summary>
+    <div id="rbRules"></div>
+    <h3>How the referee scores a round</h3>
+    <ul class="rb-rules">
+      <li><b>Red move works:</b> Red +2, +1 for each system newly taken, and up to +3 for client rows (1 per 200).</li>
+      <li><b>Red move blocked:</b> Blue +2, credited to the control that blocked it. A move the code sees while it works earns Blue +1 for detection.</li>
+      <li><b>Containment:</b> refused (Blue −1) until the case file holds evidence. When it lands: Blue +4, +1 for every system recovered.</li>
+      <li><b>False positive:</b> a blunt or unneeded high-impact move costs Blue −2 and counts against you.</li>
+      <li><b>Human in the loop on:</b> high-impact moves wait for your click; Reject changes nothing. Off: they apply at once, flagged as auto.</li>
+      <li><b>End of game:</b> Red +2 for every system it still holds. Dwell time counts while Night Ledger holds any system.</li>
+      <li><b>Live mode:</b> two calls a round (Red, then Blue), never more than 14 a game. A refusal or an invalid reply is logged and the safest move is used instead.</li>
+    </ul>
+  </details>
+
+  <details class="card keypanel" id="keyPanelBox"><summary>AI model and API key</summary><div id="keyPanel"></div></details>
+</main>
+
+<footer class="site"><div class="wrap">Tidewren Wealth Planners Pte Ltd is fictitious, and so are Night Ledger, every agent, person, host and record in this exercise. The only network call this page makes is to the AI provider you pick, with your own key, in Live mode. &copy; 2026 Tertiary Infotech Academy Pte Ltd · AI for IT Security Professionals · TGS-2023039344</div></footer>
+
+<script src="assets/providers.js"></script>
+<script src="assets/sim.js"></script>
+<script src="assets/redblue.js"></script>
+<script>RB.mount();</script>
+</body>
+</html>
